@@ -1,0 +1,422 @@
+{
+  "pagina": "IBEC · Professores de EBD",
+  "seo": {
+    "titulo": "Formação de Professores de EBD | IBEC",
+    "descricao": "Conduzir uma classe que participa, pergunta e volta no domingo seguinte."
+  },
+  "secoes": [
+    {
+      "secao": "Outros textos",
+      "textos": [
+        {
+          "id": "t1",
+          "onde": "Link/botão: ← Todos os cursos",
+          "texto": "← Todos os cursos"
+        },
+        {
+          "id": "t42",
+          "onde": "Texto: Continue por aqui",
+          "texto": "Continue por aqui"
+        },
+        {
+          "id": "t43",
+          "onde": "Link/botão: Oratória para Pregadores",
+          "texto": "Oratória para Pregadores"
+        },
+        {
+          "id": "t44",
+          "onde": "Link/botão: Escola de Líderes",
+          "texto": "Escola de Líderes"
+        },
+        {
+          "id": "t45",
+          "onde": "Link/botão: Curso Básico em Teologia",
+          "texto": "Curso Básico em Teologia"
+        }
+      ]
+    },
+    {
+      "secao": "Formação de Professores de EBD",
+      "textos": [
+        {
+          "id": "t2",
+          "onde": "Texto: Formação · Curso 07",
+          "texto": "Formação · Curso 07"
+        },
+        {
+          "id": "t3",
+          "onde": "Título principal: Formação de Professores de EBD",
+          "texto": "Formação de Professores de EBD"
+        }
+      ]
+    },
+    {
+      "secao": "{{t3}}",
+      "textos": [
+        {
+          "id": "t4",
+          "onde": "Parágrafo: Classe desatenta é problema de plano de aula…",
+          "texto": "Classe desatenta é problema de plano de aula, não de aluno."
+        }
+      ]
+    },
+    {
+      "secao": "Este curso é para você se",
+      "textos": [
+        {
+          "id": "t5",
+          "onde": "Texto: Para quem é",
+          "texto": "Para quem é"
+        },
+        {
+          "id": "t6",
+          "onde": "Título: Este curso é para você se",
+          "texto": "Este curso é para você se"
+        }
+      ]
+    },
+    {
+      "secao": "{{t6}}",
+      "textos": [
+        {
+          "id": "t7",
+          "onde": "Item de lista: Ensina na Escola Bíblica Dominical e sente a…",
+          "texto": "Ensina na Escola Bíblica Dominical e sente a sala esvaziando"
+        },
+        {
+          "id": "t8",
+          "onde": "Item de lista: Vai assumir uma classe e nunca deu aula",
+          "texto": "Vai assumir uma classe e nunca deu aula"
+        },
+        {
+          "id": "t9",
+          "onde": "Item de lista: Coordena o departamento de ensino da igreja",
+          "texto": "Coordena o departamento de ensino da igreja"
+        },
+        {
+          "id": "t10",
+          "onde": "Texto: Dentro do curso",
+          "texto": "Dentro do curso"
+        },
+        {
+          "id": "t11",
+          "onde": "Título: O que você vai aprender",
+          "texto": "O que você vai aprender"
+        },
+        {
+          "id": "t12",
+          "onde": "Item de lista: Como montar um plano de aula em uma página",
+          "texto": "Como montar um plano de aula em uma página"
+        },
+        {
+          "id": "t13",
+          "onde": "Item de lista: Didática: do aquecimento ao fechamento com a…",
+          "texto": "Didática: do aquecimento ao fechamento com aplicação"
+        },
+        {
+          "id": "t14",
+          "onde": "Item de lista: Como fazer perguntas que geram participação",
+          "texto": "Como fazer perguntas que geram participação"
+        },
+        {
+          "id": "t15",
+          "onde": "Item de lista: Como lidar com o aluno que domina a conversa…",
+          "texto": "Como lidar com o aluno que domina a conversa e com o calado"
+        },
+        {
+          "id": "t16",
+          "onde": "Item de lista: Uso de recursos visuais e material do aluno",
+          "texto": "Uso de recursos visuais e material do aluno"
+        },
+        {
+          "id": "t17",
+          "onde": "Item de lista: Como avaliar se a classe realmente aprendeu",
+          "texto": "Como avaliar se a classe realmente aprendeu"
+        }
+      ]
+    },
+    {
+      "secao": "Os módulos, em ordem",
+      "textos": [
+        {
+          "id": "t18",
+          "onde": "Texto: Caminho do curso",
+          "texto": "Caminho do curso"
+        },
+        {
+          "id": "t19",
+          "onde": "Título: Os módulos, em ordem",
+          "texto": "Os módulos, em ordem"
+        }
+      ]
+    },
+    {
+      "secao": "{{t19}}",
+      "textos": [
+        {
+          "id": "t20",
+          "onde": "Destaque: 01",
+          "texto": "01"
+        },
+        {
+          "id": "t21",
+          "onde": "Parágrafo: O professor e sua preparação",
+          "texto": "O professor e sua preparação"
+        },
+        {
+          "id": "t22",
+          "onde": "Destaque: 02",
+          "texto": "02"
+        },
+        {
+          "id": "t23",
+          "onde": "Parágrafo: Plano de aula",
+          "texto": "Plano de aula"
+        },
+        {
+          "id": "t24",
+          "onde": "Destaque: 03",
+          "texto": "03"
+        },
+        {
+          "id": "t25",
+          "onde": "Parágrafo: Condução da classe",
+          "texto": "Condução da classe"
+        },
+        {
+          "id": "t26",
+          "onde": "Destaque: 04",
+          "texto": "04"
+        },
+        {
+          "id": "t27",
+          "onde": "Parágrafo: Avaliação e acompanhamento",
+          "texto": "Avaliação e acompanhamento"
+        },
+        {
+          "id": "t28",
+          "onde": "Link/botão: Parcele no cartão",
+          "texto": "Parcele no cartão"
+        },
+        {
+          "id": "t29",
+          "onde": "Texto pequeno: em várias vezes",
+          "texto": "em várias vezes"
+        },
+        {
+          "id": "t30",
+          "onde": "Link/botão: Pague via Pix",
+          "texto": "Pague via Pix"
+        },
+        {
+          "id": "t31",
+          "onde": "Texto pequeno: com desconto",
+          "texto": "com desconto"
+        },
+        {
+          "id": "t32",
+          "onde": "Link/botão: Quero informações",
+          "texto": "Quero informações"
+        },
+        {
+          "id": "t33",
+          "onde": "Texto pequeno: falar no WhatsApp",
+          "texto": "falar no WhatsApp"
+        }
+      ]
+    },
+    {
+      "secao": "Pr. Sérgio Soares",
+      "textos": [
+        {
+          "id": "t34",
+          "onde": "Texto: Quem ensina",
+          "texto": "Quem ensina"
+        },
+        {
+          "id": "t35",
+          "onde": "Título: Pr. Sérgio Soares",
+          "texto": "Pr. Sérgio Soares"
+        }
+      ]
+    },
+    {
+      "secao": "{{t35}}",
+      "textos": [
+        {
+          "id": "t36",
+          "onde": "Parágrafo: Pastor, professor e mentor de pregadores. Há…",
+          "texto": "Pastor, professor e mentor de pregadores. Há mais de nove anos ensina teologia e pregação pelo YouTube e, à frente do IBEC, forma obreiros que ensinam com fidelidade ao texto."
+        },
+        {
+          "id": "t37",
+          "onde": "Link/botão: Ver depoimentos de alunos no YouTube ↗",
+          "texto": "Ver depoimentos de alunos no YouTube ↗"
+        },
+        {
+          "id": "t38",
+          "onde": "Pergunta: Serve para classe de crianças e adolescentes?",
+          "texto": "Serve para classe de crianças e adolescentes?"
+        },
+        {
+          "id": "t39",
+          "onde": "Parágrafo: Os princípios servem para todas as faixas; h…",
+          "texto": "Os princípios servem para todas as faixas; há orientações específicas por idade."
+        },
+        {
+          "id": "t40",
+          "onde": "Pergunta: Recebo modelos de plano de aula?",
+          "texto": "Recebo modelos de plano de aula?"
+        },
+        {
+          "id": "t41",
+          "onde": "Parágrafo: Sim, modelos prontos para adaptar.",
+          "texto": "Sim, modelos prontos para adaptar."
+        }
+      ]
+    },
+    {
+      "secao": "Fale comigo e comece hoje",
+      "textos": [
+        {
+          "id": "t46",
+          "onde": "Texto: Seu chamado merece preparo",
+          "texto": "Seu chamado merece preparo"
+        },
+        {
+          "id": "t47",
+          "onde": "Título: Fale comigo e comece hoje",
+          "texto": "Fale comigo e comece hoje"
+        }
+      ]
+    },
+    {
+      "secao": "{{t47}}",
+      "textos": [
+        {
+          "id": "t48",
+          "onde": "Parágrafo: Enviamos o conteúdo completo, os valores e o…",
+          "texto": "Enviamos o conteúdo completo, os valores e o passo a passo da inscrição do Formação de Professores de EBD."
+        },
+        {
+          "id": "t49",
+          "onde": "Link/botão: Parcele no cartão",
+          "texto": "Parcele no cartão"
+        },
+        {
+          "id": "t50",
+          "onde": "Texto pequeno: em várias vezes",
+          "texto": "em várias vezes"
+        },
+        {
+          "id": "t51",
+          "onde": "Link/botão: Pague via Pix",
+          "texto": "Pague via Pix"
+        },
+        {
+          "id": "t52",
+          "onde": "Texto pequeno: com desconto",
+          "texto": "com desconto"
+        },
+        {
+          "id": "t53",
+          "onde": "Link/botão: Quero informações",
+          "texto": "Quero informações"
+        },
+        {
+          "id": "t54",
+          "onde": "Texto pequeno: falar no WhatsApp",
+          "texto": "falar no WhatsApp"
+        }
+      ]
+    },
+    {
+      "secao": "Rodapé",
+      "textos": [
+        {
+          "id": "t55",
+          "onde": "Trecho: IBEC · Instituto Bíblico de Ensinamento Cris…",
+          "texto": "IBEC · Instituto Bíblico de Ensinamento Cristão · Rio de Janeiro — RJ"
+        },
+        {
+          "id": "t56",
+          "onde": "Trecho: WhatsApp (21) 97401-3287",
+          "texto": "WhatsApp (21) 97401-3287"
+        }
+      ]
+    }
+  ],
+  "imagens": [
+    {
+      "id": "i1",
+      "onde": "IBEC · Instituto Bíblico de Ensinamento Cristão",
+      "arquivo": "/img/ibec-professores-ebd/imagem-01.webp",
+      "alt": "IBEC · Instituto Bíblico de Ensinamento Cristão"
+    },
+    {
+      "id": "i2",
+      "onde": "Pr. Sérgio Soares ministrando aula",
+      "arquivo": "/img/ibec-professores-ebd/imagem-02.webp",
+      "alt": "Pr. Sérgio Soares ministrando aula"
+    }
+  ],
+  "videos": [
+    {
+      "id": "v1",
+      "onde": "Link de vídeo: {{t37}}",
+      "url": "https://www.youtube.com/playlist?list=PLRSftwdD6GIuozB5oGSc_iNGsgsxqbvMq"
+    }
+  ],
+  "links": [
+    {
+      "id": "l1",
+      "onde": "← Todos os cursos",
+      "url": "/cursos"
+    },
+    {
+      "id": "l2",
+      "onde": "Parcele no cartão em várias vezes",
+      "url": "https://pay.hotmart.com/N97797339F?off=xcfsm1c2"
+    },
+    {
+      "id": "l3",
+      "onde": "Pague via Pix com desconto",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Quero%20pagar%20o%20curso%20Forma%C3%A7%C3%A3o%20de%20Professores%20de%20EBD%20VIA%20PIX%20COM%20DESCONTO.%20Pode%20me%20enviar%20a%20chave%20e%20os%20dados%3F"
+    },
+    {
+      "id": "l4",
+      "onde": "Quero informações falar no WhatsApp",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20do%20curso%20Forma%C3%A7%C3%A3o%20de%20Professores%20de%20EBD%20no%20site%20do%20IBEC%20e%20quero%20informa%C3%A7%C3%B5es."
+    },
+    {
+      "id": "l5",
+      "onde": "Oratória para Pregadores",
+      "url": "/ibec/oratoria"
+    },
+    {
+      "id": "l6",
+      "onde": "Escola de Líderes",
+      "url": "/ibec/escola-lideres"
+    },
+    {
+      "id": "l7",
+      "onde": "Curso Básico em Teologia",
+      "url": "/ibec/basico-teologia"
+    },
+    {
+      "id": "l8",
+      "onde": "Parcele no cartão em várias vezes",
+      "url": "https://pay.hotmart.com/N97797339F?off=xcfsm1c2"
+    },
+    {
+      "id": "l9",
+      "onde": "Pague via Pix com desconto",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Quero%20pagar%20o%20curso%20Forma%C3%A7%C3%A3o%20de%20Professores%20de%20EBD%20VIA%20PIX%20COM%20DESCONTO.%20Pode%20me%20enviar%20a%20chave%20e%20os%20dados%3F"
+    },
+    {
+      "id": "l10",
+      "onde": "Quero informações falar no WhatsApp",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20do%20curso%20Forma%C3%A7%C3%A3o%20de%20Professores%20de%20EBD%20no%20site%20do%20IBEC%20e%20quero%20informa%C3%A7%C3%B5es."
+    }
+  ]
+}

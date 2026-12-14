@@ -1,0 +1,407 @@
+{
+  "pagina": "IBEC · Curso Avançado",
+  "seo": {
+    "titulo": "Curso Avançado para Pregadores | IBEC",
+    "descricao": "Pregar exposição de texto com fidelidade, inclusive nos temas difíceis que a maioria evita."
+  },
+  "secoes": [
+    {
+      "secao": "Outros textos",
+      "textos": [
+        {
+          "id": "t1",
+          "onde": "Link/botão: ← Todos os cursos",
+          "texto": "← Todos os cursos"
+        },
+        {
+          "id": "t12",
+          "onde": "Texto: Este curso é para você se",
+          "texto": "Este curso é para você se"
+        },
+        {
+          "id": "t13",
+          "onde": "Item de lista: Prega com regularidade e quer profundidade r…",
+          "texto": "Prega com regularidade e quer profundidade real, não mais volume"
+        },
+        {
+          "id": "t14",
+          "onde": "Item de lista: Sente insegurança em textos proféticos, pará…",
+          "texto": "Sente insegurança em textos proféticos, parábolas e passagens polêmicas"
+        },
+        {
+          "id": "t15",
+          "onde": "Item de lista: Ensina outros pregadores e precisa elevar o…",
+          "texto": "Ensina outros pregadores e precisa elevar o próprio nível"
+        },
+        {
+          "id": "t16",
+          "onde": "Texto: O que você vai aprender",
+          "texto": "O que você vai aprender"
+        },
+        {
+          "id": "t17",
+          "onde": "Item de lista: Exegese aplicada: do original ao púlpito, se…",
+          "texto": "Exegese aplicada: do original ao púlpito, sem tecnicismo estéril"
+        },
+        {
+          "id": "t18",
+          "onde": "Item de lista: Pregação expositiva versículo a versículo",
+          "texto": "Pregação expositiva versículo a versículo"
+        },
+        {
+          "id": "t19",
+          "onde": "Item de lista: Como pregar profecia, parábola, poesia e epí…",
+          "texto": "Como pregar profecia, parábola, poesia e epístola"
+        },
+        {
+          "id": "t20",
+          "onde": "Item de lista: Como tratar temas difíceis com equilíbrio e…",
+          "texto": "Como tratar temas difíceis com equilíbrio e coragem"
+        },
+        {
+          "id": "t21",
+          "onde": "Item de lista: Teologia bíblica: ligar a passagem ao plano…",
+          "texto": "Teologia bíblica: ligar a passagem ao plano inteiro da Escritura"
+        },
+        {
+          "id": "t22",
+          "onde": "Item de lista: Crítica do próprio sermão: como se autoavali…",
+          "texto": "Crítica do próprio sermão: como se autoavaliar e melhorar"
+        },
+        {
+          "id": "t41",
+          "onde": "Texto: Continue por aqui",
+          "texto": "Continue por aqui"
+        },
+        {
+          "id": "t42",
+          "onde": "Link/botão: Curso Médio para Pregadores",
+          "texto": "Curso Médio para Pregadores"
+        },
+        {
+          "id": "t43",
+          "onde": "Link/botão: Seminário de Teologia",
+          "texto": "Seminário de Teologia"
+        },
+        {
+          "id": "t44",
+          "onde": "Link/botão: Escola de Líderes",
+          "texto": "Escola de Líderes"
+        }
+      ]
+    },
+    {
+      "secao": "Curso Avançado para Pregadores",
+      "textos": [
+        {
+          "id": "t2",
+          "onde": "Texto: Avançado · Curso 05",
+          "texto": "Avançado · Curso 05"
+        },
+        {
+          "id": "t3",
+          "onde": "Título principal: Curso Avançado para Pregadores",
+          "texto": "Curso Avançado para Pregadores"
+        }
+      ]
+    },
+    {
+      "secao": "{{t3}}",
+      "textos": [
+        {
+          "id": "t4",
+          "onde": "Parágrafo: O salto de quem já percebeu que estava sendo…",
+          "texto": "O salto de quem já percebeu que estava sendo superficial."
+        },
+        {
+          "id": "t5",
+          "onde": "Parágrafo: Pregar exposição de texto com fidelidade, in…",
+          "texto": "Pregar exposição de texto com fidelidade, inclusive nos temas difíceis que a maioria evita."
+        },
+        {
+          "id": "t6",
+          "onde": "Link/botão: Parcele no cartão",
+          "texto": "Parcele no cartão"
+        },
+        {
+          "id": "t7",
+          "onde": "Texto pequeno: em várias vezes",
+          "texto": "em várias vezes"
+        },
+        {
+          "id": "t8",
+          "onde": "Link/botão: Pague via Pix",
+          "texto": "Pague via Pix"
+        },
+        {
+          "id": "t9",
+          "onde": "Texto pequeno: com desconto",
+          "texto": "com desconto"
+        },
+        {
+          "id": "t10",
+          "onde": "Link/botão: Quero informações",
+          "texto": "Quero informações"
+        },
+        {
+          "id": "t11",
+          "onde": "Texto pequeno: falar no WhatsApp",
+          "texto": "falar no WhatsApp"
+        }
+      ]
+    },
+    {
+      "secao": "Clique para ver cada módulo",
+      "textos": [
+        {
+          "id": "t23",
+          "onde": "Texto: Módulos do curso",
+          "texto": "Módulos do curso"
+        },
+        {
+          "id": "t24",
+          "onde": "Título: Clique para ver cada módulo",
+          "texto": "Clique para ver cada módulo"
+        }
+      ]
+    },
+    {
+      "secao": "{{t24}}",
+      "textos": [
+        {
+          "id": "t25",
+          "onde": "Pergunta: 01 · Exegese para pregadores",
+          "texto": "01 · Exegese para pregadores"
+        },
+        {
+          "id": "t26",
+          "onde": "Parágrafo: Módulo 1 do Curso Avançado para Pregadores.…",
+          "texto": "Módulo 1 do Curso Avançado para Pregadores. Cada aula termina com aplicação para a sua prática no púlpito ou na sala."
+        },
+        {
+          "id": "t27",
+          "onde": "Pergunta: 02 · Gêneros bíblicos e como pregá-los",
+          "texto": "02 · Gêneros bíblicos e como pregá-los"
+        },
+        {
+          "id": "t28",
+          "onde": "Parágrafo: Módulo 2 do Curso Avançado para Pregadores.…",
+          "texto": "Módulo 2 do Curso Avançado para Pregadores. Cada aula termina com aplicação para a sua prática no púlpito ou na sala."
+        },
+        {
+          "id": "t29",
+          "onde": "Pergunta: 03 · Pregação expositiva na prática",
+          "texto": "03 · Pregação expositiva na prática"
+        },
+        {
+          "id": "t30",
+          "onde": "Parágrafo: Módulo 3 do Curso Avançado para Pregadores.…",
+          "texto": "Módulo 3 do Curso Avançado para Pregadores. Cada aula termina com aplicação para a sua prática no púlpito ou na sala."
+        },
+        {
+          "id": "t31",
+          "onde": "Pergunta: 04 · Temas difíceis e autoavaliação",
+          "texto": "04 · Temas difíceis e autoavaliação"
+        },
+        {
+          "id": "t32",
+          "onde": "Parágrafo: Módulo 4 do Curso Avançado para Pregadores.…",
+          "texto": "Módulo 4 do Curso Avançado para Pregadores. Cada aula termina com aplicação para a sua prática no púlpito ou na sala."
+        }
+      ]
+    },
+    {
+      "secao": "Pr. Sérgio Soares",
+      "textos": [
+        {
+          "id": "t33",
+          "onde": "Texto: Quem ensina",
+          "texto": "Quem ensina"
+        },
+        {
+          "id": "t34",
+          "onde": "Título: Pr. Sérgio Soares",
+          "texto": "Pr. Sérgio Soares"
+        }
+      ]
+    },
+    {
+      "secao": "{{t34}}",
+      "textos": [
+        {
+          "id": "t35",
+          "onde": "Parágrafo: Pastor, professor e mentor de pregadores. Há…",
+          "texto": "Pastor, professor e mentor de pregadores. Há mais de nove anos ensina teologia e pregação pelo YouTube e, à frente do IBEC, forma obreiros que ensinam com fidelidade ao texto."
+        },
+        {
+          "id": "t36",
+          "onde": "Link/botão: Ver depoimentos de alunos no YouTube ↗",
+          "texto": "Ver depoimentos de alunos no YouTube ↗"
+        },
+        {
+          "id": "t37",
+          "onde": "Pergunta: Preciso saber grego ou hebraico?",
+          "texto": "Preciso saber grego ou hebraico?"
+        },
+        {
+          "id": "t38",
+          "onde": "Parágrafo: Não. Você aprende a usar ferramentas confiáv…",
+          "texto": "Não. Você aprende a usar ferramentas confiáveis sem dominar os idiomas."
+        },
+        {
+          "id": "t39",
+          "onde": "Pergunta: É muito acadêmico?",
+          "texto": "É muito acadêmico?"
+        },
+        {
+          "id": "t40",
+          "onde": "Parágrafo: É profundo, mas voltado ao púlpito: tudo ter…",
+          "texto": "É profundo, mas voltado ao púlpito: tudo termina em aplicação."
+        }
+      ]
+    },
+    {
+      "secao": "Fale comigo e comece hoje",
+      "textos": [
+        {
+          "id": "t45",
+          "onde": "Texto: Seu chamado merece preparo",
+          "texto": "Seu chamado merece preparo"
+        },
+        {
+          "id": "t46",
+          "onde": "Título: Fale comigo e comece hoje",
+          "texto": "Fale comigo e comece hoje"
+        }
+      ]
+    },
+    {
+      "secao": "{{t46}}",
+      "textos": [
+        {
+          "id": "t47",
+          "onde": "Parágrafo: Enviamos o conteúdo completo, os valores e o…",
+          "texto": "Enviamos o conteúdo completo, os valores e o passo a passo da inscrição do Curso Avançado para Pregadores."
+        },
+        {
+          "id": "t48",
+          "onde": "Link/botão: Parcele no cartão",
+          "texto": "Parcele no cartão"
+        },
+        {
+          "id": "t49",
+          "onde": "Texto pequeno: em várias vezes",
+          "texto": "em várias vezes"
+        },
+        {
+          "id": "t50",
+          "onde": "Link/botão: Pague via Pix",
+          "texto": "Pague via Pix"
+        },
+        {
+          "id": "t51",
+          "onde": "Texto pequeno: com desconto",
+          "texto": "com desconto"
+        },
+        {
+          "id": "t52",
+          "onde": "Link/botão: Quero informações",
+          "texto": "Quero informações"
+        },
+        {
+          "id": "t53",
+          "onde": "Texto pequeno: falar no WhatsApp",
+          "texto": "falar no WhatsApp"
+        }
+      ]
+    },
+    {
+      "secao": "Rodapé",
+      "textos": [
+        {
+          "id": "t54",
+          "onde": "Trecho: IBEC · Instituto Bíblico de Ensinamento Cris…",
+          "texto": "IBEC · Instituto Bíblico de Ensinamento Cristão · Rio de Janeiro — RJ"
+        },
+        {
+          "id": "t55",
+          "onde": "Trecho: WhatsApp (21) 97401-3287",
+          "texto": "WhatsApp (21) 97401-3287"
+        }
+      ]
+    }
+  ],
+  "imagens": [
+    {
+      "id": "i1",
+      "onde": "IBEC · Instituto Bíblico de Ensinamento Cristão",
+      "arquivo": "/img/ibec-curso-avancado/imagem-01.webp",
+      "alt": "IBEC · Instituto Bíblico de Ensinamento Cristão"
+    },
+    {
+      "id": "i2",
+      "onde": "Pr. Sérgio Soares ministrando aula",
+      "arquivo": "/img/ibec-curso-avancado/imagem-02.webp",
+      "alt": "Pr. Sérgio Soares ministrando aula"
+    }
+  ],
+  "videos": [
+    {
+      "id": "v1",
+      "onde": "Link de vídeo: {{t36}}",
+      "url": "https://www.youtube.com/playlist?list=PLRSftwdD6GIuozB5oGSc_iNGsgsxqbvMq"
+    }
+  ],
+  "links": [
+    {
+      "id": "l1",
+      "onde": "← Todos os cursos",
+      "url": "/cursos"
+    },
+    {
+      "id": "l2",
+      "onde": "Parcele no cartão em várias vezes",
+      "url": "https://pay.hotmart.com/O24411577A?off=7w0e4rey"
+    },
+    {
+      "id": "l3",
+      "onde": "Pague via Pix com desconto",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Quero%20pagar%20o%20curso%20Curso%20Avan%C3%A7ado%20para%20Pregadores%20VIA%20PIX%20COM%20DESCONTO.%20Pode%20me%20enviar%20a%20chave%20e%20os%20dados%3F"
+    },
+    {
+      "id": "l4",
+      "onde": "Quero informações falar no WhatsApp",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20do%20curso%20Curso%20Avan%C3%A7ado%20para%20Pregadores%20no%20site%20do%20IBEC%20e%20quero%20informa%C3%A7%C3%B5es."
+    },
+    {
+      "id": "l5",
+      "onde": "Curso Médio para Pregadores",
+      "url": "/ibec/curso-medio"
+    },
+    {
+      "id": "l6",
+      "onde": "Seminário de Teologia",
+      "url": "/ibec/seminario-teologia"
+    },
+    {
+      "id": "l7",
+      "onde": "Escola de Líderes",
+      "url": "/ibec/escola-lideres"
+    },
+    {
+      "id": "l8",
+      "onde": "Parcele no cartão em várias vezes",
+      "url": "https://pay.hotmart.com/O24411577A?off=7w0e4rey"
+    },
+    {
+      "id": "l9",
+      "onde": "Pague via Pix com desconto",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Quero%20pagar%20o%20curso%20Curso%20Avan%C3%A7ado%20para%20Pregadores%20VIA%20PIX%20COM%20DESCONTO.%20Pode%20me%20enviar%20a%20chave%20e%20os%20dados%3F"
+    },
+    {
+      "id": "l10",
+      "onde": "Quero informações falar no WhatsApp",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20do%20curso%20Curso%20Avan%C3%A7ado%20para%20Pregadores%20no%20site%20do%20IBEC%20e%20quero%20informa%C3%A7%C3%B5es."
+    }
+  ]
+}

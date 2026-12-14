@@ -1,0 +1,1057 @@
+{
+  "pagina": "Página inicial",
+  "seo": {
+    "titulo": "Pr. Sérgio Soares | Formação bíblica para pregadores",
+    "descricao": "Pr. Sérgio Soares: há mais de 9 anos ensinando pregadores e líderes a abrir a Bíblia e pregar com fidelidade. Veja todos os cursos, ferramentas e depoimentos."
+  },
+  "secoes": [
+    {
+      "secao": "Outros textos",
+      "textos": [
+        {
+          "id": "t1",
+          "onde": "Link/botão: Pular para o conteúdo",
+          "texto": "Pular para o conteúdo"
+        },
+        {
+          "id": "t2",
+          "onde": "Link/botão: Pr. Sérgio Soares",
+          "texto": "Pr. Sérgio Soares"
+        },
+        {
+          "id": "t8",
+          "onde": "Link/botão: Falar no WhatsApp",
+          "texto": "Falar no WhatsApp"
+        },
+        {
+          "id": "t162",
+          "onde": "Link/botão: Saiba mais sobre os cursos",
+          "texto": "Saiba mais sobre os cursos"
+        }
+      ]
+    },
+    {
+      "secao": "Menu do topo",
+      "textos": [
+        {
+          "id": "t3",
+          "onde": "Link/botão: Cursos",
+          "texto": "Cursos"
+        },
+        {
+          "id": "t4",
+          "onde": "Link/botão: Ferramentas",
+          "texto": "Ferramentas"
+        },
+        {
+          "id": "t5",
+          "onde": "Link/botão: Depoimentos",
+          "texto": "Depoimentos"
+        },
+        {
+          "id": "t6",
+          "onde": "Link/botão: Quem sou eu",
+          "texto": "Quem sou eu"
+        },
+        {
+          "id": "t7",
+          "onde": "Link/botão: Dúvidas",
+          "texto": "Dúvidas"
+        },
+        {
+          "id": "t157",
+          "onde": "Link/botão: Cursos",
+          "texto": "Cursos"
+        },
+        {
+          "id": "t158",
+          "onde": "Link/botão: Ferramentas",
+          "texto": "Ferramentas"
+        },
+        {
+          "id": "t159",
+          "onde": "Link/botão: Depoimentos",
+          "texto": "Depoimentos"
+        },
+        {
+          "id": "t160",
+          "onde": "Link/botão: YouTube",
+          "texto": "YouTube"
+        },
+        {
+          "id": "t161",
+          "onde": "Link/botão: WhatsApp",
+          "texto": "WhatsApp"
+        }
+      ]
+    },
+    {
+      "secao": "Você não foi chamado para pregar com medo",
+      "textos": [
+        {
+          "id": "t9",
+          "onde": "Trecho: Formação para pregadores",
+          "texto": "Formação para pregadores"
+        },
+        {
+          "id": "t10",
+          "onde": "Título principal: Você não foi chamado para",
+          "texto": "Você não foi chamado para"
+        }
+      ]
+    },
+    {
+      "secao": "{{t10}} pregar com medo",
+      "textos": [
+        {
+          "id": "t11",
+          "onde": "Destaque: pregar com medo",
+          "texto": "pregar com medo"
+        }
+      ]
+    },
+    {
+      "secao": "{{t10}} {{t11}}",
+      "textos": [
+        {
+          "id": "t12",
+          "onde": "Parágrafo: Ensino pregadores e líderes a abrir a Bíblia…",
+          "texto": "Ensino pregadores e líderes a abrir a Bíblia, entender o texto e entregá-lo ao povo com fidelidade, clareza e coragem. Sem fórmulas vazias. O texto em primeiro lugar."
+        },
+        {
+          "id": "t13",
+          "onde": "Link/botão: Escolher meu caminho",
+          "texto": "Escolher meu caminho"
+        },
+        {
+          "id": "t14",
+          "onde": "Link/botão: Ouvir quem já passou",
+          "texto": "Ouvir quem já passou"
+        },
+        {
+          "id": "t15",
+          "onde": "Texto: 100 mil+",
+          "texto": "100 mil+"
+        },
+        {
+          "id": "t16",
+          "onde": "Trecho: inscritos no YouTube",
+          "texto": "inscritos no YouTube"
+        },
+        {
+          "id": "t17",
+          "onde": "Texto: 3.000+",
+          "texto": "3.000+"
+        },
+        {
+          "id": "t18",
+          "onde": "Trecho: alunos formados",
+          "texto": "alunos formados"
+        },
+        {
+          "id": "t19",
+          "onde": "Texto: 13+",
+          "texto": "13+"
+        },
+        {
+          "id": "t20",
+          "onde": "Trecho: cursos idealizados",
+          "texto": "cursos idealizados"
+        }
+      ]
+    },
+    {
+      "secao": "Pr. Sérgio Soares",
+      "textos": [
+        {
+          "id": "t21",
+          "onde": "Trecho: Quem sou eu",
+          "texto": "Quem sou eu"
+        },
+        {
+          "id": "t22",
+          "onde": "Título: Pr. Sérgio Soares",
+          "texto": "Pr. Sérgio Soares"
+        }
+      ]
+    },
+    {
+      "secao": "{{t22}}",
+      "textos": [
+        {
+          "id": "t23",
+          "onde": "Parágrafo: Sou",
+          "texto": "Sou"
+        },
+        {
+          "id": "t24",
+          "onde": "Destaque: pastor e professor de pregação há mais de 20…",
+          "texto": "pastor e professor de pregação há mais de 20 anos"
+        },
+        {
+          "id": "t25",
+          "onde": "Parágrafo: . Há mais de nove anos ensino teologia e hom…",
+          "texto": ". Há mais de nove anos ensino teologia e homilética pelo YouTube a quem tem a responsabilidade de abrir a Palavra diante do povo."
+        },
+        {
+          "id": "t26",
+          "onde": "Parágrafo: Já idealizei",
+          "texto": "Já idealizei"
+        },
+        {
+          "id": "t27",
+          "onde": "Destaque: mais de 13 cursos",
+          "texto": "mais de 13 cursos"
+        },
+        {
+          "id": "t28",
+          "onde": "Parágrafo: e formei",
+          "texto": "e formei"
+        },
+        {
+          "id": "t29",
+          "onde": "Destaque: mais de 3.000 alunos",
+          "texto": "mais de 3.000 alunos"
+        },
+        {
+          "id": "t30",
+          "onde": "Parágrafo: , entre pregadores iniciantes, professores d…",
+          "texto": ", entre pregadores iniciantes, professores de Escola Bíblica, líderes e pastores que querem preparar melhor cada mensagem."
+        },
+        {
+          "id": "t31",
+          "onde": "Parágrafo: Meu compromisso é simples:",
+          "texto": "Meu compromisso é simples:"
+        },
+        {
+          "id": "t32",
+          "onde": "Destaque: formar pregadores fiéis ao texto",
+          "texto": "formar pregadores fiéis ao texto"
+        },
+        {
+          "id": "t33",
+          "onde": "Parágrafo: , que preguem com preparo e convicção, e não…",
+          "texto": ", que preguem com preparo e convicção, e não por improviso."
+        },
+        {
+          "id": "t34",
+          "onde": "Destaque: 100 mil+",
+          "texto": "100 mil+"
+        },
+        {
+          "id": "t35",
+          "onde": "Trecho: inscritos no YouTube",
+          "texto": "inscritos no YouTube"
+        },
+        {
+          "id": "t36",
+          "onde": "Destaque: 13+",
+          "texto": "13+"
+        },
+        {
+          "id": "t37",
+          "onde": "Trecho: cursos idealizados",
+          "texto": "cursos idealizados"
+        },
+        {
+          "id": "t38",
+          "onde": "Destaque: 3.000+",
+          "texto": "3.000+"
+        },
+        {
+          "id": "t39",
+          "onde": "Trecho: alunos formados",
+          "texto": "alunos formados"
+        },
+        {
+          "id": "t40",
+          "onde": "Destaque: 550+",
+          "texto": "550+"
+        },
+        {
+          "id": "t41",
+          "onde": "Trecho: esboços bíblicos prontos",
+          "texto": "esboços bíblicos prontos"
+        },
+        {
+          "id": "t42",
+          "onde": "Link/botão: Saiba mais sobre os cursos",
+          "texto": "Saiba mais sobre os cursos"
+        }
+      ]
+    },
+    {
+      "secao": "Qual é o seu momento no ministério?",
+      "textos": [
+        {
+          "id": "t43",
+          "onde": "Trecho: Todos os caminhos em um lugar",
+          "texto": "Todos os caminhos em um lugar"
+        },
+        {
+          "id": "t44",
+          "onde": "Título: Qual é o seu momento no ministério?",
+          "texto": "Qual é o seu momento no ministério?"
+        }
+      ]
+    },
+    {
+      "secao": "{{t44}}",
+      "textos": [
+        {
+          "id": "t45",
+          "onde": "Parágrafo: Você pode começar em qualquer etapa. Abaixo…",
+          "texto": "Você pode começar em qualquer etapa. Abaixo estão todos os cursos e programas, organizados pelo que você precisa agora."
+        },
+        {
+          "id": "t46",
+          "onde": "Texto pequeno: Etapa 1",
+          "texto": "Etapa 1"
+        },
+        {
+          "id": "t47",
+          "onde": "Subtítulo: Fundamento",
+          "texto": "Fundamento"
+        },
+        {
+          "id": "t48",
+          "onde": "Parágrafo: Segurança na fé e nos primeiros passos.",
+          "texto": "Segurança na fé e nos primeiros passos."
+        },
+        {
+          "id": "t49",
+          "onde": "Texto pequeno: Etapa 2",
+          "texto": "Etapa 2"
+        },
+        {
+          "id": "t50",
+          "onde": "Subtítulo: Primeiras pregações",
+          "texto": "Primeiras pregações"
+        },
+        {
+          "id": "t51",
+          "onde": "Parágrafo: Método, voz e postura no púlpito.",
+          "texto": "Método, voz e postura no púlpito."
+        },
+        {
+          "id": "t52",
+          "onde": "Texto pequeno: Etapa 3",
+          "texto": "Etapa 3"
+        },
+        {
+          "id": "t53",
+          "onde": "Subtítulo: Profundidade",
+          "texto": "Profundidade"
+        },
+        {
+          "id": "t54",
+          "onde": "Parágrafo: Exegese, doutrina e pregação expositiva.",
+          "texto": "Exegese, doutrina e pregação expositiva."
+        },
+        {
+          "id": "t55",
+          "onde": "Texto pequeno: Etapa 4",
+          "texto": "Etapa 4"
+        },
+        {
+          "id": "t56",
+          "onde": "Subtítulo: Multiplicação",
+          "texto": "Multiplicação"
+        },
+        {
+          "id": "t57",
+          "onde": "Parágrafo: Ensinar, liderar e formar outros.",
+          "texto": "Ensinar, liderar e formar outros."
+        },
+        {
+          "id": "t58",
+          "onde": "Subtítulo: Para começar",
+          "texto": "Para começar"
+        },
+        {
+          "id": "t59",
+          "onde": "Parágrafo: Fundamento da fé e base bíblica.",
+          "texto": "Fundamento da fé e base bíblica."
+        },
+        {
+          "id": "t60",
+          "onde": "Texto pequeno: IBEC · Iniciante",
+          "texto": "IBEC · Iniciante"
+        },
+        {
+          "id": "t61",
+          "onde": "Subtítulo: Aula para Novos Convertidos",
+          "texto": "Aula para Novos Convertidos"
+        },
+        {
+          "id": "t62",
+          "onde": "Parágrafo: Batismo, oração, leitura bíblica e vida na i…",
+          "texto": "Batismo, oração, leitura bíblica e vida na igreja, com segurança para quem acabou de crer."
+        },
+        {
+          "id": "t63",
+          "onde": "Destaque: Ver o curso →",
+          "texto": "Ver o curso →"
+        },
+        {
+          "id": "t64",
+          "onde": "Texto pequeno: IBEC · Básico",
+          "texto": "IBEC · Básico"
+        },
+        {
+          "id": "t65",
+          "onde": "Subtítulo: Curso Básico em Teologia",
+          "texto": "Curso Básico em Teologia"
+        },
+        {
+          "id": "t66",
+          "onde": "Parágrafo: Quem é Deus, a Bíblia, a salvação e a igreja…",
+          "texto": "Quem é Deus, a Bíblia, a salvação e a igreja, explicados em linguagem simples."
+        },
+        {
+          "id": "t67",
+          "onde": "Destaque: Ver o curso →",
+          "texto": "Ver o curso →"
+        },
+        {
+          "id": "t68",
+          "onde": "Texto pequeno: IBEC · Iniciante",
+          "texto": "IBEC · Iniciante"
+        },
+        {
+          "id": "t69",
+          "onde": "Subtítulo: Pregador Iniciante",
+          "texto": "Pregador Iniciante"
+        },
+        {
+          "id": "t70",
+          "onde": "Parágrafo: Como montar sua primeira mensagem: tema, tex…",
+          "texto": "Como montar sua primeira mensagem: tema, texto, esboço e aplicação que edifica."
+        },
+        {
+          "id": "t71",
+          "onde": "Destaque: Ver o curso →",
+          "texto": "Ver o curso →"
+        },
+        {
+          "id": "t72",
+          "onde": "Subtítulo: Para pregar com preparo",
+          "texto": "Para pregar com preparo"
+        },
+        {
+          "id": "t73",
+          "onde": "Parágrafo: Do texto ao púlpito, com método que você rep…",
+          "texto": "Do texto ao púlpito, com método que você repete toda semana."
+        },
+        {
+          "id": "t74",
+          "onde": "Trecho: Seminário · Destaque",
+          "texto": "Seminário · Destaque"
+        },
+        {
+          "id": "t75",
+          "onde": "Texto pequeno: Seminário",
+          "texto": "Seminário"
+        },
+        {
+          "id": "t76",
+          "onde": "Subtítulo: SEBAPP 2027",
+          "texto": "SEBAPP 2027"
+        },
+        {
+          "id": "t77",
+          "onde": "Parágrafo: Seminário Básico para Pregadores: 16 semanas…",
+          "texto": "Seminário Básico para Pregadores: 16 semanas para dar uma saudação com segurança e montar um sermão completo, com começo, meio e fim."
+        },
+        {
+          "id": "t78",
+          "onde": "Destaque: Conhecer o SEBAPP →",
+          "texto": "Conhecer o SEBAPP →"
+        },
+        {
+          "id": "t79",
+          "onde": "Texto pequeno: Curso ao vivo",
+          "texto": "Curso ao vivo"
+        },
+        {
+          "id": "t80",
+          "onde": "Subtítulo: Sermão Expositivo",
+          "texto": "Sermão Expositivo"
+        },
+        {
+          "id": "t81",
+          "onde": "Parágrafo: Aprenda a deixar o texto bíblico conduzir a…",
+          "texto": "Aprenda a deixar o texto bíblico conduzir a pregação, do estudo à mensagem, com aulas ao vivo e feedback da turma."
+        },
+        {
+          "id": "t82",
+          "onde": "Destaque: Ver o curso →",
+          "texto": "Ver o curso →"
+        },
+        {
+          "id": "t83",
+          "onde": "Texto pequeno: IBEC · Prático",
+          "texto": "IBEC · Prático"
+        },
+        {
+          "id": "t84",
+          "onde": "Subtítulo: Oratória para Pregadores",
+          "texto": "Oratória para Pregadores"
+        },
+        {
+          "id": "t85",
+          "onde": "Parágrafo: Voz, dicção, ritmo e presença. Vença o nervo…",
+          "texto": "Voz, dicção, ritmo e presença. Vença o nervosismo e comunique com clareza."
+        },
+        {
+          "id": "t86",
+          "onde": "Destaque: Ver o curso →",
+          "texto": "Ver o curso →"
+        },
+        {
+          "id": "t87",
+          "onde": "Texto pequeno: IBEC · Intermediário",
+          "texto": "IBEC · Intermediário"
+        },
+        {
+          "id": "t88",
+          "onde": "Subtítulo: Curso Médio para Pregadores",
+          "texto": "Curso Médio para Pregadores"
+        },
+        {
+          "id": "t89",
+          "onde": "Parágrafo: Interpretação do texto, tipos de sermão e co…",
+          "texto": "Interpretação do texto, tipos de sermão e construção de séries de mensagens."
+        },
+        {
+          "id": "t90",
+          "onde": "Destaque: Ver o curso →",
+          "texto": "Ver o curso →"
+        },
+        {
+          "id": "t91",
+          "onde": "Texto pequeno: IBEC · Avançado",
+          "texto": "IBEC · Avançado"
+        },
+        {
+          "id": "t92",
+          "onde": "Subtítulo: Curso Avançado para Pregadores",
+          "texto": "Curso Avançado para Pregadores"
+        },
+        {
+          "id": "t93",
+          "onde": "Parágrafo: Hermenêutica aplicada, pregação expositiva e…",
+          "texto": "Hermenêutica aplicada, pregação expositiva e domínio de temas difíceis."
+        },
+        {
+          "id": "t94",
+          "onde": "Destaque: Ver o curso →",
+          "texto": "Ver o curso →"
+        },
+        {
+          "id": "t95",
+          "onde": "Subtítulo: Para ensinar e liderar",
+          "texto": "Para ensinar e liderar"
+        },
+        {
+          "id": "t96",
+          "onde": "Parágrafo: Formação para quem cuida de classes, equipes…",
+          "texto": "Formação para quem cuida de classes, equipes e da própria igreja."
+        },
+        {
+          "id": "t97",
+          "onde": "Texto pequeno: IBEC · Formação",
+          "texto": "IBEC · Formação"
+        },
+        {
+          "id": "t98",
+          "onde": "Subtítulo: Formação de Professores de EBD",
+          "texto": "Formação de Professores de EBD"
+        },
+        {
+          "id": "t99",
+          "onde": "Parágrafo: Didática, plano de aula e condução de classe…",
+          "texto": "Didática, plano de aula e condução de classe para a Escola Bíblica Dominical."
+        },
+        {
+          "id": "t100",
+          "onde": "Destaque: Ver o curso →",
+          "texto": "Ver o curso →"
+        },
+        {
+          "id": "t101",
+          "onde": "Texto pequeno: IBEC · Liderança",
+          "texto": "IBEC · Liderança"
+        },
+        {
+          "id": "t102",
+          "onde": "Subtítulo: Escola de Líderes",
+          "texto": "Escola de Líderes"
+        },
+        {
+          "id": "t103",
+          "onde": "Parágrafo: Caráter, gestão de equipe e visão de ministé…",
+          "texto": "Caráter, gestão de equipe e visão de ministério para quem conduz pessoas."
+        },
+        {
+          "id": "t104",
+          "onde": "Destaque: Ver o curso →",
+          "texto": "Ver o curso →"
+        },
+        {
+          "id": "t105",
+          "onde": "Texto pequeno: IBEC · Avançado",
+          "texto": "IBEC · Avançado"
+        },
+        {
+          "id": "t106",
+          "onde": "Subtítulo: Seminário de Teologia",
+          "texto": "Seminário de Teologia"
+        },
+        {
+          "id": "t107",
+          "onde": "Parágrafo: Teologia sistemática, história da igreja e p…",
+          "texto": "Teologia sistemática, história da igreja e panorama bíblico, em módulos."
+        },
+        {
+          "id": "t108",
+          "onde": "Destaque: Ver o curso →",
+          "texto": "Ver o curso →"
+        },
+        {
+          "id": "t109",
+          "onde": "Texto pequeno: Individual",
+          "texto": "Individual"
+        },
+        {
+          "id": "t110",
+          "onde": "Subtítulo: Mentoria com Pr. Sérgio Soares",
+          "texto": "Mentoria com Pr. Sérgio Soares"
+        },
+        {
+          "id": "t111",
+          "onde": "Parágrafo: Acompanhamento direto e personalizado para o…",
+          "texto": "Acompanhamento direto e personalizado para o seu momento de ministério."
+        },
+        {
+          "id": "t112",
+          "onde": "Destaque: Falar sobre a mentoria →",
+          "texto": "Falar sobre a mentoria →"
+        }
+      ]
+    },
+    {
+      "secao": "Ferramentas e material",
+      "textos": [
+        {
+          "id": "t113",
+          "onde": "Trecho: Para o dia a dia da preparação",
+          "texto": "Para o dia a dia da preparação"
+        },
+        {
+          "id": "t114",
+          "onde": "Título: Ferramentas e material",
+          "texto": "Ferramentas e material"
+        }
+      ]
+    },
+    {
+      "secao": "{{t114}}",
+      "textos": [
+        {
+          "id": "t115",
+          "onde": "Parágrafo: Recursos para estudar, preparar e treinar. U…",
+          "texto": "Recursos para estudar, preparar e treinar. Use junto com os cursos ou por conta própria."
+        },
+        {
+          "id": "t116",
+          "onde": "Texto pequeno: Material",
+          "texto": "Material"
+        },
+        {
+          "id": "t117",
+          "onde": "Subtítulo: Mensagens que Edificam",
+          "texto": "Mensagens que Edificam"
+        },
+        {
+          "id": "t118",
+          "onde": "Parágrafo: Mais de 550 esboços bíblicos estruturados po…",
+          "texto": "Mais de 550 esboços bíblicos estruturados por tipo de culto e tema."
+        },
+        {
+          "id": "t119",
+          "onde": "Destaque: Ver o material →",
+          "texto": "Ver o material →"
+        },
+        {
+          "id": "t120",
+          "onde": "Texto pequeno: YouTube",
+          "texto": "YouTube"
+        },
+        {
+          "id": "t121",
+          "onde": "Subtítulo: Mini curso para pregadores",
+          "texto": "Mini curso para pregadores"
+        },
+        {
+          "id": "t122",
+          "onde": "Parágrafo: Aulas curtas no canal para começar a pensar…",
+          "texto": "Aulas curtas no canal para começar a pensar a pregação antes de entrar em um curso."
+        },
+        {
+          "id": "t123",
+          "onde": "Destaque: Assistir no YouTube ↗",
+          "texto": "Assistir no YouTube ↗"
+        },
+        {
+          "id": "t124",
+          "onde": "Texto pequeno: Área de membros",
+          "texto": "Área de membros"
+        },
+        {
+          "id": "t125",
+          "onde": "Subtítulo: Treine Aqui",
+          "texto": "Treine Aqui"
+        },
+        {
+          "id": "t126",
+          "onde": "Parágrafo: Plataforma de treino de pregação para alunos…",
+          "texto": "Plataforma de treino de pregação para alunos. Entrar com o seu acesso."
+        },
+        {
+          "id": "t127",
+          "onde": "Destaque: Entrar →",
+          "texto": "Entrar →"
+        },
+        {
+          "id": "t128",
+          "onde": "Texto pequeno: Serviço",
+          "texto": "Serviço"
+        },
+        {
+          "id": "t129",
+          "onde": "Subtítulo: Estúdio de Edições",
+          "texto": "Estúdio de Edições"
+        },
+        {
+          "id": "t130",
+          "onde": "Parágrafo: Edição de vídeos e conteúdo para Instagram e…",
+          "texto": "Edição de vídeos e conteúdo para Instagram e TikTok, no mesmo método dos canais do Pr. Sérgio Soares."
+        },
+        {
+          "id": "t131",
+          "onde": "Destaque: Conhecer o serviço →",
+          "texto": "Conhecer o serviço →"
+        }
+      ]
+    },
+    {
+      "secao": "Quem já passou por aqui conta",
+      "textos": [
+        {
+          "id": "t132",
+          "onde": "Trecho: Depoimentos",
+          "texto": "Depoimentos"
+        },
+        {
+          "id": "t133",
+          "onde": "Título: Quem já passou por aqui conta",
+          "texto": "Quem já passou por aqui conta"
+        }
+      ]
+    },
+    {
+      "secao": "{{t133}}",
+      "textos": [
+        {
+          "id": "t134",
+          "onde": "Parágrafo: Pregadores, professores e líderes de todo o…",
+          "texto": "Pregadores, professores e líderes de todo o Brasil falam sobre o que mudou no preparo e no púlpito."
+        },
+        {
+          "id": "t135",
+          "onde": "Link/botão: Ver a playlist completa ↗",
+          "texto": "Ver a playlist completa ↗"
+        }
+      ]
+    },
+    {
+      "secao": "player-box",
+      "textos": [
+        {
+          "id": "t136",
+          "onde": "Botão: Fechar vídeo",
+          "texto": "Fechar vídeo"
+        }
+      ]
+    },
+    {
+      "secao": "Perguntas frequentes",
+      "textos": [
+        {
+          "id": "t137",
+          "onde": "Trecho: Ainda em dúvida?",
+          "texto": "Ainda em dúvida?"
+        },
+        {
+          "id": "t138",
+          "onde": "Título: Perguntas frequentes",
+          "texto": "Perguntas frequentes"
+        }
+      ]
+    },
+    {
+      "secao": "{{t138}}",
+      "textos": [
+        {
+          "id": "t139",
+          "onde": "Parágrafo: Respostas diretas para decidir com calma.",
+          "texto": "Respostas diretas para decidir com calma."
+        },
+        {
+          "id": "t140",
+          "onde": "Pergunta: Não sei por onde começar. Qual curso é para…",
+          "texto": "Não sei por onde começar. Qual curso é para mim?"
+        },
+        {
+          "id": "t141",
+          "onde": "Parágrafo: Pense na etapa em que você está. Se acabou d…",
+          "texto": "Pense na etapa em que você está. Se acabou de crer ou ainda está firmando a fé, comece pelo fundamento. Se já prega, mas trava na preparação, o SEBAPP ou o Pregador Iniciante são bons pontos de partida. Se já prega com frequência e quer profundidade, o Sermão Expositivo ou o Curso Médio. Se você ensina ou lidera, veja a Formação de Professores de EBD e a Escola de Líderes. Na dúvida, chame no WhatsApp e indicamos um caminho."
+        },
+        {
+          "id": "t142",
+          "onde": "Pergunta: Preciso ter formação teológica para acompanh…",
+          "texto": "Preciso ter formação teológica para acompanhar?"
+        },
+        {
+          "id": "t143",
+          "onde": "Parágrafo: Não. Os cursos partem do básico e avançam co…",
+          "texto": "Não. Os cursos partem do básico e avançam com você. Quem já tem seminário também encontra aprofundamento e método organizado."
+        },
+        {
+          "id": "t144",
+          "onde": "Pergunta: Os cursos são ao vivo ou gravados?",
+          "texto": "Os cursos são ao vivo ou gravados?"
+        },
+        {
+          "id": "t145",
+          "onde": "Parágrafo: Depende do curso. O Sermão Expositivo tem au…",
+          "texto": "Depende do curso. O Sermão Expositivo tem aulas ao vivo às segundas, 20h, gravadas para quem não puder assistir. Os demais cursos são online e você estuda no seu ritmo. Os detalhes de cada um estão na página do curso."
+        },
+        {
+          "id": "t146",
+          "onde": "Pergunta: Posso fazer tudo pelo celular?",
+          "texto": "Posso fazer tudo pelo celular?"
+        },
+        {
+          "id": "t147",
+          "onde": "Parágrafo: Sim. As páginas, os cursos e as ferramentas…",
+          "texto": "Sim. As páginas, os cursos e as ferramentas funcionam no celular e no computador."
+        },
+        {
+          "id": "t148",
+          "onde": "Pergunta: Como faço para me matricular ou tirar dúvida…",
+          "texto": "Como faço para me matricular ou tirar dúvidas?"
+        },
+        {
+          "id": "t149",
+          "onde": "Parágrafo: Cada curso tem a sua página, com as formas d…",
+          "texto": "Cada curso tem a sua página, com as formas de inscrição e os valores. Se preferir, fale direto no WhatsApp"
+        },
+        {
+          "id": "t150",
+          "onde": "Link/botão: (21) 97401-3287",
+          "texto": "(21) 97401-3287"
+        }
+      ]
+    },
+    {
+      "secao": "Sua próxima pregação começa aqui",
+      "textos": [
+        {
+          "id": "t151",
+          "onde": "Trecho: Próximo passo",
+          "texto": "Próximo passo"
+        },
+        {
+          "id": "t152",
+          "onde": "Título: Sua próxima pregação começa aqui",
+          "texto": "Sua próxima pregação começa aqui"
+        }
+      ]
+    },
+    {
+      "secao": "{{t152}}",
+      "textos": [
+        {
+          "id": "t153",
+          "onde": "Parágrafo: Conte em que ponto do ministério você está.…",
+          "texto": "Conte em que ponto do ministério você está. Indicamos o caminho certo para o seu momento."
+        },
+        {
+          "id": "t154",
+          "onde": "Link/botão: Falar no WhatsApp",
+          "texto": "Falar no WhatsApp"
+        },
+        {
+          "id": "t155",
+          "onde": "Link/botão: Ver todos os cursos",
+          "texto": "Ver todos os cursos"
+        }
+      ]
+    },
+    {
+      "secao": "Rodapé",
+      "textos": [
+        {
+          "id": "t156",
+          "onde": "Trecho: © 2026 Pr. Sérgio Soares · pastorsergiosoare…",
+          "texto": "© 2026 Pr. Sérgio Soares · pastorsergiosoares.com.br"
+        }
+      ]
+    }
+  ],
+  "imagens": [
+    {
+      "id": "i1",
+      "onde": "Imagem 1",
+      "arquivo": "/img/inicio/imagem-01.webp",
+      "alt": ""
+    },
+    {
+      "id": "i2",
+      "onde": "Pr. Sérgio Soares ministrando aula",
+      "arquivo": "/img/inicio/imagem-02.webp",
+      "alt": "Pr. Sérgio Soares ministrando aula"
+    }
+  ],
+  "videos": [
+    {
+      "id": "v1",
+      "onde": "Link de vídeo: {{t120}} {{t121}} {{t122}} {{t123}}",
+      "url": "https://www.youtube.com/playlist?list=PLRSftwdD6GItpUAOKogaXHNVzBgAAPoer"
+    },
+    {
+      "id": "v2",
+      "onde": "Link de vídeo: {{t135}}",
+      "url": "https://www.youtube.com/playlist?list=PLRSftwdD6GIuozB5oGSc_iNGsgsxqbvMq"
+    },
+    {
+      "id": "v3",
+      "onde": "Link de vídeo: playlist Depoimentos no YouTube",
+      "url": "https://www.youtube.com/playlist?list=PLRSftwdD6GIuozB5oGSc_iNGsgsxqbvMq"
+    },
+    {
+      "id": "v4",
+      "onde": "Link de vídeo: {{t160}}",
+      "url": "https://www.youtube.com/@PrSergioSoares"
+    }
+  ],
+  "links": [
+    {
+      "id": "l1",
+      "onde": "Pr. Sérgio Soares",
+      "url": "/"
+    },
+    {
+      "id": "l2",
+      "onde": "Falar no WhatsApp",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%2C%20Pr.%20S%C3%A9rgio!%20Vim%20pelo%20site%20pastorsergiosoares.com.br%20e%20quero%20saber%20qual%20caminho%20%C3%A9%20o%20certo%20para%20mim."
+    },
+    {
+      "id": "l3",
+      "onde": "IBEC · Iniciante Aula para Novos Convertidos…",
+      "url": "/ibec/novos-convertidos.html"
+    },
+    {
+      "id": "l4",
+      "onde": "IBEC · Básico Curso Básico em Teologia Quem…",
+      "url": "/ibec/basico-teologia.html"
+    },
+    {
+      "id": "l5",
+      "onde": "IBEC · Iniciante Pregador Iniciante Como mon…",
+      "url": "/ibec/pregador-iniciante.html"
+    },
+    {
+      "id": "l6",
+      "onde": "Seminário · Destaque Seminário SEBAPP 2027 S…",
+      "url": "/sebapp"
+    },
+    {
+      "id": "l7",
+      "onde": "Curso ao vivo Sermão Expositivo Aprenda a de…",
+      "url": "/sermao-expositivo"
+    },
+    {
+      "id": "l8",
+      "onde": "IBEC · Prático Oratória para Pregadores Voz,…",
+      "url": "/ibec/oratoria.html"
+    },
+    {
+      "id": "l9",
+      "onde": "IBEC · Intermediário Curso Médio para Pregad…",
+      "url": "/ibec/curso-medio.html"
+    },
+    {
+      "id": "l10",
+      "onde": "IBEC · Avançado Curso Avançado para Pregador…",
+      "url": "/ibec/curso-avancado.html"
+    },
+    {
+      "id": "l11",
+      "onde": "IBEC · Formação Formação de Professores de E…",
+      "url": "/ibec/professores-ebd.html"
+    },
+    {
+      "id": "l12",
+      "onde": "IBEC · Liderança Escola de Líderes Caráter,…",
+      "url": "/ibec/escola-lideres.html"
+    },
+    {
+      "id": "l13",
+      "onde": "IBEC · Avançado Seminário de Teologia Teolog…",
+      "url": "/ibec/seminario-teologia.html"
+    },
+    {
+      "id": "l14",
+      "onde": "Individual Mentoria com Pr. Sérgio Soares Ac…",
+      "url": "/ibec/mentoria.html"
+    },
+    {
+      "id": "l15",
+      "onde": "Material Mensagens que Edificam Mais de 550…",
+      "url": "/mensagens"
+    },
+    {
+      "id": "l16",
+      "onde": "Área de membros Treine Aqui Plataforma de tr…",
+      "url": "https://treine.pastorsergiosoares.com.br"
+    },
+    {
+      "id": "l17",
+      "onde": "Serviço Estúdio de Edições Edição de vídeos…",
+      "url": "/estudio"
+    },
+    {
+      "id": "l18",
+      "onde": "(21) 97401-3287",
+      "url": "https://wa.me/5521974013287"
+    },
+    {
+      "id": "l19",
+      "onde": "Falar no WhatsApp",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%2C%20Pr.%20S%C3%A9rgio!%20Vim%20pelo%20site%20e%20quero%20saber%20qual%20caminho%20%C3%A9%20o%20certo%20para%20mim."
+    },
+    {
+      "id": "l20",
+      "onde": "WhatsApp",
+      "url": "https://wa.me/5521974013287"
+    },
+    {
+      "id": "l21",
+      "onde": "Saiba mais sobre os cursos",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%2C%20Pr.%20S%C3%A9rgio!%20Vim%20pelo%20site%20pastorsergiosoares.com.br%20e%20quero%20saber%20mais%20sobre%20os%20cursos."
+    }
+  ]
+}

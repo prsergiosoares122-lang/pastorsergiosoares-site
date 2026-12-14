@@ -1,0 +1,403 @@
+{
+  "pagina": "IBEC · Curso Médio",
+  "seo": {
+    "titulo": "Curso Médio para Pregadores | IBEC",
+    "descricao": "Sair da repetição dos mesmos textos para construir séries de mensagens com profundidade e sequência."
+  },
+  "secoes": [
+    {
+      "secao": "Outros textos",
+      "textos": [
+        {
+          "id": "t1",
+          "onde": "Link/botão: ← Todos os cursos",
+          "texto": "← Todos os cursos"
+        },
+        {
+          "id": "t5",
+          "onde": "Texto: Intermediário",
+          "texto": "Intermediário"
+        },
+        {
+          "id": "t6",
+          "onde": "Parágrafo: Sair da repetição dos mesmos textos para con…",
+          "texto": "Sair da repetição dos mesmos textos para construir séries de mensagens com profundidade e sequência."
+        },
+        {
+          "id": "t7",
+          "onde": "Link/botão: Parcele no cartão",
+          "texto": "Parcele no cartão"
+        },
+        {
+          "id": "t8",
+          "onde": "Texto pequeno: em várias vezes",
+          "texto": "em várias vezes"
+        },
+        {
+          "id": "t9",
+          "onde": "Link/botão: Pague via Pix",
+          "texto": "Pague via Pix"
+        },
+        {
+          "id": "t10",
+          "onde": "Texto pequeno: com desconto",
+          "texto": "com desconto"
+        },
+        {
+          "id": "t11",
+          "onde": "Link/botão: Quero informações",
+          "texto": "Quero informações"
+        },
+        {
+          "id": "t12",
+          "onde": "Texto pequeno: falar no WhatsApp",
+          "texto": "falar no WhatsApp"
+        },
+        {
+          "id": "t13",
+          "onde": "Texto: Este curso é para você se",
+          "texto": "Este curso é para você se"
+        },
+        {
+          "id": "t14",
+          "onde": "Item de lista: Já prega com alguma frequência e sente que r…",
+          "texto": "Já prega com alguma frequência e sente que repete o mesmo repertório"
+        },
+        {
+          "id": "t15",
+          "onde": "Item de lista: Quer entender o texto no contexto, não apena…",
+          "texto": "Quer entender o texto no contexto, não apenas citá-lo"
+        },
+        {
+          "id": "t16",
+          "onde": "Item de lista: Precisa preparar uma série de mensagens para…",
+          "texto": "Precisa preparar uma série de mensagens para um período"
+        },
+        {
+          "id": "t17",
+          "onde": "Texto: Dentro do curso",
+          "texto": "Dentro do curso"
+        },
+        {
+          "id": "t18",
+          "onde": "Texto: Contexto histórico, literário e cultural do…",
+          "texto": "Contexto histórico, literário e cultural do texto"
+        },
+        {
+          "id": "t19",
+          "onde": "Texto: Tipos de sermão: temático, textual e exposit…",
+          "texto": "Tipos de sermão: temático, textual e expositivo"
+        },
+        {
+          "id": "t20",
+          "onde": "Texto: Como identificar a ideia central de uma pass…",
+          "texto": "Como identificar a ideia central de uma passagem"
+        },
+        {
+          "id": "t21",
+          "onde": "Texto: Como construir uma série de 4 a 8 mensagens",
+          "texto": "Como construir uma série de 4 a 8 mensagens"
+        },
+        {
+          "id": "t22",
+          "onde": "Texto: Uso de ferramentas de estudo e referências c…",
+          "texto": "Uso de ferramentas de estudo e referências cruzadas"
+        },
+        {
+          "id": "t23",
+          "onde": "Texto: Erros de interpretação que passam despercebi…",
+          "texto": "Erros de interpretação que passam despercebidos no púlpito"
+        },
+        {
+          "id": "t24",
+          "onde": "Texto: Módulos",
+          "texto": "Módulos"
+        },
+        {
+          "id": "t25",
+          "onde": "Trecho: 01",
+          "texto": "01"
+        },
+        {
+          "id": "t26",
+          "onde": "Parágrafo: Interpretação: o texto no seu mundo",
+          "texto": "Interpretação: o texto no seu mundo"
+        },
+        {
+          "id": "t27",
+          "onde": "Trecho: 02",
+          "texto": "02"
+        },
+        {
+          "id": "t28",
+          "onde": "Parágrafo: A ideia central e a estrutura",
+          "texto": "A ideia central e a estrutura"
+        },
+        {
+          "id": "t29",
+          "onde": "Trecho: 03",
+          "texto": "03"
+        },
+        {
+          "id": "t30",
+          "onde": "Parágrafo: Tipos de sermão na prática",
+          "texto": "Tipos de sermão na prática"
+        },
+        {
+          "id": "t31",
+          "onde": "Trecho: 04",
+          "texto": "04"
+        },
+        {
+          "id": "t32",
+          "onde": "Parágrafo: Construção de séries",
+          "texto": "Construção de séries"
+        },
+        {
+          "id": "t41",
+          "onde": "Texto: Continue por aqui",
+          "texto": "Continue por aqui"
+        },
+        {
+          "id": "t42",
+          "onde": "Link/botão: Curso Avançado para Pregadores",
+          "texto": "Curso Avançado para Pregadores"
+        },
+        {
+          "id": "t43",
+          "onde": "Link/botão: Pregador Iniciante",
+          "texto": "Pregador Iniciante"
+        },
+        {
+          "id": "t44",
+          "onde": "Link/botão: Seminário de Teologia",
+          "texto": "Seminário de Teologia"
+        }
+      ]
+    },
+    {
+      "secao": "Curso Médio para Pregadores",
+      "textos": [
+        {
+          "id": "t2",
+          "onde": "Texto: Revista do IBEC · Edição 04",
+          "texto": "Revista do IBEC · Edição 04"
+        },
+        {
+          "id": "t3",
+          "onde": "Título principal: Curso Médio para Pregadores",
+          "texto": "Curso Médio para Pregadores"
+        }
+      ]
+    },
+    {
+      "secao": "{{t3}}",
+      "textos": [
+        {
+          "id": "t4",
+          "onde": "Parágrafo: Quando você aprende a interpretar, a Bíblia…",
+          "texto": "Quando você aprende a interpretar, a Bíblia inteira se abre e nunca mais falta assunto."
+        }
+      ]
+    },
+    {
+      "secao": "Pr. Sérgio Soares",
+      "textos": [
+        {
+          "id": "t33",
+          "onde": "Texto: Quem ensina",
+          "texto": "Quem ensina"
+        },
+        {
+          "id": "t34",
+          "onde": "Título: Pr. Sérgio Soares",
+          "texto": "Pr. Sérgio Soares"
+        }
+      ]
+    },
+    {
+      "secao": "{{t34}}",
+      "textos": [
+        {
+          "id": "t35",
+          "onde": "Parágrafo: Pastor, professor e mentor de pregadores. Há…",
+          "texto": "Pastor, professor e mentor de pregadores. Há mais de nove anos ensina teologia e pregação pelo YouTube e, à frente do IBEC, forma obreiros que ensinam com fidelidade ao texto."
+        },
+        {
+          "id": "t36",
+          "onde": "Link/botão: Ver depoimentos de alunos no YouTube ↗",
+          "texto": "Ver depoimentos de alunos no YouTube ↗"
+        },
+        {
+          "id": "t37",
+          "onde": "Pergunta: Preciso ter feito o Pregador Iniciante?",
+          "texto": "Preciso ter feito o Pregador Iniciante?"
+        },
+        {
+          "id": "t38",
+          "onde": "Parágrafo: Não é obrigatório, mas ajuda. Se você já pre…",
+          "texto": "Não é obrigatório, mas ajuda. Se você já prega, pode começar aqui."
+        },
+        {
+          "id": "t39",
+          "onde": "Pergunta: É o curso indicado como \"Revelações Profunda…",
+          "texto": "É o curso indicado como \"Revelações Profundas\"?"
+        },
+        {
+          "id": "t40",
+          "onde": "Parágrafo: Sim, é o mesmo programa.",
+          "texto": "Sim, é o mesmo programa."
+        }
+      ]
+    },
+    {
+      "secao": "Fale comigo e comece hoje",
+      "textos": [
+        {
+          "id": "t45",
+          "onde": "Texto: Seu chamado merece preparo",
+          "texto": "Seu chamado merece preparo"
+        },
+        {
+          "id": "t46",
+          "onde": "Título: Fale comigo e comece hoje",
+          "texto": "Fale comigo e comece hoje"
+        }
+      ]
+    },
+    {
+      "secao": "{{t46}}",
+      "textos": [
+        {
+          "id": "t47",
+          "onde": "Parágrafo: Enviamos o conteúdo completo, os valores e o…",
+          "texto": "Enviamos o conteúdo completo, os valores e o passo a passo da inscrição do Curso Médio para Pregadores."
+        },
+        {
+          "id": "t48",
+          "onde": "Link/botão: Parcele no cartão",
+          "texto": "Parcele no cartão"
+        },
+        {
+          "id": "t49",
+          "onde": "Texto pequeno: em várias vezes",
+          "texto": "em várias vezes"
+        },
+        {
+          "id": "t50",
+          "onde": "Link/botão: Pague via Pix",
+          "texto": "Pague via Pix"
+        },
+        {
+          "id": "t51",
+          "onde": "Texto pequeno: com desconto",
+          "texto": "com desconto"
+        },
+        {
+          "id": "t52",
+          "onde": "Link/botão: Quero informações",
+          "texto": "Quero informações"
+        },
+        {
+          "id": "t53",
+          "onde": "Texto pequeno: falar no WhatsApp",
+          "texto": "falar no WhatsApp"
+        }
+      ]
+    },
+    {
+      "secao": "Rodapé",
+      "textos": [
+        {
+          "id": "t54",
+          "onde": "Trecho: IBEC · Instituto Bíblico de Ensinamento Cris…",
+          "texto": "IBEC · Instituto Bíblico de Ensinamento Cristão · Rio de Janeiro — RJ"
+        },
+        {
+          "id": "t55",
+          "onde": "Trecho: WhatsApp (21) 97401-3287",
+          "texto": "WhatsApp (21) 97401-3287"
+        }
+      ]
+    }
+  ],
+  "imagens": [
+    {
+      "id": "i1",
+      "onde": "IBEC · Instituto Bíblico de Ensinamento Cristão",
+      "arquivo": "/img/ibec-curso-medio/imagem-01.webp",
+      "alt": "IBEC · Instituto Bíblico de Ensinamento Cristão"
+    },
+    {
+      "id": "i2",
+      "onde": "Curso Médio para Pregadores",
+      "arquivo": "/img/ibec-curso-medio/imagem-02.webp",
+      "alt": "Curso Médio para Pregadores"
+    },
+    {
+      "id": "i3",
+      "onde": "Pr. Sérgio Soares ministrando aula",
+      "arquivo": "/img/ibec-curso-medio/imagem-03.webp",
+      "alt": "Pr. Sérgio Soares ministrando aula"
+    }
+  ],
+  "videos": [
+    {
+      "id": "v1",
+      "onde": "Link de vídeo: {{t36}}",
+      "url": "https://www.youtube.com/playlist?list=PLRSftwdD6GIuozB5oGSc_iNGsgsxqbvMq"
+    }
+  ],
+  "links": [
+    {
+      "id": "l1",
+      "onde": "← Todos os cursos",
+      "url": "/cursos"
+    },
+    {
+      "id": "l2",
+      "onde": "Parcele no cartão em várias vezes",
+      "url": "https://pay.hotmart.com/I13871085E?off=0ibxvzw8"
+    },
+    {
+      "id": "l3",
+      "onde": "Pague via Pix com desconto",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Quero%20pagar%20o%20curso%20Curso%20M%C3%A9dio%20para%20Pregadores%20VIA%20PIX%20COM%20DESCONTO.%20Pode%20me%20enviar%20a%20chave%20e%20os%20dados%3F"
+    },
+    {
+      "id": "l4",
+      "onde": "Quero informações falar no WhatsApp",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20do%20curso%20Curso%20M%C3%A9dio%20para%20Pregadores%20no%20site%20do%20IBEC%20e%20quero%20informa%C3%A7%C3%B5es."
+    },
+    {
+      "id": "l5",
+      "onde": "Curso Avançado para Pregadores",
+      "url": "/ibec/curso-avancado"
+    },
+    {
+      "id": "l6",
+      "onde": "Pregador Iniciante",
+      "url": "/ibec/pregador-iniciante"
+    },
+    {
+      "id": "l7",
+      "onde": "Seminário de Teologia",
+      "url": "/ibec/seminario-teologia"
+    },
+    {
+      "id": "l8",
+      "onde": "Parcele no cartão em várias vezes",
+      "url": "https://pay.hotmart.com/I13871085E?off=0ibxvzw8"
+    },
+    {
+      "id": "l9",
+      "onde": "Pague via Pix com desconto",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Quero%20pagar%20o%20curso%20Curso%20M%C3%A9dio%20para%20Pregadores%20VIA%20PIX%20COM%20DESCONTO.%20Pode%20me%20enviar%20a%20chave%20e%20os%20dados%3F"
+    },
+    {
+      "id": "l10",
+      "onde": "Quero informações falar no WhatsApp",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20do%20curso%20Curso%20M%C3%A9dio%20para%20Pregadores%20no%20site%20do%20IBEC%20e%20quero%20informa%C3%A7%C3%B5es."
+    }
+  ]
+}

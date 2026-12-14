@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>{{seo.titulo}}</title>
+<meta content="{{seo.descricao}}" name="description"/>
+<meta content="#0E0D0C" name="theme-color"/>
+<meta content="website" property="og:type"/>
+<meta content="pt_BR" property="og:locale"/>
+<meta content="Pr. Sérgio Soares" property="og:site_name"/>
+<meta content="Pr. Sérgio Soares | Formação bíblica para pregadores" property="og:title"/>
+<meta content="Cursos, ferramentas e depoimentos para quem prega a Palavra. Escolha o caminho certo para o seu momento." property="og:description"/>
+<meta content="https://pastorsergiosoares.com.br/" property="og:url"/>
+<meta content="https://pastorsergiosoares.com.br/logo.png" property="og:image"/>
+<link href="https://pastorsergiosoares.com.br/" rel="canonical"/>
+<link href="logo.png" rel="icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Bebas+Neue&amp;family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Sérgio Soares",
+  "honorificPrefix": "Pr.",
+  "jobTitle": "Pastor e professor de pregação",
+  "url": "https://pastorsergiosoares.com.br/",
+  "image": "https://pastorsergiosoares.com.br/logo.png",
+  "sameAs": ["https://www.youtube.com/@PrSergioSoares"]
+}
+</script>
+<style>
+:root{
+  --preto:#0E0D0C; --preto2:#151311; --card:#181614; --borda:#2a2724;
+  --amarelo:#FFD200; --laranja:#EC8000; --branco:#fff; --cinza:#b9b4ab; --cinza2:#8f8a82;
+  --verde:#25D366;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--preto);color:var(--branco);font-family:Poppins,system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--amarelo);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:16px;top:12px;background:var(--amarelo);color:var(--preto);padding:8px 12px;border-radius:6px;z-index:99}
+
+/* topo */
+.topo{position:sticky;top:0;z-index:50;background:rgba(14,13,12,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--borda)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.marca{display:flex;align-items:center;gap:10px;font-family:'Bebas Neue';font-size:1.45rem;letter-spacing:2px}
+.marca img{width:40px;height:40px;object-fit:contain}
+.menu{display:flex;gap:22px;font-size:.92rem;color:var(--cinza)}
+.menu a:hover{color:var(--amarelo)}
+.btn-topo{background:var(--amarelo);color:var(--preto);font-weight:600;padding:10px 16px;border-radius:6px;font-size:.9rem;white-space:nowrap}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--amarelo);color:var(--preto);font-weight:700;padding:16px 28px;border-radius:8px;transition:transform .15s,background .2s;text-align:center;font-size:1rem}
+.btn:hover{transform:translateY(-2px)}
+.btn-line{background:transparent;color:var(--branco);border:1.5px solid var(--borda)}
+.btn-line:hover{border-color:var(--amarelo);color:var(--amarelo)}
+.btn-wa{background:var(--verde);color:#06210f}
+
+/* hero */
+.hero{padding:76px 0 84px;border-bottom:1px solid var(--borda);background:radial-gradient(900px 420px at 80% -10%,rgba(236,128,0,.14),transparent 60%)}
+.tag{display:inline-block;font-family:'Bebas Neue';letter-spacing:2px;font-size:1.05rem;color:var(--preto);background:var(--laranja);padding:4px 12px;border-radius:3px}
+h1{font-family:Anton;font-weight:400;text-transform:uppercase;font-size:clamp(2.3rem,7vw,4.8rem);line-height:1.04;margin:22px 0 20px;max-width:900px}
+h1 em{font-style:normal;color:var(--amarelo)}
+.lead{max-width:660px;color:var(--cinza);font-size:1.12rem}
+.acoes{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.prova{display:flex;gap:28px;flex-wrap:wrap;margin-top:44px;padding-top:26px;border-top:1px solid var(--borda)}
+.prova div{font-family:Anton;font-size:2rem;color:var(--amarelo);line-height:1}
+.prova span{display:block;font-family:Poppins;font-size:.84rem;color:var(--cinza);margin-top:6px}
+
+/* seções */
+section{padding:76px 0}
+.alt{background:var(--preto2);border-top:1px solid var(--borda);border-bottom:1px solid var(--borda)}
+h2{font-family:Anton;font-weight:400;text-transform:uppercase;font-size:clamp(1.8rem,4.5vw,2.7rem);line-height:1.1;margin-bottom:12px}
+.sub{color:var(--cinza);margin-bottom:38px;max-width:700px}
+.eyebrow{font-family:'Bebas Neue';letter-spacing:2px;color:var(--laranja);font-size:1.1rem}
+
+/* caminho */
+.trilha{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:etapa;border:1px solid var(--borda);border-radius:12px;overflow:hidden}
+.trilha div{padding:26px 22px;background:var(--card);border-right:1px solid var(--borda)}
+.trilha div:last-child{border-right:0}
+.trilha small{font-family:'Bebas Neue';letter-spacing:1.5px;color:var(--laranja);font-size:1rem}
+.trilha h3{font-size:1.08rem;margin:6px 0 6px}
+.trilha p{color:var(--cinza);font-size:.9rem}
+
+/* grupos de cursos */
+.grupo{margin-top:52px}
+.grupo:first-of-type{margin-top:0}
+.grupo-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:20px}
+.grupo-head h3{font-family:Anton;font-weight:400;text-transform:uppercase;font-size:1.55rem;letter-spacing:.5px}
+.grupo-head p{color:var(--cinza);font-size:.95rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--borda);border-radius:12px;padding:26px;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--laranja);transform:translateY(-3px)}
+.card .sel{display:inline-block;width:max-content;font-size:.72rem;letter-spacing:1px;text-transform:uppercase;color:var(--preto);background:var(--amarelo);padding:3px 9px;border-radius:4px;font-weight:700;margin-bottom:12px}
+.card small{font-family:'Bebas Neue';letter-spacing:1.5px;color:var(--laranja);font-size:1rem}
+.card h4{font-size:1.18rem;margin:4px 0 8px;line-height:1.3}
+.card p{color:var(--cinza);font-size:.94rem;flex:1}
+.card b{margin-top:18px;color:var(--amarelo);font-size:.95rem}
+.card.destaque{border-color:var(--laranja);background:linear-gradient(180deg,#221a10,var(--card))}
+
+/* depoimentos */
+.dep-topo{display:flex;align-items:end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:30px}
+.videos{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.vid{background:var(--card);border:1px solid var(--borda);border-radius:10px;overflow:hidden;text-align:left;color:inherit;cursor:pointer;padding:0;font:inherit;display:flex;flex-direction:column}
+.vid:hover{border-color:var(--laranja)}
+.vid .capa{position:relative;aspect-ratio:16/9;background:#000}
+.vid img{width:100%;height:100%;object-fit:cover}
+.vid .play{position:absolute;inset:0;margin:auto;width:54px;height:54px;border-radius:50%;background:rgba(255,210,0,.94);color:var(--preto);display:flex;align-items:center;justify-content:center;font-size:20px;box-shadow:0 4px 16px rgba(0,0,0,.4)}
+.vid .nome{padding:12px 14px 14px;font-size:.92rem;font-weight:600;line-height:1.35}
+.player{position:relative;aspect-ratio:16/9;width:100%;border-radius:10px;overflow:hidden;background:#000;border:1px solid var(--borda)}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.player-box{display:none;margin-bottom:26px}
+.player-box.on{display:block}
+.player-fechar{margin:10px 0 0;background:none;border:0;color:var(--cinza);font:inherit;cursor:pointer;text-decoration:underline}
+
+/* quem sou */
+.quem{display:grid;grid-template-columns:1fr 1.3fr;gap:44px;align-items:center}
+.foto-autoridade{width:100%;max-width:440px;aspect-ratio:4/5;object-fit:cover;border-radius:16px;border:1px solid #C79A45;margin:0 auto;display:block;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.selo-autoridade{aspect-ratio:4/5;max-width:440px;width:100%;margin:0 auto;border-radius:16px;border:1px solid #C79A45;background:radial-gradient(420px 300px at 50% 30%,rgba(236,128,0,.22),transparent 70%),var(--card);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:32px;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.selo-autoridade .play-icon{width:78px;height:56px;border-radius:14px;background:var(--amarelo);color:var(--preto);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:10px}
+.selo-autoridade b{font-family:Anton;font-weight:400;font-size:clamp(3rem,8vw,4.6rem);line-height:1;color:var(--amarelo)}
+.selo-autoridade span{font-size:1.05rem;color:var(--branco)}
+.selo-autoridade small{margin-top:14px;font-size:.88rem;color:var(--cinza2);letter-spacing:.04em}
+.quem .selo{background:var(--card);border:1px solid var(--borda);border-radius:14px;padding:34px;display:flex;align-items:center;justify-content:center}
+.quem .selo img{width:min(260px,80%)}
+.quem p{color:var(--cinza);margin-bottom:14px}
+.quem strong{color:var(--branco)}
+.numeros{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px}
+.numeros div{background:var(--card);border:1px solid var(--borda);border-radius:10px;padding:18px}
+.numeros b{display:block;font-family:Anton;font-weight:400;font-size:2rem;color:var(--amarelo);line-height:1}
+.numeros span{display:block;font-size:.84rem;color:var(--cinza);margin-top:6px}
+
+/* faq */
+.faq{max-width:820px}
+details{border-bottom:1px solid var(--borda);padding:18px 0}
+details:first-child{border-top:1px solid var(--borda)}
+summary{cursor:pointer;font-weight:600;font-size:1.02rem;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--amarelo);font-size:1.4rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--cinza);margin-top:12px}
+
+/* final */
+.final{text-align:center;background:radial-gradient(700px 320px at 50% 0%,rgba(236,128,0,.16),transparent 70%)}
+.final .sub{margin-left:auto;margin-right:auto}
+.final .acoes{justify-content:center}
+footer{border-top:1px solid var(--borda);padding:34px 0;color:var(--cinza2);font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer nav{display:flex;gap:18px;flex-wrap:wrap}
+footer a:hover{color:var(--amarelo)}
+
+/* botão flutuante */
+.flutuante{position:fixed;right:16px;bottom:16px;z-index:60;background:var(--verde);color:#06210f;font-weight:700;padding:13px 18px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.45);font-size:.92rem}
+
+/* responsivo */
+@media(max-width:960px){
+  .trilha{grid-template-columns:1fr 1fr}
+  .trilha div:nth-child(2){border-right:0}
+  .trilha div:nth-child(-n+2){border-bottom:1px solid var(--borda)}
+}
+@media(max-width:820px){
+  .menu{display:none}
+  .quem{grid-template-columns:1fr}
+  .quem .selo{order:-1}
+}
+@media(max-width:600px){
+  .wrap{padding:0 16px}
+  section{padding:56px 0}
+  .hero{padding:48px 0 56px}
+  .btn{width:100%}
+  .acoes .btn-line{width:100%}
+  .trilha{grid-template-columns:1fr}
+  .trilha div{border-right:0;border-bottom:1px solid var(--borda)}
+  .trilha div:last-child{border-bottom:0}
+  .numeros{grid-template-columns:1fr 1fr}
+  .numeros div:last-child{grid-column:1/-1}
+  .prova{gap:22px}
+  .flutuante{right:12px;bottom:12px;padding:12px 14px;font-size:.86rem}
+  .marca{font-size:1.2rem;letter-spacing:1px;white-space:nowrap}
+  .marca img{width:34px;height:34px}
+  .topo .btn-topo{padding:9px 12px;font-size:.84rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">{{t1}}</a>
+<header class="topo">
+<div class="wrap">
+<a aria-label="Pr. Sérgio Soares, página inicial" class="marca" href="{{l1}}"><img alt="{{i1.alt}}" height="40" src="{{i1.arquivo}}" width="40"/>{{t2}}</a>
+<nav aria-label="Principal" class="menu">
+<a href="#caminhos">{{t3}}</a>
+<a href="#ferramentas">{{t4}}</a>
+<a href="#depoimentos">{{t5}}</a>
+<a href="#quem-sou">{{t6}}</a>
+<a href="#duvidas">{{t7}}</a>
+</nav>
+<a class="btn-topo" href="{{l2}}" rel="noopener" target="_blank">{{t8}}</a>
+</div>
+</header>
+<main id="conteudo">
+<div class="hero">
+<div class="wrap">
+<span class="tag">{{t9}}</span>
+<h1>{{t10}} <em>{{t11}}</em></h1>
+<p class="lead">{{t12}}</p>
+<div class="acoes">
+<a class="btn" href="#caminhos">{{t13}}</a>
+<a class="btn btn-line" href="#depoimentos">{{t14}}</a>
+</div>
+<div class="prova">
+<div>{{t15}}<span>{{t16}}</span></div>
+<div>{{t17}}<span>{{t18}}</span></div>
+<div>{{t19}}<span>{{t20}}</span></div>
+</div>
+</div>
+</div>
+<section class="alt" id="quem-sou">
+<div class="wrap quem">
+<img alt="{{i2.alt}}" class="foto-autoridade" height="1200" loading="lazy" src="{{i2.arquivo}}" width="900"/>
+<div>
+<span class="eyebrow">{{t21}}</span>
+<h2>{{t22}}</h2>
+<p>{{t23}} <strong>{{t24}}</strong>{{t25}}</p>
+<p>{{t26}} <strong>{{t27}}</strong> {{t28}} <strong>{{t29}}</strong>{{t30}}</p>
+<p>{{t31}} <strong>{{t32}}</strong>{{t33}}</p>
+<div class="numeros">
+<div><b>{{t34}}</b><span>{{t35}}</span></div>
+<div><b>{{t36}}</b><span>{{t37}}</span></div>
+<div><b>{{t38}}</b><span>{{t39}}</span></div>
+<div><b>{{t40}}</b><span>{{t41}}</span></div>
+</div>
+<a class="btn" href="#caminhos" style="margin-top:28px">{{t42}}</a>
+</div>
+</div>
+</section>
+<section id="caminhos">
+<div class="wrap">
+<span class="eyebrow">{{t43}}</span>
+<h2>{{t44}}</h2>
+<p class="sub">{{t45}}</p>
+<div aria-label="Caminho sugerido de formação" class="trilha">
+<div><small>{{t46}}</small><h3>{{t47}}</h3><p>{{t48}}</p></div>
+<div><small>{{t49}}</small><h3>{{t50}}</h3><p>{{t51}}</p></div>
+<div><small>{{t52}}</small><h3>{{t53}}</h3><p>{{t54}}</p></div>
+<div><small>{{t55}}</small><h3>{{t56}}</h3><p>{{t57}}</p></div>
+</div>
+<div class="grupo" style="margin-top:56px">
+<div class="grupo-head"><h3>{{t58}}</h3><p>{{t59}}</p></div>
+<div class="grid">
+<a class="card" href="{{l3}}"><small>{{t60}}</small><h4>{{t61}}</h4><p>{{t62}}</p><b>{{t63}}</b></a>
+<a class="card" href="{{l4}}"><small>{{t64}}</small><h4>{{t65}}</h4><p>{{t66}}</p><b>{{t67}}</b></a>
+<a class="card" href="{{l5}}"><small>{{t68}}</small><h4>{{t69}}</h4><p>{{t70}}</p><b>{{t71}}</b></a>
+</div>
+</div>
+<div class="grupo">
+<div class="grupo-head"><h3>{{t72}}</h3><p>{{t73}}</p></div>
+<div class="grid">
+<a class="card destaque" href="{{l6}}"><span class="sel">{{t74}}</span><small>{{t75}}</small><h4>{{t76}}</h4><p>{{t77}}</p><b>{{t78}}</b></a>
+<a class="card" href="{{l7}}"><small>{{t79}}</small><h4>{{t80}}</h4><p>{{t81}}</p><b>{{t82}}</b></a>
+<a class="card" href="{{l8}}"><small>{{t83}}</small><h4>{{t84}}</h4><p>{{t85}}</p><b>{{t86}}</b></a>
+<a class="card" href="{{l9}}"><small>{{t87}}</small><h4>{{t88}}</h4><p>{{t89}}</p><b>{{t90}}</b></a>
+<a class="card" href="{{l10}}"><small>{{t91}}</small><h4>{{t92}}</h4><p>{{t93}}</p><b>{{t94}}</b></a>
+</div>
+</div>
+<div class="grupo">
+<div class="grupo-head"><h3>{{t95}}</h3><p>{{t96}}</p></div>
+<div class="grid">
+<a class="card" href="{{l11}}"><small>{{t97}}</small><h4>{{t98}}</h4><p>{{t99}}</p><b>{{t100}}</b></a>
+<a class="card" href="{{l12}}"><small>{{t101}}</small><h4>{{t102}}</h4><p>{{t103}}</p><b>{{t104}}</b></a>
+<a class="card" href="{{l13}}"><small>{{t105}}</small><h4>{{t106}}</h4><p>{{t107}}</p><b>{{t108}}</b></a>
+<a class="card" href="{{l14}}"><small>{{t109}}</small><h4>{{t110}}</h4><p>{{t111}}</p><b>{{t112}}</b></a>
+</div>
+</div>
+</div>
+</section>
+<section class="alt" id="ferramentas">
+<div class="wrap">
+<span class="eyebrow">{{t113}}</span>
+<h2>{{t114}}</h2>
+<p class="sub">{{t115}}</p>
+<div class="grid">
+<a class="card" href="{{l15}}"><small>{{t116}}</small><h4>{{t117}}</h4><p>{{t118}}</p><b>{{t119}}</b></a>
+<a class="card" href="{{v1}}" rel="noopener" target="_blank"><small>{{t120}}</small><h4>{{t121}}</h4><p>{{t122}}</p><b>{{t123}}</b></a>
+<a class="card" href="{{l16}}" rel="noopener" target="_blank"><small>{{t124}}</small><h4>{{t125}}</h4><p>{{t126}}</p><b>{{t127}}</b></a>
+<a class="card" href="{{l17}}"><small>{{t128}}</small><h4>{{t129}}</h4><p>{{t130}}</p><b>{{t131}}</b></a>
+</div>
+</div>
+</section>
+<section id="depoimentos">
+<div class="wrap">
+<div class="dep-topo">
+<div>
+<span class="eyebrow">{{t132}}</span>
+<h2>{{t133}}</h2>
+<p class="sub" style="margin-bottom:0">{{t134}}</p>
+</div>
+<a class="btn btn-line" href="{{v2}}" rel="noopener" target="_blank">{{t135}}</a>
+</div>
+<div class="player-box" id="player-box">
+<div class="player"><iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" id="player" title="Depoimento em vídeo"></iframe></div>
+<button class="player-fechar" id="player-fechar" type="button">{{t136}}</button>
+</div>
+<div class="videos" id="videos"></div>
+<noscript><p class="sub" style="margin-top:20px">Para ver os depoimentos, abra a <a href="{{v3}}" rel="noopener" style="color:var(--amarelo)" target="_blank">playlist Depoimentos no YouTube</a>.</p></noscript>
+</div>
+</section>
+<section id="duvidas">
+<div class="wrap">
+<span class="eyebrow">{{t137}}</span>
+<h2>{{t138}}</h2>
+<p class="sub">{{t139}}</p>
+<div class="faq">
+<details open="">
+<summary>{{t140}}</summary>
+<p>{{t141}}</p>
+</details>
+<details>
+<summary>{{t142}}</summary>
+<p>{{t143}}</p>
+</details>
+<details>
+<summary>{{t144}}</summary>
+<p>{{t145}}</p>
+</details>
+<details>
+<summary>{{t146}}</summary>
+<p>{{t147}}</p>
+</details>
+<details>
+<summary>{{t148}}</summary>
+<p>{{t149}} <a href="{{l18}}" rel="noopener" style="color:var(--amarelo)" target="_blank">{{t150}}</a>.</p>
+</details>
+</div>
+</div>
+</section>
+<section class="final">
+<div class="wrap">
+<span class="eyebrow">{{t151}}</span>
+<h2>{{t152}}</h2>
+<p class="sub">{{t153}}</p>
+<div class="acoes">
+<a class="btn btn-wa" href="{{l19}}" rel="noopener" target="_blank">{{t154}}</a>
+<a class="btn btn-line" href="#caminhos">{{t155}}</a>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<span>{{t156}}</span>
+<nav aria-label="Rodapé">
+<a href="#caminhos">{{t157}}</a>
+<a href="#ferramentas">{{t158}}</a>
+<a href="#depoimentos">{{t159}}</a>
+<a href="{{v4}}" rel="noopener" target="_blank">{{t160}}</a>
+<a href="{{l20}}" rel="noopener" target="_blank">{{t161}}</a>
+</nav>
+</div>
+</footer>
+<a class="flutuante" href="{{l21}}" rel="noopener" target="_blank">{{t162}}</a>
+<script>
+(function(){
+  var PLAYLIST = 'PLRSftwdD6GIuozB5oGSc_iNGsgsxqbvMq';
+  var VIDEOS = [
+    ['I_z2Go_Kj9g','Jocélio Moraes E. SANTO'],
+    ['p7axFe8Js0w','Wellington (RJ)'],
+    ['mJaliWjL8B4','Luiz (BA)'],
+    ['_gkXF6pkdM4','Maria (SP)'],
+    ['Y-A2uN7n-bM','Cilierte de São Paulo'],
+    ['RS5mkxw6v5I','Stephany Fecury (RJ)'],
+    ['QLrekitghl8','Fernando Becário (SP)'],
+    ['BHu-GA5aeA4','Josival (BA)'],
+    ['5cYSCwgMy7o','Diácono Diego (Pernambuco)'],
+    ['fQ5C0cOUZJc','Fábio José'],
+    ['YWK8g1qftDM','Geane (Ceará)'],
+    ['gp5GE465fCw','Ricardo (Rio de Janeiro)'],
+    ['ibKiOcAMMIQ','Tarcísio (SP)'],
+    ['PWVh_DT86hg','Raimundo (BA)'],
+    ['pEfQjVn37RY','Danilo (SP)'],
+    ['SXwfqr6QnWg','Eduardo (RJ)'],
+    ['bB0-vZ0WAX0','Agora sei o que Deus quer comigo'],
+    ['vnaXa9Grxl4','DC. Roberta'],
+    ['HDa86DH-ER8','Irmã Michele']
+  ];
+  var box = document.getElementById('videos');
+  var player = document.getElementById('player');
+  var pbox = document.getElementById('player-box');
+  function fechar(){ pbox.classList.remove('on'); player.src = ''; }
+  function abrir(id){
+    player.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0';
+    pbox.classList.add('on');
+    pbox.scrollIntoView({behavior:'smooth', block:'center'});
+  }
+  VIDEOS.forEach(function(v){
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'vid';
+    b.setAttribute('aria-label', 'Assistir depoimento: ' + v[1]);
+    b.innerHTML = '<span class="capa"><img loading="lazy" width="480" height="270" alt="" src="https://i.ytimg.com/vi/' + v[0] + '/hqdefault.jpg"><span class="play" aria-hidden="true">▶</span></span><span class="nome"></span>';
+    b.querySelector('.nome').textContent = v[1];
+    b.addEventListener('click', function(){ abrir(v[0]); });
+    box.appendChild(b);
+  });
+  document.getElementById('player-fechar').addEventListener('click', fechar);
+})();
+</script>
+<script defer="" src="/_vercel/insights/script.js"></script><script defer="" src="/_vercel/speed-insights/script.js"></script></body>
+</html>

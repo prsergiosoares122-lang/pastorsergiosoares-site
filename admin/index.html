@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Painel · pastorsergiosoares.com.br</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0f1012;--panel:#17181c;--line:#2a2c33;--ink:#f3f1ec;--mute:#a7a9b1;--acc:#e0b45f;--ok:#3ecf8e;--err:#ff6b6b}
+html,body{height:100%}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+button,input,select,textarea{font:inherit}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:#202228;color:var(--ink);cursor:pointer;font-weight:600}
+.btn:hover{border-color:#4a4d57}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#1a1405}
+.btn.pri:disabled{opacity:.45;cursor:not-allowed}
+/* login */
+#login{height:100%;display:grid;place-items:center;padding:20px}
+#login form{width:min(380px,100%);background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:32px;display:grid;gap:16px}
+#login h1{font-size:22px}
+#login p{color:var(--mute);font-size:14px}
+input,select,textarea{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:#0f1012;color:var(--ink);outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--acc)}
+.msg{font-size:14px;min-height:20px}
+.msg.err{color:var(--err)}.msg.ok{color:var(--ok)}
+/* editor */
+#app{display:none;height:100%;grid-template-rows:auto 1fr}
+.bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 14px;background:var(--panel);border-bottom:1px solid var(--line)}
+.bar .brand{font-weight:700;margin-right:6px}
+.bar select{width:auto;min-width:240px;padding:9px 12px}
+.bar .grow{flex:1}
+.bar .status{font-size:13px;color:var(--mute)}
+.bar .status.dirty{color:var(--acc)}
+.views{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.views button{background:none;border:0;color:var(--mute);padding:9px 12px;cursor:pointer}
+.views button.on{background:#2a2c33;color:var(--ink)}
+.stage{position:relative;overflow:hidden;background:#2a2c33;display:flex;justify-content:center}
+iframe{border:0;background:#fff;width:100%;height:100%;transition:width .3s}
+.stage.mobile iframe{width:400px;border-left:1px solid var(--line);border-right:1px solid var(--line)}
+.help{position:absolute;left:14px;bottom:14px;background:rgba(15,16,18,.92);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:13px;color:var(--mute);max-width:330px;pointer-events:none}
+.help b{color:var(--ink)}
+/* gavetas */
+dialog{margin:auto;border:1px solid var(--line);border-radius:16px;background:var(--panel);color:var(--ink);width:min(560px,94vw);padding:24px}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+dialog h2{font-size:18px;margin-bottom:6px}
+dialog p.sub{color:var(--mute);font-size:14px;margin-bottom:16px}
+dialog label{display:grid;gap:6px;font-size:13px;color:var(--mute);margin-bottom:14px}
+dialog .row{display:flex;gap:10px;justify-content:flex-end;margin-top:8px}
+.warn{background:rgba(224,180,95,.12);border:1px solid rgba(224,180,95,.5);color:#f3d79a;border-radius:10px;padding:10px 12px;font-size:13px;margin-bottom:12px;display:none}
+.toast{position:fixed;right:16px;bottom:16px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:14px;display:none;max-width:420px;z-index:9}
+.toast.ok{border-color:var(--ok)}.toast.err{border-color:var(--err)}
+</style>
+</head>
+<body>
+
+<section id="login">
+  <form id="loginForm">
+    <h1>Painel do site</h1>
+    <p>pastorsergiosoares.com.br — acesso do administrador</p>
+    <input type="password" id="senha" placeholder="Senha" autocomplete="current-password" required>
+    <button class="btn pri" type="submit">Entrar</button>
+    <div class="msg" id="loginMsg"></div>
+  </form>
+</section>
+
+<section id="app">
+  <div class="bar">
+    <span class="brand">Painel</span>
+    <select id="pagina" aria-label="Página"></select>
+    <div class="views"><button id="vDesk" class="on">Computador</button><button id="vMob">Celular</button></div>
+    <button class="btn" id="btnSeo">Google</button>
+    <button class="btn" id="btnVid">Vídeos</button>
+    <span class="grow"></span>
+    <span class="status" id="status">Carregando…</span>
+    <button class="btn" id="btnVer">Ver no ar</button>
+    <button class="btn pri" id="btnPub" disabled>Publicar</button>
+    <button class="btn" id="btnSair">Sair</button>
+  </div>
+  <div class="stage" id="stage">
+    <iframe id="frame" title="Página em edição"></iframe>
+    <div class="help"><b>Como editar:</b> clique em qualquer texto e escreva. Clique numa imagem para trocar. Clique num botão ou link para mudar o endereço. Ao terminar, clique em <b>Publicar</b>.</div>
+  </div>
+</section>
+
+<dialog id="dlgLink">
+  <h2 id="dlgLinkTitle">Editar link</h2>
+  <p class="sub" id="dlgLinkSub"></p>
+  <div class="warn" id="dlgLinkWarn"></div>
+  <label>Endereço<input id="dlgLinkUrl"></label>
+  <div class="row"><button class="btn" data-cancel>Cancelar</button><button class="btn pri" id="dlgLinkOk">Aplicar</button></div>
+</dialog>
+
+<dialog id="dlgImg">
+  <h2>Trocar imagem</h2>
+  <p class="sub">A imagem é reduzida automaticamente para carregar rápido.</p>
+  <label>Nova imagem<input type="file" id="dlgImgFile" accept="image/jpeg,image/png,image/webp,image/gif"></label>
+  <label>Descrição da imagem (acessibilidade e Google)<input id="dlgImgAlt"></label>
+  <div class="row"><button class="btn" data-cancel>Cancelar</button><button class="btn pri" id="dlgImgOk">Aplicar</button></div>
+</dialog>
+
+<dialog id="dlgSeo">
+  <h2>Como a página aparece no Google</h2>
+  <p class="sub">Título da aba e descrição que aparece nos resultados de busca.</p>
+  <label>Título<input id="seoTitulo" maxlength="120"></label>
+  <label>Descrição<textarea id="seoDescricao" rows="4" maxlength="320"></textarea></label>
+  <div class="row"><button class="btn" data-cancel>Cancelar</button><button class="btn pri" id="seoOk">Aplicar</button></div>
+</dialog>
+
+<dialog id="dlgVid">
+  <h2>Vídeos do YouTube desta página</h2>
+  <p class="sub">Cole o novo link e clique em Aplicar. Vídeos incorporados usam o formato https://www.youtube.com/embed/CODIGO</p>
+  <div id="vidList"></div>
+  <div class="row"><button class="btn" data-cancel>Cancelar</button><button class="btn pri" id="vidOk">Aplicar</button></div>
+</dialog>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  'use strict';
+  const $ = (s) => document.querySelector(s);
+  const state = { pages: [], key: null, sha: null, c: null, dirty: false, uploads: 0 };
+  const esc = (v) => String(v == null ? '' : v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  const WA = /wa\.me\/(\d+)/;
+
+  function toast(msg, kind){ const t=$('#toast'); t.textContent=msg; t.className='toast '+(kind||''); t.style.display='block'; clearTimeout(t._h); t._h=setTimeout(()=>t.style.display='none', kind==='err'?9000:5000); }
+  function setDirty(v){ state.dirty=v; $('#btnPub').disabled=!v; const s=$('#status'); s.textContent=v?'Alterações não publicadas':'Tudo publicado'; s.className='status'+(v?' dirty':''); }
+
+  async function api(path, opts){
+    const r = await fetch(path, Object.assign({ credentials:'same-origin', headers:{'Content-Type':'application/json'} }, opts||{}));
+    let d={}; try{ d=await r.json(); }catch(e){}
+    if (r.status===401){ showLogin('Sua sessão expirou. Entre novamente.'); throw new Error(d.erro||'Sessão expirada'); }
+    if (!r.ok) throw new Error(d.erro || ('Erro '+r.status));
+    return d;
+  }
+
+  function showLogin(msg){ $('#app').style.display='none'; $('#login').style.display='grid'; if(msg){ const m=$('#loginMsg'); m.textContent=msg; m.className='msg err'; } }
+  async function showApp(){
+    $('#login').style.display='none'; $('#app').style.display='grid';
+    state.pages = await (await fetch('/_admin/pages.json',{cache:'no-store'})).json();
+    $('#pagina').innerHTML = state.pages.map(p=>`<option value="${esc(p.chave)}">${esc(p.rotulo)}</option>`).join('');
+    await openPage(state.pages[0].chave);
+  }
+
+  $('#loginForm').addEventListener('submit', async (e)=>{
+    e.preventDefault(); const m=$('#loginMsg'); m.textContent='Verificando…'; m.className='msg';
+    try{ await api('/api/login',{method:'POST',body:JSON.stringify({senha:$('#senha').value})}); $('#senha').value=''; await showApp(); }
+    catch(err){ m.textContent=err.message; m.className='msg err'; }
+  });
+
+  /* ---------- montagem da página editável ---------- */
+  function render(tpl, c, page){
+    const m = {};
+    m['seo.titulo']=c.seo&&c.seo.titulo; m['seo.descricao']=c.seo&&c.seo.descricao;
+    (c.secoes||[]).forEach(s=>s.textos.forEach(t=>m[t.id]=t.texto));
+    (c.imagens||[]).forEach(i=>{m[i.id+'.arquivo']=i.arquivo; m[i.id+'.alt']=i.alt;});
+    (c.videos||[]).forEach(v=>m[v.id]=v.url);
+    (c.links||[]).forEach(l=>m[l.id]=l.url);
+    let h = tpl.replace(/<script\b[\s\S]*?<\/script>/gi,'');                 // sem scripts no modo de edição
+    h = h.replace(/src="\{\{(i\d+)\.arquivo\}\}"/g,(x,id)=>`src="${esc(m[id+'.arquivo'])}" data-cms-i="${id}"`);
+    h = h.replace(/(href|src)="\{\{(v\d+)\}\}"/g,(x,a,id)=>`${a}="${esc(m[id])}" data-cms-v="${id}"`);
+    h = h.replace(/href="\{\{(l\d+)\}\}"/g,(x,id)=>`href="${esc(m[id])}" data-cms-l="${id}"`);
+    h = h.replace(/\{\{(t\d+)\}\}/g,(x,id)=>`<span data-cms-t="${id}">${esc(m[id])}</span>`);
+    h = h.replace(/\{\{([\w.]+)\}\}/g,(x,k)=>esc(m[k]));
+    const dir = page.saida.includes('/') ? '/'+page.saida.slice(0,page.saida.lastIndexOf('/')+1) : '/';
+    const adminCss = `<style id="cms-style">
+      [data-cms-t]{outline:1px dashed transparent;outline-offset:2px;border-radius:2px;cursor:text;transition:outline-color .15s}
+      [data-cms-t]:hover{outline-color:rgba(224,180,95,.9)}
+      [data-cms-t]:focus{outline:2px solid #e0b45f;background:rgba(224,180,95,.08)}
+      [data-cms-i]{cursor:pointer}[data-cms-i]:hover{outline:3px solid #e0b45f;outline-offset:-3px}
+      [data-cms-l],[data-cms-v]{cursor:pointer}[data-cms-l]:hover,[data-cms-v]:hover{box-shadow:0 0 0 2px #4ea1ff}
+      [data-reveal],.reveal,.fade-up,.fade-in,[class*="reveal"]{opacity:1!important;transform:none!important}
+      .cms-tag{position:fixed;z-index:2147483647;background:#111;color:#fff;font:600 12px system-ui;padding:5px 8px;border-radius:6px;pointer-events:none;display:none}
+    </style>`;
+    h = h.replace(/<head([^>]*)>/i, `<head$1><base href="${dir}">`);
+    h = h.replace(/<\/head>/i, adminCss+'</head>');
+    return h;
+  }
+
+  async function openPage(key){
+    if (state.dirty && !confirm('Há alterações não publicadas nesta página. Trocar mesmo assim e perdê-las?')) { $('#pagina').value=state.key; return; }
+    $('#status').textContent='Carregando…';
+    const page = state.pages.find(p=>p.chave===key);
+    const [tpl, d] = await Promise.all([
+      fetch('/_admin/templates/'+page.template,{cache:'no-store'}).then(r=>r.text()),
+      api('/api/content?pagina='+encodeURIComponent(key))
+    ]);
+    state.key=key; state.sha=d.sha; state.c=d.conteudo; state.page=page;
+    const f=$('#frame');
+    f.onload = ()=>wire(f.contentDocument);
+    f.srcdoc = render(tpl, state.c, page);
+    $('#pagina').value=key; setDirty(false);
+  }
+  $('#pagina').addEventListener('change', e=>openPage(e.target.value).catch(err=>toast(err.message,'err')));
+
+  /* ---------- interação dentro da página ---------- */
+  const findT = (id)=>{ for(const s of state.c.secoes) for(const t of s.textos) if(t.id===id) return t; };
+  const find = (list,id)=>(state.c[list]||[]).find(x=>x.id===id);
+
+  function wire(doc){
+    const tag = doc.createElement('div'); tag.className='cms-tag'; doc.body.appendChild(tag);
+    doc.querySelectorAll('[data-cms-t]').forEach(el=>{
+      try{ el.contentEditable='plaintext-only'; }catch(e){ el.contentEditable='true'; }
+      if (el.contentEditable!=='plaintext-only') el.contentEditable='true';
+      el.spellcheck=true;
+      el.addEventListener('input',()=>{ const t=findT(el.dataset.cmsT); if(t){ t.texto=el.innerText.replace(/\n+$/,''); setDirty(true);} });
+      el.addEventListener('keydown',e=>{ if(e.key==='Enter') e.preventDefault(); });
+      el.addEventListener('paste',e=>{ e.preventDefault(); const txt=(e.clipboardData||window.clipboardData).getData('text/plain'); doc.execCommand('insertText',false,txt.replace(/\s*\n\s*/g,' ')); });
+    });
+    // impede navegação e trata cliques
+    doc.addEventListener('click', e=>{
+      const img = e.target.closest('[data-cms-i]');
+      const txt = e.target.closest('[data-cms-t]');
+      const lnk = e.target.closest('[data-cms-l],[data-cms-v]');
+      const anyA = e.target.closest('a,button,summary,form');
+      if (img){ e.preventDefault(); e.stopPropagation(); return editImage(img); }
+      if (txt && !e.altKey){ if (anyA && anyA.tagName!=='SUMMARY') e.preventDefault(); return; }
+      if (lnk){ e.preventDefault(); e.stopPropagation(); return editLink(lnk); }
+      if (anyA && anyA.tagName!=='SUMMARY') e.preventDefault();
+    }, true);
+    // link dentro do texto: Alt+clique (ou duplo clique na borda) abre o editor do link
+    doc.addEventListener('dblclick', e=>{ const lnk=e.target.closest('[data-cms-l],[data-cms-v]'); if(lnk){ e.preventDefault(); editLink(lnk);} }, true);
+    doc.addEventListener('mouseover', e=>{
+      const el=e.target.closest('[data-cms-i],[data-cms-l],[data-cms-v]'); if(!el){ tag.style.display='none'; return; }
+      const r=el.getBoundingClientRect();
+      tag.textContent = el.dataset.cmsI ? 'Clique para trocar a imagem' : (el.querySelector('[data-cms-t]') ? 'Clique no texto para editar · duplo clique para mudar o link' : 'Clique para mudar o link');
+      tag.style.left=Math.max(6,r.left)+'px'; tag.style.top=Math.max(6,r.top-28)+'px'; tag.style.display='block';
+    });
+    doc.addEventListener('submit', e=>e.preventDefault(), true);
+  }
+
+  function openDlg(d){ d.showModal(); d.querySelectorAll('[data-cancel]').forEach(b=>b.onclick=()=>d.close()); }
+
+  function editLink(el){
+    const isV = !!el.dataset.cmsV, id = el.dataset.cmsV || el.dataset.cmsL;
+    const item = find(isV?'videos':'links', id); if(!item) return;
+    $('#dlgLinkTitle').textContent = isV ? 'Editar vídeo do YouTube' : 'Editar link';
+    $('#dlgLinkSub').textContent = 'Onde: ' + item.onde;
+    const inp=$('#dlgLinkUrl'), warn=$('#dlgLinkWarn'); inp.value=item.url;
+    const check=()=>{
+      const v=inp.value.trim(), oldN=(item.url.match(WA)||[])[1], newN=(v.match(WA)||[])[1];
+      let w='';
+      if (oldN && newN!==oldN) w = newN ? `Atenção: o número do WhatsApp mudou de ${oldN} para ${newN}.` : 'Atenção: este link deixou de ser do WhatsApp.';
+      if (v && !/^(https?:\/\/|mailto:|tel:|\/|#)/i.test(v)) w = 'O endereço precisa começar com https://';
+      if (isV && v && !/youtu\.?be/.test(v)) w = 'Use um link do YouTube.';
+      warn.textContent=w; warn.style.display=w?'block':'none';
+    };
+    inp.oninput=check; check();
+    $('#dlgLinkOk').onclick=()=>{
+      const v=inp.value.trim(); if(!/^(https?:\/\/|mailto:|tel:|\/|#)/i.test(v)) return check();
+      item.url=v; el.setAttribute(el.tagName==='IFRAME'?'src':'href', v); setDirty(true); $('#dlgLink').close();
+    };
+    openDlg($('#dlgLink'));
+  }
+
+  function shrink(file){
+    return new Promise((resolve,reject)=>{
+      if (file.type==='image/gif' || file.type==='image/svg+xml'){ const fr=new FileReader(); fr.onload=()=>resolve({tipo:file.type.includes('gif')?'gif':'svg', dados:fr.result.split(',')[1], preview:fr.result}); fr.onerror=reject; fr.readAsDataURL(file); return; }
+      const img=new Image(); img.onload=()=>{
+        const max=1600, k=Math.min(1,max/img.width), c=document.createElement('canvas');
+        c.width=Math.round(img.width*k); c.height=Math.round(img.height*k);
+        c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+        const url=c.toDataURL('image/webp',0.82);
+        resolve({tipo:'webp', dados:url.split(',')[1], preview:url});
+      }; img.onerror=()=>reject(new Error('Arquivo de imagem inválido.')); img.src=URL.createObjectURL(file);
+    });
+  }
+
+  function editImage(el){
+    const item=find('imagens', el.dataset.cmsI); if(!item) return;
+    $('#dlgImgFile').value=''; $('#dlgImgAlt').value=item.alt||'';
+    $('#dlgImgOk').onclick=async ()=>{
+      const f=$('#dlgImgFile').files[0];
+      item.alt=$('#dlgImgAlt').value; el.setAttribute('alt',item.alt);
+      if (f){
+        $('#dlgImgOk').disabled=true; $('#dlgImgOk').textContent='Enviando…';
+        try{
+          const s=await shrink(f);
+          const r=await api('/api/upload',{method:'POST',body:JSON.stringify({pagina:state.key,tipo:s.tipo,dados:s.dados})});
+          item.arquivo=r.arquivo; el.src=s.preview; el.removeAttribute('srcset');
+          toast('Imagem enviada. Clique em Publicar para colocar no ar.','ok');
+        }catch(err){ toast(err.message,'err'); }
+        $('#dlgImgOk').disabled=false; $('#dlgImgOk').textContent='Aplicar';
+      }
+      setDirty(true); $('#dlgImg').close();
+    };
+    openDlg($('#dlgImg'));
+  }
+
+  $('#btnSeo').onclick=()=>{
+    $('#seoTitulo').value=state.c.seo.titulo||''; $('#seoDescricao').value=state.c.seo.descricao||'';
+    $('#seoOk').onclick=()=>{ state.c.seo.titulo=$('#seoTitulo').value; state.c.seo.descricao=$('#seoDescricao').value; setDirty(true); $('#dlgSeo').close(); };
+    openDlg($('#dlgSeo'));
+  };
+
+  $('#btnVid').onclick=()=>{
+    const vids=state.c.videos||[];
+    if(!vids.length){ toast('Esta página não tem vídeos.'); return; }
+    $('#vidList').innerHTML=vids.map(v=>`<label>${esc(v.onde)}<input data-vid="${esc(v.id)}" value="${esc(v.url)}"></label>`).join('');
+    $('#vidOk').onclick=()=>{
+      let bad=false;
+      $('#vidList').querySelectorAll('input').forEach(i=>{ const v=i.value.trim(); if(!/^https:\/\/(www\.)?(youtube\.com|youtu\.be)\//.test(v)){ bad=true; i.style.borderColor='#ff6b6b'; return; } const it=find('videos',i.dataset.vid); if(it.url!==v){ it.url=v; setDirty(true); const el=$('#frame').contentDocument.querySelector(`[data-cms-v="${it.id}"]`); if(el) el.setAttribute(el.tagName==='IFRAME'?'src':'href',v); } });
+      if(!bad) $('#dlgVid').close(); else toast('Use links do YouTube começando com https://','err');
+    };
+    openDlg($('#dlgVid'));
+  };
+
+  $('#btnPub').onclick=async ()=>{
+    const b=$('#btnPub'); b.disabled=true; $('#status').textContent='Publicando…';
+    try{
+      const r=await api('/api/save',{method:'POST',body:JSON.stringify({pagina:state.key, sha:state.sha, conteudo:state.c})});
+      state.sha=r.sha; setDirty(false);
+      toast('Publicado. O site atualiza em cerca de 1 minuto.','ok');
+    }catch(err){ b.disabled=false; $('#status').textContent='Falha ao publicar'; toast(err.message,'err'); }
+  };
+
+  $('#btnVer').onclick=()=>{ const p=state.page; window.open('/'+p.saida.replace(/index\.html$/,'').replace(/\.html$/,''),'_blank','noopener'); };
+  $('#btnSair').onclick=async ()=>{ if(state.dirty && !confirm('Sair sem publicar as alterações?')) return; await fetch('/api/logout',{method:'POST'}); location.reload(); };
+  $('#vDesk').onclick=()=>{ $('#stage').classList.remove('mobile'); $('#vDesk').classList.add('on'); $('#vMob').classList.remove('on'); };
+  $('#vMob').onclick=()=>{ $('#stage').classList.add('mobile'); $('#vMob').classList.add('on'); $('#vDesk').classList.remove('on'); };
+  window.addEventListener('beforeunload', e=>{ if(state.dirty){ e.preventDefault(); e.returnValue=''; } });
+
+  // sessão ativa? entra direto
+  fetch('/api/content',{credentials:'same-origin'}).then(r=>{ if(r.ok) showApp(); }).catch(()=>{});
+})();
+</script>
+</body>
+</html>

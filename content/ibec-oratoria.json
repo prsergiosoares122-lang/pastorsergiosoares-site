@@ -1,0 +1,398 @@
+{
+  "pagina": "IBEC · Oratória para Pregadores",
+  "seo": {
+    "titulo": "Oratória para Pregadores | IBEC",
+    "descricao": "Falar com voz firme, dicção clara e presença, sem tremer, sem correr e sem depender de papel."
+  },
+  "secoes": [
+    {
+      "secao": "Outros textos",
+      "textos": [
+        {
+          "id": "t1",
+          "onde": "Link/botão: ← Todos os cursos",
+          "texto": "← Todos os cursos"
+        },
+        {
+          "id": "t34",
+          "onde": "Pergunta: Serve para professor de EBD e líder de célul…",
+          "texto": "Serve para professor de EBD e líder de célula?"
+        },
+        {
+          "id": "t35",
+          "onde": "Parágrafo: Serve para qualquer pessoa que fala em públi…",
+          "texto": "Serve para qualquer pessoa que fala em público na igreja."
+        },
+        {
+          "id": "t36",
+          "onde": "Pergunta: Tem exercícios práticos?",
+          "texto": "Tem exercícios práticos?"
+        },
+        {
+          "id": "t37",
+          "onde": "Parágrafo: Sim, exercícios diários de voz e ensaio guia…",
+          "texto": "Sim, exercícios diários de voz e ensaio guiado."
+        },
+        {
+          "id": "t38",
+          "onde": "Texto: Continue por aqui",
+          "texto": "Continue por aqui"
+        },
+        {
+          "id": "t39",
+          "onde": "Link/botão: Pregador Iniciante",
+          "texto": "Pregador Iniciante"
+        },
+        {
+          "id": "t40",
+          "onde": "Link/botão: Curso Médio para Pregadores",
+          "texto": "Curso Médio para Pregadores"
+        },
+        {
+          "id": "t41",
+          "onde": "Link/botão: Curso Básico em Teologia",
+          "texto": "Curso Básico em Teologia"
+        }
+      ]
+    },
+    {
+      "secao": "Oratória para Pregadores",
+      "textos": [
+        {
+          "id": "t2",
+          "onde": "Texto: 03",
+          "texto": "03"
+        },
+        {
+          "id": "t3",
+          "onde": "Texto: Prático · Curso 03",
+          "texto": "Prático · Curso 03"
+        },
+        {
+          "id": "t4",
+          "onde": "Título principal: Oratória para Pregadores",
+          "texto": "Oratória para Pregadores"
+        }
+      ]
+    },
+    {
+      "secao": "{{t4}}",
+      "textos": [
+        {
+          "id": "t5",
+          "onde": "Parágrafo: Medo de falar não passa esperando: passa com…",
+          "texto": "Medo de falar não passa esperando: passa com técnica e repetição guiada."
+        },
+        {
+          "id": "t6",
+          "onde": "Parágrafo: Falar com voz firme, dicção clara e presença…",
+          "texto": "Falar com voz firme, dicção clara e presença, sem tremer, sem correr e sem depender de papel."
+        },
+        {
+          "id": "t7",
+          "onde": "Link/botão: Parcele no cartão",
+          "texto": "Parcele no cartão"
+        },
+        {
+          "id": "t8",
+          "onde": "Texto pequeno: em várias vezes",
+          "texto": "em várias vezes"
+        },
+        {
+          "id": "t9",
+          "onde": "Link/botão: Pague via Pix",
+          "texto": "Pague via Pix"
+        },
+        {
+          "id": "t10",
+          "onde": "Texto pequeno: com desconto",
+          "texto": "com desconto"
+        },
+        {
+          "id": "t11",
+          "onde": "Link/botão: Quero informações",
+          "texto": "Quero informações"
+        },
+        {
+          "id": "t12",
+          "onde": "Texto pequeno: falar no WhatsApp",
+          "texto": "falar no WhatsApp"
+        }
+      ]
+    },
+    {
+      "secao": "Dentro do curso",
+      "textos": [
+        {
+          "id": "t13",
+          "onde": "Texto: O que você vai aprender",
+          "texto": "O que você vai aprender"
+        },
+        {
+          "id": "t14",
+          "onde": "Título: Dentro do curso",
+          "texto": "Dentro do curso"
+        }
+      ]
+    },
+    {
+      "secao": "{{t14}}",
+      "textos": [
+        {
+          "id": "t15",
+          "onde": "Texto: Respiração e apoio da voz para não perder o…",
+          "texto": "Respiração e apoio da voz para não perder o ar"
+        },
+        {
+          "id": "t16",
+          "onde": "Texto: Dicção, ritmo e o poder da pausa",
+          "texto": "Dicção, ritmo e o poder da pausa"
+        },
+        {
+          "id": "t17",
+          "onde": "Texto: Postura, gesto e domínio do olhar",
+          "texto": "Postura, gesto e domínio do olhar"
+        },
+        {
+          "id": "t18",
+          "onde": "Texto: Como usar o microfone a seu favor",
+          "texto": "Como usar o microfone a seu favor"
+        },
+        {
+          "id": "t19",
+          "onde": "Texto: Técnicas para controlar o nervosismo antes e…",
+          "texto": "Técnicas para controlar o nervosismo antes e durante"
+        },
+        {
+          "id": "t20",
+          "onde": "Texto: Como falar sem ler, com um esboço de uma pág…",
+          "texto": "Como falar sem ler, com um esboço de uma página"
+        },
+        {
+          "id": "t21",
+          "onde": "Texto: Módulos",
+          "texto": "Módulos"
+        },
+        {
+          "id": "t22",
+          "onde": "Trecho: 01 · Voz: respiração e projeção",
+          "texto": "01 · Voz: respiração e projeção"
+        },
+        {
+          "id": "t23",
+          "onde": "Trecho: 02 · Dicção e ritmo",
+          "texto": "02 · Dicção e ritmo"
+        },
+        {
+          "id": "t24",
+          "onde": "Trecho: 03 · Corpo, olhar e presença",
+          "texto": "03 · Corpo, olhar e presença"
+        },
+        {
+          "id": "t25",
+          "onde": "Trecho: 04 · Controle emocional e ensaio",
+          "texto": "04 · Controle emocional e ensaio"
+        }
+      ]
+    },
+    {
+      "secao": "Pr. Sérgio Soares",
+      "textos": [
+        {
+          "id": "t26",
+          "onde": "Texto: Este curso é para você se",
+          "texto": "Este curso é para você se"
+        },
+        {
+          "id": "t27",
+          "onde": "Item de lista: Sente a voz travar, a boca secar e as mãos s…",
+          "texto": "Sente a voz travar, a boca secar e as mãos suarem no púlpito"
+        },
+        {
+          "id": "t28",
+          "onde": "Item de lista: É ouvido, mas percebe a congregação dispersa",
+          "texto": "É ouvido, mas percebe a congregação dispersa"
+        },
+        {
+          "id": "t29",
+          "onde": "Item de lista: Quer parar de ler a mensagem e passar a cond…",
+          "texto": "Quer parar de ler a mensagem e passar a conduzi-la"
+        },
+        {
+          "id": "t30",
+          "onde": "Texto: Quem ensina",
+          "texto": "Quem ensina"
+        },
+        {
+          "id": "t31",
+          "onde": "Título: Pr. Sérgio Soares",
+          "texto": "Pr. Sérgio Soares"
+        }
+      ]
+    },
+    {
+      "secao": "{{t31}}",
+      "textos": [
+        {
+          "id": "t32",
+          "onde": "Parágrafo: Pastor, professor e mentor de pregadores. Há…",
+          "texto": "Pastor, professor e mentor de pregadores. Há mais de nove anos ensina teologia e pregação pelo YouTube e, à frente do IBEC, forma obreiros que ensinam com fidelidade ao texto."
+        },
+        {
+          "id": "t33",
+          "onde": "Link/botão: Ver depoimentos de alunos no YouTube ↗",
+          "texto": "Ver depoimentos de alunos no YouTube ↗"
+        }
+      ]
+    },
+    {
+      "secao": "Fale comigo e comece hoje",
+      "textos": [
+        {
+          "id": "t42",
+          "onde": "Texto: Seu chamado merece preparo",
+          "texto": "Seu chamado merece preparo"
+        },
+        {
+          "id": "t43",
+          "onde": "Título: Fale comigo e comece hoje",
+          "texto": "Fale comigo e comece hoje"
+        }
+      ]
+    },
+    {
+      "secao": "{{t43}}",
+      "textos": [
+        {
+          "id": "t44",
+          "onde": "Parágrafo: Enviamos o conteúdo completo, os valores e o…",
+          "texto": "Enviamos o conteúdo completo, os valores e o passo a passo da inscrição do Oratória para Pregadores."
+        },
+        {
+          "id": "t45",
+          "onde": "Link/botão: Parcele no cartão",
+          "texto": "Parcele no cartão"
+        },
+        {
+          "id": "t46",
+          "onde": "Texto pequeno: em várias vezes",
+          "texto": "em várias vezes"
+        },
+        {
+          "id": "t47",
+          "onde": "Link/botão: Pague via Pix",
+          "texto": "Pague via Pix"
+        },
+        {
+          "id": "t48",
+          "onde": "Texto pequeno: com desconto",
+          "texto": "com desconto"
+        },
+        {
+          "id": "t49",
+          "onde": "Link/botão: Quero informações",
+          "texto": "Quero informações"
+        },
+        {
+          "id": "t50",
+          "onde": "Texto pequeno: falar no WhatsApp",
+          "texto": "falar no WhatsApp"
+        }
+      ]
+    },
+    {
+      "secao": "Rodapé",
+      "textos": [
+        {
+          "id": "t51",
+          "onde": "Trecho: IBEC · Instituto Bíblico de Ensinamento Cris…",
+          "texto": "IBEC · Instituto Bíblico de Ensinamento Cristão · Rio de Janeiro — RJ"
+        },
+        {
+          "id": "t52",
+          "onde": "Trecho: WhatsApp (21) 97401-3287",
+          "texto": "WhatsApp (21) 97401-3287"
+        }
+      ]
+    }
+  ],
+  "imagens": [
+    {
+      "id": "i1",
+      "onde": "IBEC · Instituto Bíblico de Ensinamento Cristão",
+      "arquivo": "/img/ibec-oratoria/imagem-01.webp",
+      "alt": "IBEC · Instituto Bíblico de Ensinamento Cristão"
+    },
+    {
+      "id": "i2",
+      "onde": "Oratória para Pregadores",
+      "arquivo": "/img/ibec-oratoria/imagem-02.webp",
+      "alt": "Oratória para Pregadores"
+    },
+    {
+      "id": "i3",
+      "onde": "Pr. Sérgio Soares ministrando aula",
+      "arquivo": "/img/ibec-oratoria/imagem-03.webp",
+      "alt": "Pr. Sérgio Soares ministrando aula"
+    }
+  ],
+  "videos": [
+    {
+      "id": "v1",
+      "onde": "Link de vídeo: {{t33}}",
+      "url": "https://www.youtube.com/playlist?list=PLRSftwdD6GIuozB5oGSc_iNGsgsxqbvMq"
+    }
+  ],
+  "links": [
+    {
+      "id": "l1",
+      "onde": "← Todos os cursos",
+      "url": "/cursos"
+    },
+    {
+      "id": "l2",
+      "onde": "Parcele no cartão em várias vezes",
+      "url": "https://pay.hotmart.com/O98228639N"
+    },
+    {
+      "id": "l3",
+      "onde": "Pague via Pix com desconto",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Quero%20pagar%20o%20curso%20Orat%C3%B3ria%20para%20Pregadores%20VIA%20PIX%20COM%20DESCONTO.%20Pode%20me%20enviar%20a%20chave%20e%20os%20dados%3F"
+    },
+    {
+      "id": "l4",
+      "onde": "Quero informações falar no WhatsApp",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20do%20curso%20Orat%C3%B3ria%20para%20Pregadores%20no%20site%20do%20IBEC%20e%20quero%20informa%C3%A7%C3%B5es."
+    },
+    {
+      "id": "l5",
+      "onde": "Pregador Iniciante",
+      "url": "/ibec/pregador-iniciante"
+    },
+    {
+      "id": "l6",
+      "onde": "Curso Médio para Pregadores",
+      "url": "/ibec/curso-medio"
+    },
+    {
+      "id": "l7",
+      "onde": "Curso Básico em Teologia",
+      "url": "/ibec/basico-teologia"
+    },
+    {
+      "id": "l8",
+      "onde": "Parcele no cartão em várias vezes",
+      "url": "https://pay.hotmart.com/O98228639N"
+    },
+    {
+      "id": "l9",
+      "onde": "Pague via Pix com desconto",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Quero%20pagar%20o%20curso%20Orat%C3%B3ria%20para%20Pregadores%20VIA%20PIX%20COM%20DESCONTO.%20Pode%20me%20enviar%20a%20chave%20e%20os%20dados%3F"
+    },
+    {
+      "id": "l10",
+      "onde": "Quero informações falar no WhatsApp",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20do%20curso%20Orat%C3%B3ria%20para%20Pregadores%20no%20site%20do%20IBEC%20e%20quero%20informa%C3%A7%C3%B5es."
+    }
+  ]
+}

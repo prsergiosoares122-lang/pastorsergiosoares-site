@@ -1,0 +1,872 @@
+{
+  "pagina": "SEBAPP 2027",
+  "seo": {
+    "titulo": "SEBAPP 2027 · Seminário Básico para Pregadores",
+    "descricao": "Aprenda a pregar com segurança em 16 semanas: aulas de 10 minutos, exercício corrigido na hora e uma aula ao vivo por semana. Black Friday: R$ 97."
+  },
+  "secoes": [
+    {
+      "secao": "faixa",
+      "textos": [
+        {
+          "id": "t1",
+          "onde": "Texto: BLACK FRIDAY:",
+          "texto": "BLACK FRIDAY:"
+        },
+        {
+          "id": "t2",
+          "onde": "Destaque: R$ 97",
+          "texto": "R$ 97"
+        },
+        {
+          "id": "t3",
+          "onde": "Texto: acaba em",
+          "texto": "acaba em"
+        }
+      ]
+    },
+    {
+      "secao": "Você sente o chamado, mas trava na hora de montar…",
+      "textos": [
+        {
+          "id": "t4",
+          "onde": "Trecho: SEBAPP 2027 · Seminário Básico para Pregador…",
+          "texto": "SEBAPP 2027 · Seminário Básico para Pregadores"
+        },
+        {
+          "id": "t5",
+          "onde": "Título principal: Você sente o chamado, mas trava na hora de m…",
+          "texto": "Você sente o chamado, mas trava na hora de montar a mensagem?"
+        }
+      ]
+    },
+    {
+      "secao": "{{t5}}",
+      "textos": [
+        {
+          "id": "t6",
+          "onde": "Parágrafo: Em 16 semanas você aprende a dar uma saudaçã…",
+          "texto": "Em 16 semanas você aprende a dar uma saudação de 5 minutos com segurança e a montar um sermão completo, com começo, meio e fim. Com aulas de 10 minutos que cabem no seu dia, exercício corrigido na hora e uma aula ao vivo por semana."
+        },
+        {
+          "id": "t7",
+          "onde": "Parágrafo: Pr. Sérgio Soares em aula: conhecimento, unç…",
+          "texto": "Pr. Sérgio Soares em aula: conhecimento, unção e técnica."
+        },
+        {
+          "id": "t8",
+          "onde": "Link/botão: QUERO MINHA VAGA POR R$ 97",
+          "texto": "QUERO MINHA VAGA POR R$ 97"
+        },
+        {
+          "id": "t9",
+          "onde": "Parágrafo: O R$ 97 sai do ar em",
+          "texto": "O R$ 97 sai do ar em"
+        },
+        {
+          "id": "t10",
+          "onde": "Texto pequeno: dias",
+          "texto": "dias"
+        },
+        {
+          "id": "t11",
+          "onde": "Texto pequeno: horas",
+          "texto": "horas"
+        },
+        {
+          "id": "t12",
+          "onde": "Texto pequeno: min",
+          "texto": "min"
+        },
+        {
+          "id": "t13",
+          "onde": "Texto pequeno: seg",
+          "texto": "seg"
+        },
+        {
+          "id": "t14",
+          "onde": "Parágrafo: Início: segunda, 11 de janeiro de 2027, às 2…",
+          "texto": "Início: segunda, 11 de janeiro de 2027, às 20h · Certificado de 30 horas"
+        }
+      ]
+    },
+    {
+      "secao": "O problema nunca foi falta de chamado. É falta de…",
+      "textos": [
+        {
+          "id": "t15",
+          "onde": "Trecho: Você se identifica?",
+          "texto": "Você se identifica?"
+        },
+        {
+          "id": "t16",
+          "onde": "Título: O problema nunca foi falta de chamado. É fal…",
+          "texto": "O problema nunca foi falta de chamado. É falta de estrutura."
+        }
+      ]
+    },
+    {
+      "secao": "{{t16}}",
+      "textos": [
+        {
+          "id": "t17",
+          "onde": "Item de lista: Te dão o microfone de surpresa e dá branco.",
+          "texto": "Te dão o microfone de surpresa e dá branco."
+        },
+        {
+          "id": "t18",
+          "onde": "Item de lista: Você até tem uma mensagem no coração, mas nã…",
+          "texto": "Você até tem uma mensagem no coração, mas não sabe organizar."
+        },
+        {
+          "id": "t19",
+          "onde": "Item de lista: A saudação era para 5 minutos e virou 15.",
+          "texto": "A saudação era para 5 minutos e virou 15."
+        },
+        {
+          "id": "t20",
+          "onde": "Item de lista: A timidez te trava justamente na hora H.",
+          "texto": "A timidez te trava justamente na hora H."
+        },
+        {
+          "id": "t21",
+          "onde": "Item de lista: Você depende de esboço pronto da internet e…",
+          "texto": "Você depende de esboço pronto da internet e sente que aquilo não é seu."
+        },
+        {
+          "id": "t22",
+          "onde": "Parágrafo: Isso tem nome e tem solução. A técnica se ap…",
+          "texto": "Isso tem nome e tem solução. A técnica se aprende. O SEBAPP chega à sua 14ª turma, e o IBEC já formou mais de 2.760 alunos, muitos começando do zero."
+        }
+      ]
+    },
+    {
+      "secao": "Um curso feito para quem trabalha, tem pouco temp…",
+      "textos": [
+        {
+          "id": "t23",
+          "onde": "Trecho: O SEBAPP mudou",
+          "texto": "O SEBAPP mudou"
+        },
+        {
+          "id": "t24",
+          "onde": "Título: Um curso feito para quem trabalha, tem pouco…",
+          "texto": "Um curso feito para quem trabalha, tem pouco tempo e estuda pelo celular"
+        }
+      ]
+    },
+    {
+      "secao": "{{t24}}",
+      "textos": [
+        {
+          "id": "t25",
+          "onde": "Trecho: 10 minutos",
+          "texto": "10 minutos"
+        },
+        {
+          "id": "t26",
+          "onde": "Subtítulo: Aulas curtas",
+          "texto": "Aulas curtas"
+        },
+        {
+          "id": "t27",
+          "onde": "Parágrafo: 4 aulas de 10 minutos por semana. Uma por di…",
+          "texto": "4 aulas de 10 minutos por semana. Uma por dia, no almoço ou no ônibus."
+        },
+        {
+          "id": "t28",
+          "onde": "Trecho: Na hora",
+          "texto": "Na hora"
+        },
+        {
+          "id": "t29",
+          "onde": "Subtítulo: Exercício corrigido",
+          "texto": "Exercício corrigido"
+        },
+        {
+          "id": "t30",
+          "onde": "Parágrafo: Depois de cada aula, um exercício rápido com…",
+          "texto": "Depois de cada aula, um exercício rápido com a resposta comentada na hora."
+        },
+        {
+          "id": "t31",
+          "onde": "Trecho: Toda semana",
+          "texto": "Toda semana"
+        },
+        {
+          "id": "t32",
+          "onde": "Subtítulo: Tarefa com correção",
+          "texto": "Tarefa com correção"
+        },
+        {
+          "id": "t33",
+          "onde": "Parágrafo: Você monta, grava e recebe a correção em min…",
+          "texto": "Você monta, grava e recebe a correção em minutos, no padrão do Pr. Sérgio, com revisão dele."
+        },
+        {
+          "id": "t34",
+          "onde": "Trecho: Segunda, 20h",
+          "texto": "Segunda, 20h"
+        },
+        {
+          "id": "t35",
+          "onde": "Subtítulo: Aula ao vivo",
+          "texto": "Aula ao vivo"
+        },
+        {
+          "id": "t36",
+          "onde": "Parágrafo: As aulas da semana passam ao vivo, com o pro…",
+          "texto": "As aulas da semana passam ao vivo, com o professor presente, e no fim tem correção de tarefas reais da turma."
+        },
+        {
+          "id": "t37",
+          "onde": "Trecho: Pouca internet?",
+          "texto": "Pouca internet?"
+        },
+        {
+          "id": "t38",
+          "onde": "Subtítulo: Aula em áudio",
+          "texto": "Aula em áudio"
+        },
+        {
+          "id": "t39",
+          "onde": "Parágrafo: Receba o áudio da aula pelo WhatsApp e um re…",
+          "texto": "Receba o áudio da aula pelo WhatsApp e um resumo em PDF para o seu fichário."
+        },
+        {
+          "id": "t40",
+          "onde": "Trecho: Ninguém fica para trás",
+          "texto": "Ninguém fica para trás"
+        },
+        {
+          "id": "t41",
+          "onde": "Subtítulo: Semanas de recuperação",
+          "texto": "Semanas de recuperação"
+        },
+        {
+          "id": "t42",
+          "onde": "Parágrafo: A cada módulo, uma semana sem aula nova para…",
+          "texto": "A cada módulo, uma semana sem aula nova para você colocar tudo em dia."
+        }
+      ]
+    },
+    {
+      "secao": "4 módulos, do primeiro microfone ao sermão comple…",
+      "textos": [
+        {
+          "id": "t43",
+          "onde": "Trecho: O que você vai aprender",
+          "texto": "O que você vai aprender"
+        },
+        {
+          "id": "t44",
+          "onde": "Título: 4 módulos, do primeiro microfone ao sermão c…",
+          "texto": "4 módulos, do primeiro microfone ao sermão completo"
+        }
+      ]
+    },
+    {
+      "secao": "{{t44}}",
+      "textos": [
+        {
+          "id": "t45",
+          "onde": "Trecho: Módulo 1",
+          "texto": "Módulo 1"
+        },
+        {
+          "id": "t46",
+          "onde": "Subtítulo: Ética do pregador",
+          "texto": "Ética do pregador"
+        },
+        {
+          "id": "t47",
+          "onde": "Parágrafo: As perguntas antes de aceitar um convite, te…",
+          "texto": "As perguntas antes de aceitar um convite, tempo, tema e divisa, roupa, o uso do microfone, a voz, a saudação de 5 minutos, a abertura de culto, a palavra de oferta e a postura depois da pregação."
+        },
+        {
+          "id": "t48",
+          "onde": "Trecho: Módulo 2",
+          "texto": "Módulo 2"
+        },
+        {
+          "id": "t49",
+          "onde": "Subtítulo: Sermão textual",
+          "texto": "Sermão textual"
+        },
+        {
+          "id": "t50",
+          "onde": "Parágrafo: Como tirar de um único versículo as divisões…",
+          "texto": "Como tirar de um único versículo as divisões, o tema, a introdução, os tópicos, o Explica e Aplica e a conclusão."
+        },
+        {
+          "id": "t51",
+          "onde": "Trecho: Módulo 3",
+          "texto": "Módulo 3"
+        },
+        {
+          "id": "t52",
+          "onde": "Subtítulo: Sermão biográfico",
+          "texto": "Sermão biográfico"
+        },
+        {
+          "id": "t53",
+          "onde": "Parágrafo: Como transformar a vida de um personagem bíb…",
+          "texto": "Como transformar a vida de um personagem bíblico em uma pregação que a igreja não esquece."
+        },
+        {
+          "id": "t54",
+          "onde": "Trecho: Módulo 4",
+          "texto": "Módulo 4"
+        },
+        {
+          "id": "t55",
+          "onde": "Subtítulo: Sermão temático",
+          "texto": "Sermão temático"
+        },
+        {
+          "id": "t56",
+          "onde": "Parágrafo: A Tabela Matriz, os textos de apoio e como p…",
+          "texto": "A Tabela Matriz, os textos de apoio e como pregar de 20 a 40 minutos sem se perder."
+        },
+        {
+          "id": "t57",
+          "onde": "Link/botão: QUERO COMEÇAR EM JANEIRO",
+          "texto": "QUERO COMEÇAR EM JANEIRO"
+        }
+      ]
+    },
+    {
+      "secao": "Simples para quem trabalha. Sério para quem quer…",
+      "textos": [
+        {
+          "id": "t58",
+          "onde": "Trecho: Como é a sua semana",
+          "texto": "Como é a sua semana"
+        },
+        {
+          "id": "t59",
+          "onde": "Título: Simples para quem trabalha. Sério para quem…",
+          "texto": "Simples para quem trabalha. Sério para quem quer pregar."
+        }
+      ]
+    },
+    {
+      "secao": "{{t59}}",
+      "textos": [
+        {
+          "id": "t60",
+          "onde": "Texto: Segunda",
+          "texto": "Segunda"
+        },
+        {
+          "id": "t61",
+          "onde": "Texto: 20h: aula ao vivo (as 4 aulas da semana + co…",
+          "texto": "20h: aula ao vivo (as 4 aulas da semana + correção ao vivo). Não pôde? Às 22h tudo fica liberado."
+        },
+        {
+          "id": "t62",
+          "onde": "Texto: Terça a quinta",
+          "texto": "Terça a quinta"
+        },
+        {
+          "id": "t63",
+          "onde": "Texto: Uma aula de 10 minutos por dia, com o exercí…",
+          "texto": "Uma aula de 10 minutos por dia, com o exercício. Lembrete e áudio no WhatsApp."
+        },
+        {
+          "id": "t64",
+          "onde": "Texto: Quinta",
+          "texto": "Quinta"
+        },
+        {
+          "id": "t65",
+          "onde": "Texto: Entrega da tarefa da semana até 22h. A corre…",
+          "texto": "Entrega da tarefa da semana até 22h. A correção chega em minutos."
+        },
+        {
+          "id": "t66",
+          "onde": "Texto: Domingo",
+          "texto": "Domingo"
+        },
+        {
+          "id": "t67",
+          "onde": "Texto: Dia de aplicar na igreja o que você aprendeu.",
+          "texto": "Dia de aplicar na igreja o que você aprendeu."
+        }
+      ]
+    },
+    {
+      "secao": "Pr. Sérgio Soares",
+      "textos": [
+        {
+          "id": "t68",
+          "onde": "Trecho: Quem ensina",
+          "texto": "Quem ensina"
+        },
+        {
+          "id": "t69",
+          "onde": "Título: Pr. Sérgio Soares",
+          "texto": "Pr. Sérgio Soares"
+        }
+      ]
+    },
+    {
+      "secao": "{{t69}}",
+      "textos": [
+        {
+          "id": "t70",
+          "onde": "Parágrafo: Bacharel em Teologia, psicanalista e terapeu…",
+          "texto": "Bacharel em Teologia, psicanalista e terapeuta familiar, diretor do IBEC. Há 18 anos se dedica a ensinar pregação e a pregar em igrejas de diferentes denominações. O canal dele no YouTube tem mais de 120 mil inscritos."
+        }
+      ]
+    },
+    {
+      "secao": "O menor preço da história do curso",
+      "textos": [
+        {
+          "id": "t71",
+          "onde": "Trecho: Black Friday SEBAPP",
+          "texto": "Black Friday SEBAPP"
+        },
+        {
+          "id": "t72",
+          "onde": "Título: O menor preço da história do curso",
+          "texto": "O menor preço da história do curso"
+        }
+      ]
+    },
+    {
+      "secao": "caixa-preco",
+      "textos": [
+        {
+          "id": "t73",
+          "onde": "Parágrafo: O SEBAPP já foi vendido por R$ 247.",
+          "texto": "O SEBAPP já foi vendido por R$ 247."
+        },
+        {
+          "id": "t74",
+          "onde": "Parágrafo: Black Friday",
+          "texto": "Black Friday"
+        },
+        {
+          "id": "t75",
+          "onde": "Parágrafo: R$ 97",
+          "texto": "R$ 97"
+        },
+        {
+          "id": "t76",
+          "onde": "Parágrafo: à vista no Pix ou em até 12x no cartão",
+          "texto": "à vista no Pix ou em até 12x no cartão"
+        },
+        {
+          "id": "t77",
+          "onde": "Link/botão: QUERO MINHA VAGA",
+          "texto": "QUERO MINHA VAGA"
+        },
+        {
+          "id": "t78",
+          "onde": "Parágrafo: Este valor vale até",
+          "texto": "Este valor vale até"
+        },
+        {
+          "id": "t79",
+          "onde": "Trecho: segunda, 30/11, às 23h59",
+          "texto": "segunda, 30/11, às 23h59"
+        },
+        {
+          "id": "t80",
+          "onde": "Parágrafo: O R$ 97 sai do ar em",
+          "texto": "O R$ 97 sai do ar em"
+        },
+        {
+          "id": "t81",
+          "onde": "Texto pequeno: dias",
+          "texto": "dias"
+        },
+        {
+          "id": "t82",
+          "onde": "Texto pequeno: horas",
+          "texto": "horas"
+        },
+        {
+          "id": "t83",
+          "onde": "Texto pequeno: min",
+          "texto": "min"
+        },
+        {
+          "id": "t84",
+          "onde": "Texto pequeno: seg",
+          "texto": "seg"
+        },
+        {
+          "id": "t93",
+          "onde": "Texto: Black Friday",
+          "texto": "Black Friday"
+        },
+        {
+          "id": "t94",
+          "onde": "Texto: até 30/11",
+          "texto": "até 30/11"
+        },
+        {
+          "id": "t95",
+          "onde": "Texto: R$ 97",
+          "texto": "R$ 97"
+        },
+        {
+          "id": "t96",
+          "onde": "Texto: Lote 2",
+          "texto": "Lote 2"
+        },
+        {
+          "id": "t97",
+          "onde": "Texto: 01 a 20/12",
+          "texto": "01 a 20/12"
+        },
+        {
+          "id": "t98",
+          "onde": "Texto: R$ 127",
+          "texto": "R$ 127"
+        },
+        {
+          "id": "t99",
+          "onde": "Texto: Lote 3",
+          "texto": "Lote 3"
+        },
+        {
+          "id": "t100",
+          "onde": "Texto: 21/12 a 10/01",
+          "texto": "21/12 a 10/01"
+        },
+        {
+          "id": "t101",
+          "onde": "Texto: R$ 147",
+          "texto": "R$ 147"
+        },
+        {
+          "id": "t102",
+          "onde": "Texto: Próximas turmas",
+          "texto": "Próximas turmas"
+        },
+        {
+          "id": "t103",
+          "onde": "Texto: 2027 em diante",
+          "texto": "2027 em diante"
+        },
+        {
+          "id": "t104",
+          "onde": "Texto: R$ 197",
+          "texto": "R$ 197"
+        }
+      ]
+    },
+    {
+      "secao": "escassez",
+      "textos": [
+        {
+          "id": "t85",
+          "onde": "Destaque: Atenção:",
+          "texto": "Atenção:"
+        },
+        {
+          "id": "t86",
+          "onde": "Texto: quando este relógio zerar, o preço de",
+          "texto": "quando este relógio zerar, o preço de"
+        },
+        {
+          "id": "t87",
+          "onde": "Destaque: R$ 97",
+          "texto": "R$ 97"
+        },
+        {
+          "id": "t88",
+          "onde": "Texto: sai do ar e",
+          "texto": "sai do ar e"
+        },
+        {
+          "id": "t89",
+          "onde": "Destaque: não volta",
+          "texto": "não volta"
+        },
+        {
+          "id": "t90",
+          "onde": "Texto: . Depois dele o SEBAPP só sobe:",
+          "texto": ". Depois dele o SEBAPP só sobe:"
+        },
+        {
+          "id": "t91",
+          "onde": "Trecho: R$ 127, depois R$ 147 e, nas próximas turmas…",
+          "texto": "R$ 127, depois R$ 147 e, nas próximas turmas, R$ 197"
+        },
+        {
+          "id": "t92",
+          "onde": "Texto: . Este é o menor preço que o curso já teve.",
+          "texto": ". Este é o menor preço que o curso já teve."
+        }
+      ]
+    },
+    {
+      "secao": "fechado",
+      "textos": [
+        {
+          "id": "t105",
+          "onde": "Subtítulo: As matrículas da turma de janeiro de 2027 es…",
+          "texto": "As matrículas da turma de janeiro de 2027 estão encerradas."
+        },
+        {
+          "id": "t106",
+          "onde": "Parágrafo: Quer saber da próxima turma? Fale com o Inst…",
+          "texto": "Quer saber da próxima turma? Fale com o Instituto."
+        },
+        {
+          "id": "t107",
+          "onde": "Link/botão: ENTRAR NA LISTA DA PRÓXIMA TURMA",
+          "texto": "ENTRAR NA LISTA DA PRÓXIMA TURMA"
+        }
+      ]
+    },
+    {
+      "secao": "{{t72}}",
+      "textos": [
+        {
+          "id": "t108",
+          "onde": "Subtítulo: O que você recebe",
+          "texto": "O que você recebe"
+        },
+        {
+          "id": "t109",
+          "onde": "Destaque: Na hora da compra:",
+          "texto": "Na hora da compra:"
+        },
+        {
+          "id": "t110",
+          "onde": "Item de lista: a Aula 0 de boas-vindas, a sua Cápsula do Te…",
+          "texto": "a Aula 0 de boas-vindas, a sua Cápsula do Tempo e acesso ao Treine aqui, com exercício corrigido."
+        },
+        {
+          "id": "t111",
+          "onde": "Destaque: Em dezembro:",
+          "texto": "Em dezembro:"
+        },
+        {
+          "id": "t112",
+          "onde": "Item de lista: o Desafio da Saudação em 5 dias e uma live d…",
+          "texto": "o Desafio da Saudação em 5 dias e uma live de boas-vindas só para alunos."
+        },
+        {
+          "id": "t113",
+          "onde": "Destaque: De 11/01 a 26/04/2027:",
+          "texto": "De 11/01 a 26/04/2027:"
+        },
+        {
+          "id": "t114",
+          "onde": "Item de lista: 48 aulas de 10 minutos, exercícios com respo…",
+          "texto": "48 aulas de 10 minutos, exercícios com resposta na hora, 12 tarefas corrigidas, 16 aulas ao vivo e a sua turma de apoio no WhatsApp."
+        },
+        {
+          "id": "t115",
+          "onde": "Destaque: Na formatura:",
+          "texto": "Na formatura:"
+        },
+        {
+          "id": "t116",
+          "onde": "Item de lista: certificado de 30 horas.",
+          "texto": "certificado de 30 horas."
+        },
+        {
+          "id": "t117",
+          "onde": "Destaque: Garantia:",
+          "texto": "Garantia:"
+        },
+        {
+          "id": "t118",
+          "onde": "Texto: você tem os 7 dias garantidos por lei e mais…",
+          "texto": "você tem os 7 dias garantidos por lei e mais: se até a 2ª aula ao vivo (18/01/2027) você sentir que o curso não é para você, devolvemos o seu dinheiro."
+        },
+        {
+          "id": "t119",
+          "onde": "Parágrafo: É pastor e quer formar a sua equipe?",
+          "texto": "É pastor e quer formar a sua equipe?"
+        },
+        {
+          "id": "t120",
+          "onde": "Link/botão: Plano Igreja: 15 vagas por R$ 1.197 na Black…",
+          "texto": "Plano Igreja: 15 vagas por R$ 1.197 na Black Friday."
+        }
+      ]
+    },
+    {
+      "secao": "Antes que você pergunte",
+      "textos": [
+        {
+          "id": "t121",
+          "onde": "Trecho: Perguntas frequentes",
+          "texto": "Perguntas frequentes"
+        },
+        {
+          "id": "t122",
+          "onde": "Título: Antes que você pergunte",
+          "texto": "Antes que você pergunte"
+        }
+      ]
+    },
+    {
+      "secao": "{{t122}}",
+      "textos": [
+        {
+          "id": "t123",
+          "onde": "Pergunta: Nunca preguei. Consigo acompanhar?",
+          "texto": "Nunca preguei. Consigo acompanhar?"
+        },
+        {
+          "id": "t124",
+          "onde": "Parágrafo: Consegue. O curso começa do zero, pela sauda…",
+          "texto": "Consegue. O curso começa do zero, pela saudação e pela ética, e vai degrau por degrau até o sermão completo. Não exige muito conhecimento bíblico."
+        },
+        {
+          "id": "t125",
+          "onde": "Pergunta: E se eu não puder estar ao vivo na segunda?",
+          "texto": "E se eu não puder estar ao vivo na segunda?"
+        },
+        {
+          "id": "t126",
+          "onde": "Parágrafo: As aulas são liberadas às 22h da própria seg…",
+          "texto": "As aulas são liberadas às 22h da própria segunda. Você assiste uma por dia, faz os exercícios e entrega a tarefa até quinta. Quem vê depois não perde nada do conteúdo."
+        },
+        {
+          "id": "t127",
+          "onde": "Pergunta: Tenho pouca internet. E agora?",
+          "texto": "Tenho pouca internet. E agora?"
+        },
+        {
+          "id": "t128",
+          "onde": "Parágrafo: Você recebe o áudio de cada aula pelo WhatsA…",
+          "texto": "Você recebe o áudio de cada aula pelo WhatsApp e um resumo em PDF. As aulas têm só 10 minutos."
+        },
+        {
+          "id": "t129",
+          "onde": "Pergunta: Preciso de computador?",
+          "texto": "Preciso de computador?"
+        },
+        {
+          "id": "t130",
+          "onde": "Parágrafo: Não. Um celular com WhatsApp basta.",
+          "texto": "Não. Um celular com WhatsApp basta."
+        },
+        {
+          "id": "t131",
+          "onde": "Pergunta: Tem certificado?",
+          "texto": "Tem certificado?"
+        },
+        {
+          "id": "t132",
+          "onde": "Parágrafo: Sim, certificado de curso livre de 30 horas…",
+          "texto": "Sim, certificado de curso livre de 30 horas para quem conclui com média a partir de 7."
+        },
+        {
+          "id": "t133",
+          "onde": "Pergunta: O curso respeita a doutrina da minha igreja?",
+          "texto": "O curso respeita a doutrina da minha igreja?"
+        },
+        {
+          "id": "t134",
+          "onde": "Parágrafo: Sim. O SEBAPP ensina técnica de pregação e é…",
+          "texto": "Sim. O SEBAPP ensina técnica de pregação e ética do pregador, o que é comum a Assembleias, Batistas e Comunidades. A doutrina continua sendo a da sua igreja."
+        },
+        {
+          "id": "t135",
+          "onde": "Pergunta: Por que comprar agora se as aulas começam em…",
+          "texto": "Por que comprar agora se as aulas começam em janeiro?"
+        },
+        {
+          "id": "t136",
+          "onde": "Parágrafo: Porque o preço de Black Friday (R$ 97) vale…",
+          "texto": "Porque o preço de Black Friday (R$ 97) vale só até 30/11. E você já começa a receber conteúdo na hora da compra."
+        },
+        {
+          "id": "t137",
+          "onde": "Link/botão: GARANTIR MINHA VAGA",
+          "texto": "GARANTIR MINHA VAGA"
+        },
+        {
+          "id": "t138",
+          "onde": "Link/botão: TIRAR DÚVIDA NO WHATSAPP",
+          "texto": "TIRAR DÚVIDA NO WHATSAPP"
+        },
+        {
+          "id": "t139",
+          "onde": "Parágrafo: \"E o que de mim, entre muitas testemunhas, o…",
+          "texto": "\"E o que de mim, entre muitas testemunhas, ouviste, confia-o a homens fiéis, que sejam idôneos para também ensinarem os outros.\" · 2 Timóteo 2.2"
+        }
+      ]
+    },
+    {
+      "secao": "zap-flutuante",
+      "textos": [
+        {
+          "id": "t140",
+          "onde": "Destaque: Vai deixar a sua chance passar de novo?",
+          "texto": "Vai deixar a sua chance passar de novo?"
+        },
+        {
+          "id": "t141",
+          "onde": "Trecho: O R$ 97 acaba em breve. Fale comigo agora.",
+          "texto": "O R$ 97 acaba em breve. Fale comigo agora."
+        },
+        {
+          "id": "t142",
+          "onde": "Link/botão: QUERO MINHA VAGA",
+          "texto": "QUERO MINHA VAGA"
+        }
+      ]
+    },
+    {
+      "secao": "Rodapé",
+      "textos": [
+        {
+          "id": "t143",
+          "onde": "Texto: IBEC · Instituto Bíblico de Ensinamento Cris…",
+          "texto": "IBEC · Instituto Bíblico de Ensinamento Cristão · Direção: Pr. Sérgio Soares · WhatsApp (21) 97401-3287"
+        }
+      ]
+    }
+  ],
+  "imagens": [
+    {
+      "id": "i1",
+      "onde": "Selo IBEC · Instituto Bíblico de Ensinamento Cris…",
+      "arquivo": "/img/sebapp/imagem-01.webp",
+      "alt": "Selo IBEC · Instituto Bíblico de Ensinamento Cristão"
+    },
+    {
+      "id": "i2",
+      "onde": "Pr. Sérgio Soares dando aula do SEBAPP",
+      "arquivo": "/img/sebapp/imagem-02.webp",
+      "alt": "Pr. Sérgio Soares dando aula do SEBAPP"
+    },
+    {
+      "id": "i3",
+      "onde": "Pr. Sérgio Soares",
+      "arquivo": "/img/sebapp/imagem-03.webp",
+      "alt": "Pr. Sérgio Soares"
+    }
+  ],
+  "videos": [],
+  "links": [
+    {
+      "id": "l1",
+      "onde": "ENTRAR NA LISTA DA PRÓXIMA TURMA",
+      "url": "https://wa.me/5521974013287?text=Quero%20saber%20da%20pr%C3%B3xima%20turma%20do%20SEBAPP."
+    },
+    {
+      "id": "l2",
+      "onde": "Plano Igreja: 15 vagas por R$ 1.197 na Black…",
+      "url": "https://wa.me/5521974013287?text=Quero%20o%20Plano%20Igreja%20do%20SEBAPP%20(15%20vagas)%20na%20Black%20Friday."
+    },
+    {
+      "id": "l3",
+      "onde": "TIRAR DÚVIDA NO WHATSAPP",
+      "url": "https://wa.me/5521974013287?text=Tenho%20uma%20d%C3%BAvida%20sobre%20o%20SEBAPP%202027."
+    }
+  ]
+}

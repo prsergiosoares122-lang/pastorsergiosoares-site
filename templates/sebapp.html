@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>{{seo.titulo}}</title>
+<meta content="{{seo.descricao}}" name="description"/>
+<meta content="SEBAPP 2027 · Seminário Básico para Pregadores" property="og:title"/>
+<meta content="Aulas de 10 minutos, exercício corrigido na hora e aula ao vivo às segundas. Black Friday: R$ 97 até 30/11." property="og:description"/>
+<meta content="https://sebapp2027.netlify.app/capa.jpg" property="og:image"/>
+<meta content="https://sebapp2027.netlify.app" property="og:url"/>
+<meta content="website" property="og:type"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Source+Sans+3:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<style>
+  :root{--navy:#14213d;--navy2:#0d1730;--ivory:#f7f4ec;--gold:#b8923e;--gold2:#d9c08a;--orange:#f59e0b;--ink:#23282f;--slate:#5b6470;--green:#1f7a4d;--white:#fff}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Source Sans 3',Arial,sans-serif;color:var(--ink);background:var(--ivory);font-size:18px;line-height:1.6}
+  h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;color:var(--navy);line-height:1.15}
+  img{max-width:100%;display:block}
+  .wrap{max-width:760px;margin:0 auto;padding:0 20px}
+  section{padding:52px 0}
+  .faixa{background:#111;color:#fff;text-align:center;font-weight:700;font-size:15px;padding:10px 12px;position:sticky;top:0;z-index:10}
+  .faixa b{color:var(--orange)}
+  .eyebrow{display:inline-block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:800;color:var(--gold);margin-bottom:10px}
+  .hero{background:var(--navy);color:#fff;padding:40px 0 48px}
+  .hero h1{color:#fff;font-size:40px;margin:8px 0 14px}
+  .hero p{color:#dfe3ea;font-size:19px}
+  .logo{width:120px;margin-bottom:16px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.55))}
+  .foto{border-radius:14px;margin:26px 0 8px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+  .legenda{font-size:14px;color:#aeb6c4;text-align:center}
+  .btn{display:block;text-align:center;background:var(--orange);color:#111;font-weight:800;font-size:20px;text-decoration:none;padding:18px 20px;border-radius:12px;margin:22px 0 8px;box-shadow:0 6px 0 #b86f00}
+  .btn:active{transform:translateY(3px);box-shadow:0 3px 0 #b86f00}
+  .btn.zap{background:#25d366;box-shadow:0 6px 0 #178a43;color:#fff}
+  .sub{text-align:center;font-size:14px;color:var(--slate)}
+  .hero .sub{color:#c6ccd6}
+  h2{font-size:32px;margin-bottom:16px}
+  .lista{list-style:none;margin:16px 0}
+  .lista li{padding:10px 0 10px 34px;position:relative;border-bottom:1px solid #e4dfd2}
+  .lista li:before{content:"✓";position:absolute;left:4px;top:9px;color:var(--green);font-weight:800}
+  .dor li:before{content:"•";color:var(--gold);font-size:26px;top:2px}
+  .cards{display:grid;gap:14px;margin-top:18px}
+  .card{background:#fff;border:1px solid #e4dfd2;border-radius:14px;padding:18px 18px}
+  .card h3{font-size:24px;margin-bottom:4px}
+  .card .tag{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+  .semana{background:var(--navy);color:#fff}
+  .semana h2{color:#fff}
+  .semana table{width:100%;border-collapse:collapse;margin-top:10px;font-size:16px}
+  .semana td{padding:10px 8px;border-bottom:1px solid #2b3a5c;vertical-align:top}
+  .semana td:first-child{font-weight:800;color:var(--gold2);white-space:nowrap;width:92px}
+  .preco{background:#fff;border:3px solid var(--orange);border-radius:18px;padding:26px 20px;text-align:center;margin-top:18px}
+  .preco .historia{color:var(--slate);font-size:16px}
+  .preco .valor{font-family:'Cormorant Garamond',serif;font-size:64px;color:var(--navy);font-weight:700;line-height:1}
+  .preco .parc{font-weight:700;font-size:18px;margin-top:6px}
+  .preco .prazo{background:#111;color:#fff;border-radius:10px;padding:10px;margin-top:14px;font-weight:700}
+  .preco .prazo span{color:var(--orange)}
+  .lotes{width:100%;border-collapse:collapse;margin-top:16px;font-size:15px}
+  .lotes td{padding:8px;border-bottom:1px solid #eee;text-align:left}
+  .lotes td:last-child{white-space:nowrap;text-align:right}
+  .lotes tr.ativo td{font-weight:800;color:var(--navy);background:#fff4e5}
+  .lotes tr.passou td{color:#aaa;text-decoration:line-through}
+  .fechado{display:none;background:var(--navy);color:#fff;border-radius:14px;padding:22px;text-align:center}
+  .garantia{background:#eef6f0;border-left:5px solid var(--green);border-radius:10px;padding:18px;margin-top:22px}
+  .faq details{background:#fff;border:1px solid #e4dfd2;border-radius:12px;padding:14px 16px;margin:10px 0}
+  .faq summary{font-weight:700;cursor:pointer}
+  .faq p{margin-top:10px;color:var(--slate)}
+  .depo{background:#fff;border-left:5px solid var(--gold);border-radius:10px;padding:16px 18px;margin:12px 0;font-style:italic}
+  .depo b{display:block;font-style:normal;margin-top:6px;color:var(--navy)}
+  .autor{display:flex;gap:16px;align-items:center;margin-top:12px}
+  .autor img{width:110px;height:110px;object-fit:cover;border-radius:50%;border:4px solid var(--gold2)}
+  footer{background:var(--navy2);color:#b9c0cc;text-align:center;font-size:14px;padding:30px 20px}
+  .verso{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--navy);text-align:center;font-style:italic;margin-top:20px}
+  @media (min-width:700px){.hero h1{font-size:52px}.cards{grid-template-columns:1fr 1fr}}
+
+  /* ===== Contador de urgência ===== */
+  .faixa .tempo{color:#fff;background:#c81e24;border-radius:6px;padding:1px 7px;margin-left:6px;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .relogio{display:flex;justify-content:center;gap:8px;margin:14px 0 6px}
+  .relogio div{background:#111;color:#fff;border-radius:10px;min-width:66px;padding:8px 4px 6px;text-align:center;box-shadow:inset 0 -3px 0 #c81e24}
+  .relogio b{display:block;font-size:30px;line-height:1;font-variant-numeric:tabular-nums}
+  .relogio small{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#cfd3da}
+  .hero .relogio div{background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.15)}
+  .rel-titulo{text-align:center;font-weight:800;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#c81e24;margin-top:16px}
+  .hero .rel-titulo{color:#ffb4b4}
+  .escassez{background:#fff1f1;border:2px dashed #c81e24;border-radius:12px;padding:14px 16px;margin-top:14px;text-align:left;font-size:16px;color:#3a1012}
+  .escassez b{color:#c81e24}
+  .escassez .barra{height:10px;background:#f3d0d0;border-radius:6px;margin-top:10px;overflow:hidden}
+  .escassez .barra i{display:block;height:100%;background:linear-gradient(90deg,#f59e0b,#c81e24);width:0}
+  .escassez .barra-txt{font-size:13px;color:#7a3a3c;margin-top:4px}
+  /* ===== Botão flutuante do WhatsApp ===== */
+  #zap-flutuante{position:fixed;right:16px;bottom:18px;z-index:50;display:flex;flex-direction:column;align-items:flex-end;gap:10px;pointer-events:none}
+  #zap-flutuante > *{pointer-events:auto}
+  .zap-balao{position:relative;max-width:270px;background:#fff;color:#111;border-radius:14px 14px 4px 14px;padding:12px 30px 12px 14px;box-shadow:0 10px 30px rgba(0,0,0,.28);font-size:15px;line-height:1.35;text-decoration:none;opacity:0;transform:translateY(8px);transition:opacity .35s,transform .35s;border-left:5px solid #c81e24}
+  .zap-balao.on{opacity:1;transform:none}
+  .zap-balao strong{display:block;font-size:16.5px;font-weight:800;color:#111}
+  .zap-balao span{display:block;margin-top:4px;font-size:13px;font-weight:700;color:#c81e24}
+  .zap-fechar{position:absolute;top:4px;right:6px;background:none;border:0;font-size:20px;line-height:1;color:#888;cursor:pointer;padding:2px 4px}
+  .zap-botao{display:flex;align-items:center;gap:10px;background:#25d366;color:#fff;text-decoration:none;font-weight:800;font-size:16px;border-radius:40px;padding:12px 18px 12px 14px;box-shadow:0 8px 22px rgba(37,211,102,.5);animation:pulsa 1.8s infinite}
+  .zap-botao svg{width:30px;height:30px;flex:none}
+  @keyframes pulsa{0%{box-shadow:0 0 0 0 rgba(37,211,102,.65)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+  @media (max-width:420px){.zap-balao{max-width:230px;font-size:14px}.zap-botao{font-size:15px;padding:11px 16px 11px 12px}.relogio div{min-width:58px}.relogio b{font-size:26px}}
+  footer{padding-bottom:110px}
+  @media (max-width:420px){.faixa{font-size:13.5px;padding:9px 8px}.faixa .tempo{margin-left:3px;padding:1px 5px}}
+</style>
+</head>
+<body>
+<div class="faixa" id="faixa">{{t1}} <b>{{t2}}</b> {{t3}} <span class="tempo" data-relogio-curto="">--</span></div>
+<header class="hero">
+<div class="wrap">
+<img alt="{{i1.alt}}" class="logo" src="{{i1.arquivo}}"/>
+<span class="eyebrow">{{t4}}</span>
+<h1>{{t5}}</h1>
+<p>{{t6}}</p>
+<img alt="{{i2.alt}}" class="foto" src="{{i2.arquivo}}"/>
+<p class="legenda">{{t7}}</p>
+<a class="btn link-compra" href="#preco">{{t8}}</a>
+<p class="rel-titulo" data-rel-titulo="">{{t9}}</p>
+<div class="relogio" data-relogio=""><div><b>--</b><small>{{t10}}</small></div><div><b>--</b><small>{{t11}}</small></div><div><b>--</b><small>{{t12}}</small></div><div><b>--</b><small>{{t13}}</small></div></div>
+<p class="sub">{{t14}}</p>
+</div>
+</header>
+<section>
+<div class="wrap">
+<span class="eyebrow">{{t15}}</span>
+<h2>{{t16}}</h2>
+<ul class="lista dor">
+<li>{{t17}}</li>
+<li>{{t18}}</li>
+<li>{{t19}}</li>
+<li>{{t20}}</li>
+<li>{{t21}}</li>
+</ul>
+<p>{{t22}}</p>
+</div>
+</section>
+<section style="background:#fff">
+<div class="wrap">
+<span class="eyebrow">{{t23}}</span>
+<h2>{{t24}}</h2>
+<div class="cards">
+<div class="card"><span class="tag">{{t25}}</span><h3>{{t26}}</h3><p>{{t27}}</p></div>
+<div class="card"><span class="tag">{{t28}}</span><h3>{{t29}}</h3><p>{{t30}}</p></div>
+<div class="card"><span class="tag">{{t31}}</span><h3>{{t32}}</h3><p>{{t33}}</p></div>
+<div class="card"><span class="tag">{{t34}}</span><h3>{{t35}}</h3><p>{{t36}}</p></div>
+<div class="card"><span class="tag">{{t37}}</span><h3>{{t38}}</h3><p>{{t39}}</p></div>
+<div class="card"><span class="tag">{{t40}}</span><h3>{{t41}}</h3><p>{{t42}}</p></div>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<span class="eyebrow">{{t43}}</span>
+<h2>{{t44}}</h2>
+<div class="cards">
+<div class="card"><span class="tag">{{t45}}</span><h3>{{t46}}</h3><p>{{t47}}</p></div>
+<div class="card"><span class="tag">{{t48}}</span><h3>{{t49}}</h3><p>{{t50}}</p></div>
+<div class="card"><span class="tag">{{t51}}</span><h3>{{t52}}</h3><p>{{t53}}</p></div>
+<div class="card"><span class="tag">{{t54}}</span><h3>{{t55}}</h3><p>{{t56}}</p></div>
+</div>
+<a class="btn link-compra" href="#preco">{{t57}}</a>
+</div>
+</section>
+<section class="semana">
+<div class="wrap">
+<span class="eyebrow">{{t58}}</span>
+<h2>{{t59}}</h2>
+<table>
+<tr><td>{{t60}}</td><td>{{t61}}</td></tr>
+<tr><td>{{t62}}</td><td>{{t63}}</td></tr>
+<tr><td>{{t64}}</td><td>{{t65}}</td></tr>
+<tr><td>{{t66}}</td><td>{{t67}}</td></tr>
+</table>
+</div>
+</section>
+<section>
+<div class="wrap">
+<span class="eyebrow">{{t68}}</span>
+<h2>{{t69}}</h2>
+<div class="autor">
+<img alt="{{i3.alt}}" src="{{i3.arquivo}}"/>
+<p>{{t70}}</p>
+</div>
+</div>
+</section>
+<section id="preco" style="background:#fff">
+<div class="wrap">
+<span class="eyebrow">{{t71}}</span>
+<h2>{{t72}}</h2>
+<div class="preco" id="caixa-preco">
+<p class="historia">{{t73}}</p>
+<p id="rotulo-lote" style="font-weight:800;color:var(--gold);letter-spacing:.1em;text-transform:uppercase;margin-top:6px">{{t74}}</p>
+<p class="valor" id="valor">{{t75}}</p>
+<p class="parc" id="parcela">{{t76}}</p>
+<a class="btn link-compra" href="#" id="btn-compra">{{t77}}</a>
+<p class="prazo" id="prazo">{{t78}} <span>{{t79}}</span></p>
+<p class="rel-titulo" data-rel-titulo="">{{t80}}</p>
+<div class="relogio" data-relogio=""><div><b>--</b><small>{{t81}}</small></div><div><b>--</b><small>{{t82}}</small></div><div><b>--</b><small>{{t83}}</small></div><div><b>--</b><small>{{t84}}</small></div></div>
+<div class="escassez" id="escassez"><b>{{t85}}</b> {{t86}} <b id="esc-valor">{{t87}}</b> {{t88}} <b>{{t89}}</b>{{t90}} <span id="esc-proximo">{{t91}}</span>{{t92}}</div>
+<table class="lotes">
+<tr data-fim="2026-11-30T23:59:59-03:00"><td>{{t93}}</td><td>{{t94}}</td><td>{{t95}}</td></tr>
+<tr data-fim="2026-12-20T23:59:59-03:00"><td>{{t96}}</td><td>{{t97}}</td><td>{{t98}}</td></tr>
+<tr data-fim="2027-01-10T23:59:59-03:00"><td>{{t99}}</td><td>{{t100}}</td><td>{{t101}}</td></tr>
+<tr><td>{{t102}}</td><td>{{t103}}</td><td>{{t104}}</td></tr>
+</table>
+</div>
+<div class="fechado" id="fechado">
+<h3 style="color:#fff">{{t105}}</h3>
+<p>{{t106}}</p>
+<a class="btn zap" href="{{l1}}">{{t107}}</a>
+</div>
+<h3 style="margin-top:28px;font-size:26px">{{t108}}</h3>
+<ul class="lista">
+<li><b>{{t109}}</b> {{t110}}</li>
+<li><b>{{t111}}</b> {{t112}}</li>
+<li><b>{{t113}}</b> {{t114}}</li>
+<li><b>{{t115}}</b> {{t116}}</li>
+</ul>
+<div class="garantia"><b>{{t117}}</b> {{t118}}</div>
+<p class="sub" style="margin-top:18px">{{t119}} <a href="{{l2}}" style="color:var(--navy);font-weight:700">{{t120}}</a></p>
+</div>
+</section>
+<section class="faq">
+<div class="wrap">
+<span class="eyebrow">{{t121}}</span>
+<h2>{{t122}}</h2>
+<details><summary>{{t123}}</summary><p>{{t124}}</p></details>
+<details><summary>{{t125}}</summary><p>{{t126}}</p></details>
+<details><summary>{{t127}}</summary><p>{{t128}}</p></details>
+<details><summary>{{t129}}</summary><p>{{t130}}</p></details>
+<details><summary>{{t131}}</summary><p>{{t132}}</p></details>
+<details><summary>{{t133}}</summary><p>{{t134}}</p></details>
+<details><summary>{{t135}}</summary><p>{{t136}}</p></details>
+<a class="btn link-compra" href="#preco">{{t137}}</a>
+<a class="btn zap" href="{{l3}}">{{t138}}</a>
+<p class="verso">{{t139}}</p>
+</div>
+</section>
+<div id="zap-flutuante">
+<a class="zap-balao" href="#" id="zap-balao" rel="noopener" target="_blank">
+<button aria-label="Fechar mensagem" class="zap-fechar" id="zap-fechar" type="button">×</button>
+<strong id="zap-frase">{{t140}}</strong>
+<span id="zap-sub">{{t141}}</span>
+</a>
+<a aria-label="Falar no WhatsApp" class="zap-botao" href="#" id="zap-botao" rel="noopener" target="_blank">
+<svg aria-hidden="true" fill="#fff" viewbox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3.2 28.8l7.1-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.7 12.7-12.7C28.8 8.6 23 3 16 3zm0 23.2c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.2 1.1 1.1-4.1-.3-.4a10.4 10.4 0 0 1-1.6-5.6C5.3 9.8 10.1 5.2 16 5.2s10.6 4.7 10.6 10.5S21.9 26.2 16 26.2zm5.8-7.8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.2 1.4 3.4 2.4 3.6 5.7 5c2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.6s.3-1.4.2-1.6-.3-.2-.6-.4z"></path></svg>
+    {{t142}}
+  </a>
+</div>
+<footer>{{t143}}</footer>
+<script>
+// >>> COLOQUE AQUI OS LINKS DE CHECKOUT DA KIWIFY DE CADA LOTE <<<
+var LINKS = {
+  bf: "https://pay.kiwify.com.br/Oa9mr5U",      // Black Friday R$ 97
+  lote2: "https://pay.kiwify.com.br/Yfd5OjA",   // Lote 2 R$ 127
+  lote3: "https://pay.kiwify.com.br/Axx8RjU"    // Lote 3 R$ 147
+};
+var ZAP = "https://wa.me/5521974013287?text=Quero%20minha%20vaga%20no%20SEBAPP%202027.";
+var LOTES = [
+  {id:"bf",    nome:"Black Friday", valor:"R$ 97",  fim:"2026-11-30T23:59:59-03:00", prazo:"segunda, 30/11, às 23h59", parcela:"à vista no Pix ou em até 12x no cartão"},
+  {id:"lote2", nome:"Lote 2",       valor:"R$ 127", fim:"2026-12-20T23:59:59-03:00", prazo:"domingo, 20/12, às 23h59", parcela:"à vista no Pix ou em até 12x no cartão"},
+  {id:"lote3", nome:"Lote 3",       valor:"R$ 147", fim:"2027-01-10T23:59:59-03:00", prazo:"domingo, 10/01, às 23h59 (fim das matrículas)", parcela:"à vista no Pix ou em até 12x no cartão"}
+];
+(function(){
+  var agora = new Date(), atual = null;
+  for (var i=0;i<LOTES.length;i++){ if (agora <= new Date(LOTES[i].fim)) { atual = LOTES[i]; break; } }
+  var linhas = document.querySelectorAll('.lotes tr[data-fim]');
+  for (var j=0;j<linhas.length;j++){
+    var fim = new Date(linhas[j].getAttribute('data-fim'));
+    if (agora > fim) linhas[j].className = 'passou';
+    else if (atual && linhas[j].getAttribute('data-fim') === atual.fim) linhas[j].className = 'ativo';
+  }
+  if (!atual){
+    document.getElementById('caixa-preco').style.display='none';
+    document.getElementById('fechado').style.display='block';
+    document.getElementById('faixa').innerHTML='Matrículas da turma de janeiro encerradas';
+    var bs=document.querySelectorAll('.link-compra'); for (var k=0;k<bs.length;k++) bs[k].style.display='none';
+    return;
+  }
+  document.getElementById('rotulo-lote').textContent = atual.nome;
+  document.getElementById('valor').textContent = atual.valor;
+  document.getElementById('parcela').textContent = atual.parcela;
+  document.getElementById('prazo').innerHTML = 'Este valor vale até <span>' + atual.prazo + '</span>';
+  var link = LINKS[atual.id] || ZAP;
+  document.getElementById('btn-compra').href = link;
+  if (atual.id !== 'bf') {
+    document.getElementById('faixa').innerHTML = 'SEBAPP 2027 · ' + atual.nome + ': <b>' + atual.valor + '</b> até ' + atual.prazo;
+    var t = document.querySelectorAll('.link-compra'); for (var m=0;m<t.length;m++){ if (t[m].id!=='btn-compra') t[m].textContent = 'QUERO MINHA VAGA POR ' + atual.valor; }
+  }
+})();
+</script>
+<script>
+// ===== Contador de urgência, escassez e botão flutuante =====
+(function(){
+  var MSG = "Olá! Quero me inscrever no SEBAPP 2027.";
+  var ZAPLINK = "https://wa.me/5521974013287?text=" + encodeURIComponent(MSG);
+  var INICIO_BF = new Date("2026-11-08T00:00:00-03:00");
+  var agora0 = new Date(), lote = null, idx = -1;
+  for (var i=0;i<LOTES.length;i++){ if (agora0 <= new Date(LOTES[i].fim)) { lote = LOTES[i]; idx = i; break; } }
+  var proximos = ["R$ 127, depois R$ 147 e, nas próximas turmas, R$ 197", "R$ 147 e, nas próximas turmas, R$ 197", "R$ 197 nas próximas turmas, e as matrículas desta turma se encerram"];
+  if (lote){
+    document.getElementById('esc-valor').textContent = lote.valor;
+    document.getElementById('esc-proximo').textContent = proximos[idx];
+    var tit = document.querySelectorAll('[data-rel-titulo]');
+    for (var t=0;t<tit.length;t++) tit[t].textContent = 'O ' + lote.valor + ' sai do ar em';
+    if (lote.id !== 'bf') document.getElementById('faixa').innerHTML = lote.nome + ': <b>' + lote.valor + '</b> acaba em <span class="tempo" data-relogio-curto>--</span>';
+  } else {
+    var rs = document.querySelectorAll('[data-relogio],[data-rel-titulo],#escassez'); for (var r=0;r<rs.length;r++) rs[r].style.display='none';
+  }
+  var inicioLote = idx > 0 ? new Date(LOTES[idx-1].fim) : INICIO_BF;
+  function dois(n){ return (n<10?'0':'') + n; }
+  function tick(){
+    if (!lote) return;
+    var fim = new Date(lote.fim), agora = new Date(), ms = fim - agora;
+    if (ms <= 0){ location.reload(); return; }
+    var s = Math.floor(ms/1000), d = Math.floor(s/86400), hh = Math.floor(s%86400/3600), mm = Math.floor(s%3600/60), ss = s%60;
+    var rel = document.querySelectorAll('[data-relogio]');
+    for (var a=0;a<rel.length;a++){ var b = rel[a].getElementsByTagName('b'); b[0].textContent = dois(d); b[1].textContent = dois(hh); b[2].textContent = dois(mm); b[3].textContent = dois(ss); }
+    var curto = (d>0 ? d + 'd ' : '') + dois(hh) + ':' + dois(mm) + ':' + dois(ss);
+    var cs = document.querySelectorAll('[data-relogio-curto]'); for (var c=0;c<cs.length;c++) cs[c].textContent = curto;
+    var sub = document.getElementById('zap-sub');
+    if (sub) sub.textContent = 'O ' + lote.valor + ' acaba em ' + (d>0 ? d + (d===1?' dia ':' dias ') : '') + dois(hh) + 'h' + dois(mm) + '. Fale comigo agora.';
+  }
+  tick(); setInterval(tick, 1000);
+
+  // Botão flutuante com frases que se revezam
+  var FRASES = [
+    "Vai deixar a sua chance passar de novo?",
+    "Até quando o seu ministério vai esperar?",
+    "Mais um ano travando no púlpito?",
+    "Deus te chamou. O que falta é você decidir.",
+    "Quem adia o preparo adia o ministério.",
+    "Vai continuar dizendo \"um dia eu faço o curso\"?"
+  ];
+  var bal = document.getElementById('zap-balao'), frase = document.getElementById('zap-frase');
+  document.getElementById('zap-botao').href = ZAPLINK; bal.href = ZAPLINK;
+  var fechado = false, n = 0;
+  try { fechado = sessionStorage.getItem('zapFechado') === '1'; } catch(e){}
+  document.getElementById('zap-fechar').addEventListener('click', function(ev){
+    ev.preventDefault(); ev.stopPropagation(); fechado = true; bal.classList.remove('on');
+    try { sessionStorage.setItem('zapFechado','1'); } catch(e){}
+  });
+  function mostra(){ if (!fechado) bal.classList.add('on'); }
+  setTimeout(mostra, 3500);
+  setInterval(function(){
+    if (fechado) return;
+    bal.classList.remove('on');
+    setTimeout(function(){ n = (n+1) % FRASES.length; frase.textContent = FRASES[n]; mostra(); }, 400);
+  }, 7000);
+})();
+</script>
+<script defer="" src="/_vercel/insights/script.js"></script><script defer="" src="/_vercel/speed-insights/script.js"></script></body>
+</html>

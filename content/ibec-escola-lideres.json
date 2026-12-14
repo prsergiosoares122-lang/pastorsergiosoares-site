@@ -1,0 +1,413 @@
+{
+  "pagina": "IBEC · Escola de Líderes",
+  "seo": {
+    "titulo": "Escola de Líderes | IBEC",
+    "descricao": "Conduzir pessoas com caráter, delegar sem culpa e enxergar mais longe do que a próxima escala."
+  },
+  "secoes": [
+    {
+      "secao": "Outros textos",
+      "textos": [
+        {
+          "id": "t1",
+          "onde": "Link/botão: ← Todos os cursos",
+          "texto": "← Todos os cursos"
+        },
+        {
+          "id": "t22",
+          "onde": "Texto: Este curso é para você se",
+          "texto": "Este curso é para você se"
+        },
+        {
+          "id": "t23",
+          "onde": "Item de lista: Lidera um ministério, célula ou departamento…",
+          "texto": "Lidera um ministério, célula ou departamento e se sente sobrecarregado"
+        },
+        {
+          "id": "t24",
+          "onde": "Item de lista: Foi promovido a líder sem nunca ter sido tre…",
+          "texto": "Foi promovido a líder sem nunca ter sido treinado"
+        },
+        {
+          "id": "t25",
+          "onde": "Item de lista: Prepara novos líderes e precisa de um caminh…",
+          "texto": "Prepara novos líderes e precisa de um caminho claro"
+        },
+        {
+          "id": "t26",
+          "onde": "Texto: O que você vai aprender",
+          "texto": "O que você vai aprender"
+        },
+        {
+          "id": "t27",
+          "onde": "Texto: Caráter antes de competência: o que sustenta…",
+          "texto": "Caráter antes de competência: o que sustenta a liderança"
+        },
+        {
+          "id": "t28",
+          "onde": "Texto: Como formar e delegar a uma equipe",
+          "texto": "Como formar e delegar a uma equipe"
+        },
+        {
+          "id": "t29",
+          "onde": "Texto: Resolução de conflitos dentro do ministério",
+          "texto": "Resolução de conflitos dentro do ministério"
+        },
+        {
+          "id": "t30",
+          "onde": "Texto: Visão, metas e planejamento anual",
+          "texto": "Visão, metas e planejamento anual"
+        },
+        {
+          "id": "t31",
+          "onde": "Texto: Como cuidar de pessoas sem adoecer no proces…",
+          "texto": "Como cuidar de pessoas sem adoecer no processo"
+        },
+        {
+          "id": "t32",
+          "onde": "Texto: Sucessão: preparar quem vem depois de você",
+          "texto": "Sucessão: preparar quem vem depois de você"
+        },
+        {
+          "id": "t41",
+          "onde": "Texto: Continue por aqui",
+          "texto": "Continue por aqui"
+        },
+        {
+          "id": "t42",
+          "onde": "Link/botão: Seminário de Teologia",
+          "texto": "Seminário de Teologia"
+        },
+        {
+          "id": "t43",
+          "onde": "Link/botão: Formação de Professores de EBD",
+          "texto": "Formação de Professores de EBD"
+        },
+        {
+          "id": "t44",
+          "onde": "Link/botão: Mentoria com Pr. Sérgio Soares",
+          "texto": "Mentoria com Pr. Sérgio Soares"
+        }
+      ]
+    },
+    {
+      "secao": "Escola de Líderes",
+      "textos": [
+        {
+          "id": "t2",
+          "onde": "Texto: Liderança · Curso 08",
+          "texto": "Liderança · Curso 08"
+        },
+        {
+          "id": "t3",
+          "onde": "Título principal: Escola de Líderes",
+          "texto": "Escola de Líderes"
+        }
+      ]
+    },
+    {
+      "secao": "{{t3}}",
+      "textos": [
+        {
+          "id": "t4",
+          "onde": "Parágrafo: Liderança sem formação desgasta o líder e a…",
+          "texto": "Liderança sem formação desgasta o líder e a obra."
+        },
+        {
+          "id": "t5",
+          "onde": "Parágrafo: Conduzir pessoas com caráter, delegar sem cu…",
+          "texto": "Conduzir pessoas com caráter, delegar sem culpa e enxergar mais longe do que a próxima escala."
+        },
+        {
+          "id": "t6",
+          "onde": "Link/botão: Parcele no cartão",
+          "texto": "Parcele no cartão"
+        },
+        {
+          "id": "t7",
+          "onde": "Texto pequeno: em várias vezes",
+          "texto": "em várias vezes"
+        },
+        {
+          "id": "t8",
+          "onde": "Link/botão: Pague via Pix",
+          "texto": "Pague via Pix"
+        },
+        {
+          "id": "t9",
+          "onde": "Texto pequeno: com desconto",
+          "texto": "com desconto"
+        },
+        {
+          "id": "t10",
+          "onde": "Link/botão: Quero informações",
+          "texto": "Quero informações"
+        },
+        {
+          "id": "t11",
+          "onde": "Texto pequeno: falar no WhatsApp",
+          "texto": "falar no WhatsApp"
+        }
+      ]
+    },
+    {
+      "secao": "Deslize e veja o caminho",
+      "textos": [
+        {
+          "id": "t12",
+          "onde": "Texto: Trilha de módulos",
+          "texto": "Trilha de módulos"
+        },
+        {
+          "id": "t13",
+          "onde": "Título: Deslize e veja o caminho",
+          "texto": "Deslize e veja o caminho"
+        }
+      ]
+    },
+    {
+      "secao": "{{t13}}",
+      "textos": [
+        {
+          "id": "t14",
+          "onde": "Destaque: 01",
+          "texto": "01"
+        },
+        {
+          "id": "t15",
+          "onde": "Trecho: O líder por dentro",
+          "texto": "O líder por dentro"
+        },
+        {
+          "id": "t16",
+          "onde": "Destaque: 02",
+          "texto": "02"
+        },
+        {
+          "id": "t17",
+          "onde": "Trecho: Equipe e delegação",
+          "texto": "Equipe e delegação"
+        },
+        {
+          "id": "t18",
+          "onde": "Destaque: 03",
+          "texto": "03"
+        },
+        {
+          "id": "t19",
+          "onde": "Trecho: Conflitos e conversas difíceis",
+          "texto": "Conflitos e conversas difíceis"
+        },
+        {
+          "id": "t20",
+          "onde": "Destaque: 04",
+          "texto": "04"
+        },
+        {
+          "id": "t21",
+          "onde": "Trecho: Visão, planejamento e sucessão",
+          "texto": "Visão, planejamento e sucessão"
+        }
+      ]
+    },
+    {
+      "secao": "Pr. Sérgio Soares",
+      "textos": [
+        {
+          "id": "t33",
+          "onde": "Texto: Quem ensina",
+          "texto": "Quem ensina"
+        },
+        {
+          "id": "t34",
+          "onde": "Título: Pr. Sérgio Soares",
+          "texto": "Pr. Sérgio Soares"
+        }
+      ]
+    },
+    {
+      "secao": "{{t34}}",
+      "textos": [
+        {
+          "id": "t35",
+          "onde": "Parágrafo: Pastor, professor e mentor de pregadores. Há…",
+          "texto": "Pastor, professor e mentor de pregadores. Há mais de nove anos ensina teologia e pregação pelo YouTube e, à frente do IBEC, forma obreiros que ensinam com fidelidade ao texto."
+        },
+        {
+          "id": "t36",
+          "onde": "Link/botão: Ver depoimentos de alunos no YouTube ↗",
+          "texto": "Ver depoimentos de alunos no YouTube ↗"
+        },
+        {
+          "id": "t37",
+          "onde": "Pergunta: Serve para líder de célula pequena?",
+          "texto": "Serve para líder de célula pequena?"
+        },
+        {
+          "id": "t38",
+          "onde": "Parágrafo: Serve. Os princípios se aplicam de 3 a 300 p…",
+          "texto": "Serve. Os princípios se aplicam de 3 a 300 pessoas."
+        },
+        {
+          "id": "t39",
+          "onde": "Pergunta: É muito teórico?",
+          "texto": "É muito teórico?"
+        },
+        {
+          "id": "t40",
+          "onde": "Parágrafo: Cada módulo termina em uma tarefa aplicada a…",
+          "texto": "Cada módulo termina em uma tarefa aplicada ao seu ministério."
+        }
+      ]
+    },
+    {
+      "secao": "Fale comigo e comece hoje",
+      "textos": [
+        {
+          "id": "t45",
+          "onde": "Texto: Seu chamado merece preparo",
+          "texto": "Seu chamado merece preparo"
+        },
+        {
+          "id": "t46",
+          "onde": "Título: Fale comigo e comece hoje",
+          "texto": "Fale comigo e comece hoje"
+        }
+      ]
+    },
+    {
+      "secao": "{{t46}}",
+      "textos": [
+        {
+          "id": "t47",
+          "onde": "Parágrafo: Enviamos o conteúdo completo, os valores e o…",
+          "texto": "Enviamos o conteúdo completo, os valores e o passo a passo da inscrição do Escola de Líderes."
+        },
+        {
+          "id": "t48",
+          "onde": "Link/botão: Parcele no cartão",
+          "texto": "Parcele no cartão"
+        },
+        {
+          "id": "t49",
+          "onde": "Texto pequeno: em várias vezes",
+          "texto": "em várias vezes"
+        },
+        {
+          "id": "t50",
+          "onde": "Link/botão: Pague via Pix",
+          "texto": "Pague via Pix"
+        },
+        {
+          "id": "t51",
+          "onde": "Texto pequeno: com desconto",
+          "texto": "com desconto"
+        },
+        {
+          "id": "t52",
+          "onde": "Link/botão: Quero informações",
+          "texto": "Quero informações"
+        },
+        {
+          "id": "t53",
+          "onde": "Texto pequeno: falar no WhatsApp",
+          "texto": "falar no WhatsApp"
+        }
+      ]
+    },
+    {
+      "secao": "Rodapé",
+      "textos": [
+        {
+          "id": "t54",
+          "onde": "Trecho: IBEC · Instituto Bíblico de Ensinamento Cris…",
+          "texto": "IBEC · Instituto Bíblico de Ensinamento Cristão · Rio de Janeiro — RJ"
+        },
+        {
+          "id": "t55",
+          "onde": "Trecho: WhatsApp (21) 97401-3287",
+          "texto": "WhatsApp (21) 97401-3287"
+        }
+      ]
+    }
+  ],
+  "imagens": [
+    {
+      "id": "i1",
+      "onde": "IBEC · Instituto Bíblico de Ensinamento Cristão",
+      "arquivo": "/img/ibec-escola-lideres/imagem-01.webp",
+      "alt": "IBEC · Instituto Bíblico de Ensinamento Cristão"
+    },
+    {
+      "id": "i2",
+      "onde": "Escola de Líderes",
+      "arquivo": "/img/ibec-escola-lideres/imagem-02.webp",
+      "alt": "Escola de Líderes"
+    },
+    {
+      "id": "i3",
+      "onde": "Pr. Sérgio Soares ministrando aula",
+      "arquivo": "/img/ibec-escola-lideres/imagem-03.webp",
+      "alt": "Pr. Sérgio Soares ministrando aula"
+    }
+  ],
+  "videos": [
+    {
+      "id": "v1",
+      "onde": "Link de vídeo: {{t36}}",
+      "url": "https://www.youtube.com/playlist?list=PLRSftwdD6GIuozB5oGSc_iNGsgsxqbvMq"
+    }
+  ],
+  "links": [
+    {
+      "id": "l1",
+      "onde": "← Todos os cursos",
+      "url": "/cursos"
+    },
+    {
+      "id": "l2",
+      "onde": "Parcele no cartão em várias vezes",
+      "url": "https://pay.hotmart.com/L89426705D?off=oiknuc4r"
+    },
+    {
+      "id": "l3",
+      "onde": "Pague via Pix com desconto",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Quero%20pagar%20o%20curso%20Escola%20de%20L%C3%ADderes%20VIA%20PIX%20COM%20DESCONTO.%20Pode%20me%20enviar%20a%20chave%20e%20os%20dados%3F"
+    },
+    {
+      "id": "l4",
+      "onde": "Quero informações falar no WhatsApp",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20do%20curso%20Escola%20de%20L%C3%ADderes%20no%20site%20do%20IBEC%20e%20quero%20informa%C3%A7%C3%B5es."
+    },
+    {
+      "id": "l5",
+      "onde": "Seminário de Teologia",
+      "url": "/ibec/seminario-teologia"
+    },
+    {
+      "id": "l6",
+      "onde": "Formação de Professores de EBD",
+      "url": "/ibec/professores-ebd"
+    },
+    {
+      "id": "l7",
+      "onde": "Mentoria com Pr. Sérgio Soares",
+      "url": "/ibec/mentoria"
+    },
+    {
+      "id": "l8",
+      "onde": "Parcele no cartão em várias vezes",
+      "url": "https://pay.hotmart.com/L89426705D?off=oiknuc4r"
+    },
+    {
+      "id": "l9",
+      "onde": "Pague via Pix com desconto",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Quero%20pagar%20o%20curso%20Escola%20de%20L%C3%ADderes%20VIA%20PIX%20COM%20DESCONTO.%20Pode%20me%20enviar%20a%20chave%20e%20os%20dados%3F"
+    },
+    {
+      "id": "l10",
+      "onde": "Quero informações falar no WhatsApp",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20do%20curso%20Escola%20de%20L%C3%ADderes%20no%20site%20do%20IBEC%20e%20quero%20informa%C3%A7%C3%B5es."
+    }
+  ]
+}

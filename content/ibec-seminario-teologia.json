@@ -1,0 +1,483 @@
+{
+  "pagina": "IBEC · Seminário de Teologia",
+  "seo": {
+    "titulo": "Seminário de Teologia | IBEC",
+    "descricao": "Dominar o conjunto da fé cristã e sustentar suas respostas no texto, com história e coerência."
+  },
+  "secoes": [
+    {
+      "secao": "Outros textos",
+      "textos": [
+        {
+          "id": "t1",
+          "onde": "Link/botão: ← Todos os cursos",
+          "texto": "← Todos os cursos"
+        },
+        {
+          "id": "t47",
+          "onde": "Texto: Continue por aqui",
+          "texto": "Continue por aqui"
+        },
+        {
+          "id": "t48",
+          "onde": "Link/botão: Curso Avançado para Pregadores",
+          "texto": "Curso Avançado para Pregadores"
+        },
+        {
+          "id": "t49",
+          "onde": "Link/botão: Curso Básico em Teologia",
+          "texto": "Curso Básico em Teologia"
+        },
+        {
+          "id": "t50",
+          "onde": "Link/botão: Escola de Líderes",
+          "texto": "Escola de Líderes"
+        }
+      ]
+    },
+    {
+      "secao": "Seminário de Teologia",
+      "textos": [
+        {
+          "id": "t2",
+          "onde": "Texto: Avançado · Curso 06",
+          "texto": "Avançado · Curso 06"
+        },
+        {
+          "id": "t3",
+          "onde": "Título principal: Seminário de Teologia",
+          "texto": "Seminário de Teologia"
+        }
+      ]
+    },
+    {
+      "secao": "{{t3}}",
+      "textos": [
+        {
+          "id": "t4",
+          "onde": "Parágrafo: Doutrina organizada em módulos: você para de…",
+          "texto": "Doutrina organizada em módulos: você para de responder por intuição."
+        }
+      ]
+    },
+    {
+      "secao": "Menu do topo",
+      "textos": [
+        {
+          "id": "t5",
+          "onde": "Link/botão: Sobre o curso",
+          "texto": "Sobre o curso"
+        },
+        {
+          "id": "t6",
+          "onde": "Link/botão: Para quem é",
+          "texto": "Para quem é"
+        },
+        {
+          "id": "t7",
+          "onde": "Link/botão: Conteúdo",
+          "texto": "Conteúdo"
+        },
+        {
+          "id": "t8",
+          "onde": "Link/botão: Módulos",
+          "texto": "Módulos"
+        },
+        {
+          "id": "t9",
+          "onde": "Link/botão: Quem ensina",
+          "texto": "Quem ensina"
+        },
+        {
+          "id": "t10",
+          "onde": "Link/botão: Dúvidas",
+          "texto": "Dúvidas"
+        }
+      ]
+    },
+    {
+      "secao": "sobre",
+      "textos": [
+        {
+          "id": "t11",
+          "onde": "Parágrafo: Dominar o conjunto da fé cristã e sustentar…",
+          "texto": "Dominar o conjunto da fé cristã e sustentar suas respostas no texto, com história e coerência."
+        },
+        {
+          "id": "t12",
+          "onde": "Link/botão: Parcele no cartão",
+          "texto": "Parcele no cartão"
+        },
+        {
+          "id": "t13",
+          "onde": "Texto pequeno: em várias vezes",
+          "texto": "em várias vezes"
+        },
+        {
+          "id": "t14",
+          "onde": "Link/botão: Pague via Pix",
+          "texto": "Pague via Pix"
+        },
+        {
+          "id": "t15",
+          "onde": "Texto pequeno: com desconto",
+          "texto": "com desconto"
+        },
+        {
+          "id": "t16",
+          "onde": "Link/botão: Quero informações",
+          "texto": "Quero informações"
+        },
+        {
+          "id": "t17",
+          "onde": "Texto pequeno: falar no WhatsApp",
+          "texto": "falar no WhatsApp"
+        }
+      ]
+    },
+    {
+      "secao": "Para quem é",
+      "textos": [
+        {
+          "id": "t18",
+          "onde": "Título: Para quem é",
+          "texto": "Para quem é"
+        }
+      ]
+    },
+    {
+      "secao": "{{t18}}",
+      "textos": [
+        {
+          "id": "t19",
+          "onde": "Item de lista: Já ensina ou prega e quer base doutrinária s…",
+          "texto": "Já ensina ou prega e quer base doutrinária sólida"
+        },
+        {
+          "id": "t20",
+          "onde": "Item de lista: Foi confrontado com perguntas que não soube…",
+          "texto": "Foi confrontado com perguntas que não soube responder"
+        },
+        {
+          "id": "t21",
+          "onde": "Item de lista: Deseja formação teológica sem sair de casa",
+          "texto": "Deseja formação teológica sem sair de casa"
+        }
+      ]
+    },
+    {
+      "secao": "O que você vai aprender",
+      "textos": [
+        {
+          "id": "t22",
+          "onde": "Título: O que você vai aprender",
+          "texto": "O que você vai aprender"
+        }
+      ]
+    },
+    {
+      "secao": "{{t22}}",
+      "textos": [
+        {
+          "id": "t23",
+          "onde": "Item de lista: Teologia sistemática: as grandes doutrinas e…",
+          "texto": "Teologia sistemática: as grandes doutrinas em ordem"
+        },
+        {
+          "id": "t24",
+          "onde": "Item de lista: História da igreja: como chegamos até aqui",
+          "texto": "História da igreja: como chegamos até aqui"
+        },
+        {
+          "id": "t25",
+          "onde": "Item de lista: Panorama bíblico do Antigo e do Novo Testame…",
+          "texto": "Panorama bíblico do Antigo e do Novo Testamento"
+        },
+        {
+          "id": "t26",
+          "onde": "Item de lista: Correntes, heresias e como identificá-las",
+          "texto": "Correntes, heresias e como identificá-las"
+        },
+        {
+          "id": "t27",
+          "onde": "Item de lista: Ética cristã aplicada aos dilemas de hoje",
+          "texto": "Ética cristã aplicada aos dilemas de hoje"
+        },
+        {
+          "id": "t28",
+          "onde": "Item de lista: Como transformar doutrina em ensino acessível",
+          "texto": "Como transformar doutrina em ensino acessível"
+        }
+      ]
+    },
+    {
+      "secao": "Módulos",
+      "textos": [
+        {
+          "id": "t29",
+          "onde": "Título: Módulos",
+          "texto": "Módulos"
+        }
+      ]
+    },
+    {
+      "secao": "{{t29}}",
+      "textos": [
+        {
+          "id": "t30",
+          "onde": "Trecho: 01",
+          "texto": "01"
+        },
+        {
+          "id": "t31",
+          "onde": "Trecho: Bibliologia e Teologia",
+          "texto": "Bibliologia e Teologia"
+        },
+        {
+          "id": "t32",
+          "onde": "Trecho: 02",
+          "texto": "02"
+        },
+        {
+          "id": "t33",
+          "onde": "Trecho: Cristologia e Soteriologia",
+          "texto": "Cristologia e Soteriologia"
+        },
+        {
+          "id": "t34",
+          "onde": "Trecho: 03",
+          "texto": "03"
+        },
+        {
+          "id": "t35",
+          "onde": "Trecho: Eclesiologia e Escatologia",
+          "texto": "Eclesiologia e Escatologia"
+        },
+        {
+          "id": "t36",
+          "onde": "Trecho: 04",
+          "texto": "04"
+        },
+        {
+          "id": "t37",
+          "onde": "Trecho: História da igreja e ética",
+          "texto": "História da igreja e ética"
+        }
+      ]
+    },
+    {
+      "secao": "Pr. Sérgio Soares",
+      "textos": [
+        {
+          "id": "t38",
+          "onde": "Texto: Quem ensina",
+          "texto": "Quem ensina"
+        },
+        {
+          "id": "t39",
+          "onde": "Título: Pr. Sérgio Soares",
+          "texto": "Pr. Sérgio Soares"
+        }
+      ]
+    },
+    {
+      "secao": "{{t39}}",
+      "textos": [
+        {
+          "id": "t40",
+          "onde": "Parágrafo: Pastor, professor e mentor de pregadores. Há…",
+          "texto": "Pastor, professor e mentor de pregadores. Há mais de nove anos ensina teologia e pregação pelo YouTube e, à frente do IBEC, forma obreiros que ensinam com fidelidade ao texto."
+        },
+        {
+          "id": "t41",
+          "onde": "Link/botão: Ver depoimentos de alunos no YouTube ↗",
+          "texto": "Ver depoimentos de alunos no YouTube ↗"
+        }
+      ]
+    },
+    {
+      "secao": "Dúvidas",
+      "textos": [
+        {
+          "id": "t42",
+          "onde": "Título: Dúvidas",
+          "texto": "Dúvidas"
+        }
+      ]
+    },
+    {
+      "secao": "{{t42}}",
+      "textos": [
+        {
+          "id": "t43",
+          "onde": "Pergunta: Emite certificado?",
+          "texto": "Emite certificado?"
+        },
+        {
+          "id": "t44",
+          "onde": "Parágrafo: Sim, certificado de conclusão do seminário.",
+          "texto": "Sim, certificado de conclusão do seminário."
+        },
+        {
+          "id": "t45",
+          "onde": "Pergunta: Preciso do Básico em Teologia antes?",
+          "texto": "Preciso do Básico em Teologia antes?"
+        },
+        {
+          "id": "t46",
+          "onde": "Parágrafo: Ajuda muito, mas não é obrigatório.",
+          "texto": "Ajuda muito, mas não é obrigatório."
+        }
+      ]
+    },
+    {
+      "secao": "Fale comigo e comece hoje",
+      "textos": [
+        {
+          "id": "t51",
+          "onde": "Texto: Seu chamado merece preparo",
+          "texto": "Seu chamado merece preparo"
+        },
+        {
+          "id": "t52",
+          "onde": "Título: Fale comigo e comece hoje",
+          "texto": "Fale comigo e comece hoje"
+        }
+      ]
+    },
+    {
+      "secao": "{{t52}}",
+      "textos": [
+        {
+          "id": "t53",
+          "onde": "Parágrafo: Enviamos o conteúdo completo, os valores e o…",
+          "texto": "Enviamos o conteúdo completo, os valores e o passo a passo da inscrição do Seminário de Teologia."
+        },
+        {
+          "id": "t54",
+          "onde": "Link/botão: Parcele no cartão",
+          "texto": "Parcele no cartão"
+        },
+        {
+          "id": "t55",
+          "onde": "Texto pequeno: em várias vezes",
+          "texto": "em várias vezes"
+        },
+        {
+          "id": "t56",
+          "onde": "Link/botão: Pague via Pix",
+          "texto": "Pague via Pix"
+        },
+        {
+          "id": "t57",
+          "onde": "Texto pequeno: com desconto",
+          "texto": "com desconto"
+        },
+        {
+          "id": "t58",
+          "onde": "Link/botão: Quero informações",
+          "texto": "Quero informações"
+        },
+        {
+          "id": "t59",
+          "onde": "Texto pequeno: falar no WhatsApp",
+          "texto": "falar no WhatsApp"
+        }
+      ]
+    },
+    {
+      "secao": "Rodapé",
+      "textos": [
+        {
+          "id": "t60",
+          "onde": "Trecho: IBEC · Instituto Bíblico de Ensinamento Cris…",
+          "texto": "IBEC · Instituto Bíblico de Ensinamento Cristão · Rio de Janeiro — RJ"
+        },
+        {
+          "id": "t61",
+          "onde": "Trecho: WhatsApp (21) 97401-3287",
+          "texto": "WhatsApp (21) 97401-3287"
+        }
+      ]
+    }
+  ],
+  "imagens": [
+    {
+      "id": "i1",
+      "onde": "IBEC · Instituto Bíblico de Ensinamento Cristão",
+      "arquivo": "/img/ibec-seminario-teologia/imagem-01.webp",
+      "alt": "IBEC · Instituto Bíblico de Ensinamento Cristão"
+    },
+    {
+      "id": "i2",
+      "onde": "Seminário de Teologia",
+      "arquivo": "/img/ibec-seminario-teologia/imagem-02.webp",
+      "alt": "Seminário de Teologia"
+    },
+    {
+      "id": "i3",
+      "onde": "Pr. Sérgio Soares ministrando aula",
+      "arquivo": "/img/ibec-seminario-teologia/imagem-03.webp",
+      "alt": "Pr. Sérgio Soares ministrando aula"
+    }
+  ],
+  "videos": [
+    {
+      "id": "v1",
+      "onde": "Link de vídeo: {{t41}}",
+      "url": "https://www.youtube.com/playlist?list=PLRSftwdD6GIuozB5oGSc_iNGsgsxqbvMq"
+    }
+  ],
+  "links": [
+    {
+      "id": "l1",
+      "onde": "← Todos os cursos",
+      "url": "/cursos"
+    },
+    {
+      "id": "l2",
+      "onde": "Parcele no cartão em várias vezes",
+      "url": "https://pay.hotmart.com/L95207985R?off=fs9fe7uy"
+    },
+    {
+      "id": "l3",
+      "onde": "Pague via Pix com desconto",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Quero%20pagar%20o%20curso%20Semin%C3%A1rio%20de%20Teologia%20VIA%20PIX%20COM%20DESCONTO.%20Pode%20me%20enviar%20a%20chave%20e%20os%20dados%3F"
+    },
+    {
+      "id": "l4",
+      "onde": "Quero informações falar no WhatsApp",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20do%20curso%20Semin%C3%A1rio%20de%20Teologia%20no%20site%20do%20IBEC%20e%20quero%20informa%C3%A7%C3%B5es."
+    },
+    {
+      "id": "l5",
+      "onde": "Curso Avançado para Pregadores",
+      "url": "/ibec/curso-avancado"
+    },
+    {
+      "id": "l6",
+      "onde": "Curso Básico em Teologia",
+      "url": "/ibec/basico-teologia"
+    },
+    {
+      "id": "l7",
+      "onde": "Escola de Líderes",
+      "url": "/ibec/escola-lideres"
+    },
+    {
+      "id": "l8",
+      "onde": "Parcele no cartão em várias vezes",
+      "url": "https://pay.hotmart.com/L95207985R?off=fs9fe7uy"
+    },
+    {
+      "id": "l9",
+      "onde": "Pague via Pix com desconto",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Quero%20pagar%20o%20curso%20Semin%C3%A1rio%20de%20Teologia%20VIA%20PIX%20COM%20DESCONTO.%20Pode%20me%20enviar%20a%20chave%20e%20os%20dados%3F"
+    },
+    {
+      "id": "l10",
+      "onde": "Quero informações falar no WhatsApp",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20do%20curso%20Semin%C3%A1rio%20de%20Teologia%20no%20site%20do%20IBEC%20e%20quero%20informa%C3%A7%C3%B5es."
+    }
+  ]
+}

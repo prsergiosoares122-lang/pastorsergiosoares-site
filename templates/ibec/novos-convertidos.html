@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>{{seo.titulo}}</title>
+<meta content="{{seo.descricao}}" name="description"/>
+<meta content="Aula para Novos Convertidos | IBEC" property="og:title"/>
+<meta content="Sair da insegurança do recém-convertido para uma fé firmada: saber em quem creu, o que a Bíblia diz e como viver isso na prática da igreja." property="og:description"/>
+<meta content="img/novos-convertidos.jpg" property="og:image"/>
+<meta content="#0F100D" name="theme-color"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--bg:#0F100D;--bg2:#171814;--bg3:#1F1E19;--gold:#C79A45;--gold2:#E0B45F;--cream:#F6F2EA;--muted:rgba(246,242,234,.72);--line:rgba(199,154,69,.24);--wa:#25D366}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--cream);font-family:Inter,system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.serif{font-family:Newsreader,Georgia,serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid var(--line);position:relative;z-index:5}
+.top img{height:38px;width:auto}
+.top .back{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold2)}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2)}
+h1{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:clamp(40px,6vw,74px);line-height:1.04;margin:14px 0 18px}
+h2{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:clamp(28px,3.8vw,44px);line-height:1.1;margin:0 0 14px}
+.lead{font-family:Newsreader,Georgia,serif;font-style:italic;font-size:clamp(19px,2.3vw,25px);color:var(--gold2);line-height:1.35}
+p{color:var(--muted)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;flex-direction:column;justify-content:center;padding:14px 22px;border-radius:999px;font-weight:700;font-size:14px;letter-spacing:.05em;text-transform:uppercase;min-width:200px;line-height:1.25}
+.btn small{font-weight:400;text-transform:none;letter-spacing:0;font-size:12px;opacity:.8}
+.b-gold{background:linear-gradient(100deg,#B3864A,#E0B45F);color:#1a1408}
+.b-pix{background:var(--wa);color:#06210f}
+.b-line{border:1px solid var(--line);color:var(--cream)}
+.lbl{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold2)}
+ol.nums,ul.checks{list-style:none}
+ul.checks li{position:relative;padding:12px 0 12px 30px;border-bottom:1px solid var(--line);color:var(--muted)}
+ul.checks li:before{content:"";position:absolute;left:0;top:19px;width:12px;height:2px;background:var(--gold)}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+details summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px}
+details summary::-webkit-details-marker{display:none}
+details summary:after{content:"+";color:var(--gold2);font-size:22px;line-height:1}
+details[open] summary:after{content:"–"}
+details p{margin-top:10px}
+.final{padding:70px 0;text-align:center}
+.final .btns{justify-content:center}
+.rel{display:flex;gap:14px;flex-wrap:wrap;margin-top:18px}
+.rel a{border:1px solid var(--line);padding:12px 18px;border-radius:999px;font-size:14px;color:var(--cream)}
+.rel a:hover{border-color:var(--gold2);color:var(--gold2)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.g2>*{min-width:0}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.g4>*{min-width:0}
+@media (max-width:760px){.g2{grid-template-columns:1fr;gap:30px}.g4{grid-template-columns:1fr 1fr}}
+@media (max-width:460px){.g4{grid-template-columns:1fr}}
+.yt{display:inline-block;margin-top:14px;color:var(--gold2);font-size:14px;border-bottom:1px solid var(--line)}
+footer.rod{border-top:1px solid var(--line);padding:30px 0;color:rgba(246,242,234,.45);font-size:13px;margin-top:40px}
+footer.rod .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media (max-width:760px){
+  .top .back{font-size:11px}
+  .btns .btn{width:100%;min-width:0}
+}
+
+.hero{position:relative;min-height:86vh;display:flex;align-items:flex-end;background:url(img/novos-convertidos.jpg) center/cover no-repeat}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(to top,#0F100D 6%,rgba(15,16,13,.62) 58%,rgba(15,16,13,.25))}
+.hero .wrap{position:relative;padding-bottom:70px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:0}
+.three div{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:26px}
+.three b{font-family:Newsreader,serif;font-weight:400;font-size:54px;color:var(--gold2);line-height:1;display:block;margin-bottom:10px}
+.tl{position:relative;padding-left:34px;border-left:1px solid var(--line)}
+.tl div{position:relative;padding:0 0 26px 14px}
+.tl div:before{content:"";position:absolute;left:-40px;top:6px;width:11px;height:11px;border-radius:50%;background:var(--gold2)}
+@media(max-width:760px){.three{grid-template-columns:1fr}.hero{min-height:72vh}}
+</style>
+</head>
+<body>
+<div class="wrap"><header class="top">
+<img alt="{{i1.alt}}" src="{{i1.arquivo}}"/>
+<a class="back" href="{{l1}}">{{t1}}</a>
+</header></div><section class="hero"><div class="wrap">
+<div class="eyebrow">{{t2}}</div>
+<h1>{{t3}}</h1>
+<p class="lead" style="max-width:720px">{{t4}}</p>
+<p style="max-width:640px;margin-top:16px">{{t5}}</p>
+<div class="btns"><a class="btn b-gold" href="{{l2}}" rel="noopener" target="_blank">{{t6}}<small>{{t7}}</small></a><a class="btn b-pix" href="{{l3}}" rel="noopener" target="_blank">{{t8}}<small>{{t9}}</small></a><a class="btn b-line" href="{{l4}}" rel="noopener" target="_blank">{{t10}}<small>{{t11}}</small></a></div>
+</div></section>
+<section style="padding:70px 0"><div class="wrap">
+<div class="lbl">{{t12}}</div>
+<h2 style="margin:10px 0 28px">{{t13}}</h2>
+<div class="three"><div><b>{{t14}}</b><p style="color:var(--cream)">{{t15}}</p></div><div><b>{{t16}}</b><p style="color:var(--cream)">{{t17}}</p></div><div><b>{{t18}}</b><p style="color:var(--cream)">{{t19}}</p></div></div>
+</div></section>
+<section style="padding:20px 0 70px"><div class="g2 wrap" style="">
+<div><div class="lbl">{{t20}}</div><h2 style="margin-top:10px">{{t21}}</h2><ul class="checks"><li>{{t22}}</li><li>{{t23}}</li><li>{{t24}}</li><li>{{t25}}</li><li>{{t26}}</li><li>{{t27}}</li></ul></div>
+<div><div class="lbl">{{t28}}</div><h2 style="margin-top:10px">{{t29}}</h2><div class="tl"><div><span class="lbl">{{t30}}</span><p style="color:var(--cream);font-size:18px;margin-top:4px">{{t31}}</p></div><div><span class="lbl">{{t32}}</span><p style="color:var(--cream);font-size:18px;margin-top:4px">{{t33}}</p></div><div><span class="lbl">{{t34}}</span><p style="color:var(--cream);font-size:18px;margin-top:4px">{{t35}}</p></div><div><span class="lbl">{{t36}}</span><p style="color:var(--cream);font-size:18px;margin-top:4px">{{t37}}</p></div></div></div>
+</div></section>
+<section style="padding:60px 0;border-top:1px solid var(--line)"><div class="g2 wrap" style=""><div>
+<img alt="{{i2.alt}}" height="1200" loading="lazy" src="{{i2.arquivo}}" style="width:100%;max-width:340px;aspect-ratio:4/5;object-fit:cover;border-radius:10px;border:1px solid var(--line);margin-bottom:18px" width="900"/>
+<div class="lbl">{{t38}}</div>
+<h2 style="margin-top:8px">{{t39}}</h2>
+<p>{{t40}}</p>
+<a class="yt" href="{{v1}}" rel="noopener" target="_blank">{{t41}}</a>
+</div><div><details><summary>{{t42}}</summary><p>{{t43}}</p></details><details><summary>{{t44}}</summary><p>{{t45}}</p></details></div></div></section>
+<section style="padding:0 0 40px"><div class="wrap"><div class="lbl">{{t46}}</div><div class="rel"><a href="{{l5}}">{{t47}}</a><a href="{{l6}}">{{t48}}</a><a href="{{l7}}">{{t49}}</a></div></div></section>
+<section class="final"><div class="wrap">
+<div class="lbl">{{t50}}</div>
+<h2 style="margin-top:10px">{{t51}}</h2>
+<p style="max-width:560px;margin:0 auto">{{t52}}</p>
+<div class="btns"><a class="btn b-gold" href="{{l8}}" rel="noopener" target="_blank">{{t53}}<small>{{t54}}</small></a><a class="btn b-pix" href="{{l9}}" rel="noopener" target="_blank">{{t55}}<small>{{t56}}</small></a><a class="btn b-line" href="{{l10}}" rel="noopener" target="_blank">{{t57}}<small>{{t58}}</small></a></div>
+</div></section>
+<footer class="rod"><div class="wrap"><span>{{t59}}</span><span>{{t60}}</span></div></footer>
+<script defer="" src="/_vercel/insights/script.js"></script><script defer="" src="/_vercel/speed-insights/script.js"></script></body>
+</html>

@@ -1,0 +1,86 @@
+[
+  {
+    "chave": "inicio",
+    "template": "index.html",
+    "saida": "index.html",
+    "rotulo": "Página inicial"
+  },
+  {
+    "chave": "sebapp",
+    "template": "sebapp.html",
+    "saida": "sebapp.html",
+    "rotulo": "SEBAPP 2027"
+  },
+  {
+    "chave": "mensagens",
+    "template": "mensagens.html",
+    "saida": "mensagens.html",
+    "rotulo": "Mensagens que Edificam"
+  },
+  {
+    "chave": "estudio",
+    "template": "estudio.html",
+    "saida": "estudio.html",
+    "rotulo": "Estúdio de Edições"
+  },
+  {
+    "chave": "ibec-novos-convertidos",
+    "template": "ibec/novos-convertidos.html",
+    "saida": "ibec/novos-convertidos.html",
+    "rotulo": "IBEC · Aula para Novos Convertidos"
+  },
+  {
+    "chave": "ibec-basico-teologia",
+    "template": "ibec/basico-teologia.html",
+    "saida": "ibec/basico-teologia.html",
+    "rotulo": "IBEC · Básico em Teologia"
+  },
+  {
+    "chave": "ibec-pregador-iniciante",
+    "template": "ibec/pregador-iniciante.html",
+    "saida": "ibec/pregador-iniciante.html",
+    "rotulo": "IBEC · Pregador Iniciante"
+  },
+  {
+    "chave": "ibec-oratoria",
+    "template": "ibec/oratoria.html",
+    "saida": "ibec/oratoria.html",
+    "rotulo": "IBEC · Oratória para Pregadores"
+  },
+  {
+    "chave": "ibec-curso-medio",
+    "template": "ibec/curso-medio.html",
+    "saida": "ibec/curso-medio.html",
+    "rotulo": "IBEC · Curso Médio"
+  },
+  {
+    "chave": "ibec-curso-avancado",
+    "template": "ibec/curso-avancado.html",
+    "saida": "ibec/curso-avancado.html",
+    "rotulo": "IBEC · Curso Avançado"
+  },
+  {
+    "chave": "ibec-professores-ebd",
+    "template": "ibec/professores-ebd.html",
+    "saida": "ibec/professores-ebd.html",
+    "rotulo": "IBEC · Professores de EBD"
+  },
+  {
+    "chave": "ibec-escola-lideres",
+    "template": "ibec/escola-lideres.html",
+    "saida": "ibec/escola-lideres.html",
+    "rotulo": "IBEC · Escola de Líderes"
+  },
+  {
+    "chave": "ibec-seminario-teologia",
+    "template": "ibec/seminario-teologia.html",
+    "saida": "ibec/seminario-teologia.html",
+    "rotulo": "IBEC · Seminário de Teologia"
+  },
+  {
+    "chave": "ibec-mentoria",
+    "template": "ibec/mentoria.html",
+    "saida": "ibec/mentoria.html",
+    "rotulo": "IBEC · Mentoria"
+  }
+]

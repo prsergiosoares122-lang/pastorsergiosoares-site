@@ -1,0 +1,363 @@
+{
+  "pagina": "IBEC · Mentoria",
+  "seo": {
+    "titulo": "Mentoria com Pr. Sérgio Soares | IBEC",
+    "descricao": "Um plano feito para o seu momento, com seus esboços corrigidos e devolutiva direta."
+  },
+  "secoes": [
+    {
+      "secao": "Outros textos",
+      "textos": [
+        {
+          "id": "t1",
+          "onde": "Link/botão: ← Todos os cursos",
+          "texto": "← Todos os cursos"
+        },
+        {
+          "id": "t18",
+          "onde": "Texto: Este curso é para você se",
+          "texto": "Este curso é para você se"
+        },
+        {
+          "id": "t19",
+          "onde": "Item de lista: Já fez cursos e quer acompanhamento personal…",
+          "texto": "Já fez cursos e quer acompanhamento personalizado"
+        },
+        {
+          "id": "t20",
+          "onde": "Item de lista: Está em transição de ministério e precisa de…",
+          "texto": "Está em transição de ministério e precisa de direção"
+        },
+        {
+          "id": "t21",
+          "onde": "Item de lista: Quer suas pregações revisadas por quem tem e…",
+          "texto": "Quer suas pregações revisadas por quem tem estrada"
+        },
+        {
+          "id": "t22",
+          "onde": "Texto: O que você vai aprender",
+          "texto": "O que você vai aprender"
+        },
+        {
+          "id": "t23",
+          "onde": "Item de lista: Diagnóstico do seu momento e do que está tra…",
+          "texto": "Diagnóstico do seu momento e do que está travando"
+        },
+        {
+          "id": "t24",
+          "onde": "Item de lista: Plano de estudo sob medida: ordem dos cursos…",
+          "texto": "Plano de estudo sob medida: ordem dos cursos e leituras"
+        },
+        {
+          "id": "t25",
+          "onde": "Item de lista: Correção de esboços e mensagens com devoluti…",
+          "texto": "Correção de esboços e mensagens com devolutiva direta"
+        },
+        {
+          "id": "t26",
+          "onde": "Item de lista: Preparo para desafios específicos do seu con…",
+          "texto": "Preparo para desafios específicos do seu contexto"
+        },
+        {
+          "id": "t27",
+          "onde": "Item de lista: Acompanhamento de metas ao longo do processo",
+          "texto": "Acompanhamento de metas ao longo do processo"
+        },
+        {
+          "id": "t28",
+          "onde": "Item de lista: Cobertura pastoral: conselho e oração",
+          "texto": "Cobertura pastoral: conselho e oração"
+        },
+        {
+          "id": "t37",
+          "onde": "Texto: Continue por aqui",
+          "texto": "Continue por aqui"
+        },
+        {
+          "id": "t38",
+          "onde": "Link/botão: Escola de Líderes",
+          "texto": "Escola de Líderes"
+        },
+        {
+          "id": "t39",
+          "onde": "Link/botão: Seminário de Teologia",
+          "texto": "Seminário de Teologia"
+        },
+        {
+          "id": "t40",
+          "onde": "Link/botão: Curso Avançado para Pregadores",
+          "texto": "Curso Avançado para Pregadores"
+        }
+      ]
+    },
+    {
+      "secao": "Mentoria com Pr. Sérgio Soares",
+      "textos": [
+        {
+          "id": "t2",
+          "onde": "Texto: Individual",
+          "texto": "Individual"
+        },
+        {
+          "id": "t3",
+          "onde": "Título principal: Mentoria com Pr. Sérgio Soares",
+          "texto": "Mentoria com Pr. Sérgio Soares"
+        }
+      ]
+    },
+    {
+      "secao": "{{t3}}",
+      "textos": [
+        {
+          "id": "t4",
+          "onde": "Parágrafo: O caminho mais curto: alguém olhando o seu c…",
+          "texto": "O caminho mais curto: alguém olhando o seu caso, não um caso genérico."
+        },
+        {
+          "id": "t5",
+          "onde": "Parágrafo: Um plano feito para o seu momento, com seus…",
+          "texto": "Um plano feito para o seu momento, com seus esboços corrigidos e devolutiva direta."
+        },
+        {
+          "id": "t6",
+          "onde": "Link/botão: Pague via Pix",
+          "texto": "Pague via Pix"
+        },
+        {
+          "id": "t7",
+          "onde": "Texto pequeno: com desconto",
+          "texto": "com desconto"
+        },
+        {
+          "id": "t8",
+          "onde": "Link/botão: Quero informações",
+          "texto": "Quero informações"
+        },
+        {
+          "id": "t9",
+          "onde": "Texto pequeno: falar no WhatsApp",
+          "texto": "falar no WhatsApp"
+        },
+        {
+          "id": "t10",
+          "onde": "Destaque: 01",
+          "texto": "01"
+        },
+        {
+          "id": "t11",
+          "onde": "Parágrafo: Diagnóstico inicial",
+          "texto": "Diagnóstico inicial"
+        },
+        {
+          "id": "t12",
+          "onde": "Destaque: 02",
+          "texto": "02"
+        },
+        {
+          "id": "t13",
+          "onde": "Parágrafo: Plano individual",
+          "texto": "Plano individual"
+        },
+        {
+          "id": "t14",
+          "onde": "Destaque: 03",
+          "texto": "03"
+        },
+        {
+          "id": "t15",
+          "onde": "Parágrafo: Correção e prática",
+          "texto": "Correção e prática"
+        },
+        {
+          "id": "t16",
+          "onde": "Destaque: 04",
+          "texto": "04"
+        },
+        {
+          "id": "t17",
+          "onde": "Parágrafo: Acompanhamento contínuo",
+          "texto": "Acompanhamento contínuo"
+        }
+      ]
+    },
+    {
+      "secao": "Pr. Sérgio Soares",
+      "textos": [
+        {
+          "id": "t29",
+          "onde": "Texto: Quem ensina",
+          "texto": "Quem ensina"
+        },
+        {
+          "id": "t30",
+          "onde": "Título: Pr. Sérgio Soares",
+          "texto": "Pr. Sérgio Soares"
+        }
+      ]
+    },
+    {
+      "secao": "{{t30}}",
+      "textos": [
+        {
+          "id": "t31",
+          "onde": "Parágrafo: Pastor, professor e mentor de pregadores. Há…",
+          "texto": "Pastor, professor e mentor de pregadores. Há mais de nove anos ensina teologia e pregação pelo YouTube e, à frente do IBEC, forma obreiros que ensinam com fidelidade ao texto."
+        },
+        {
+          "id": "t32",
+          "onde": "Link/botão: Ver depoimentos de alunos no YouTube ↗",
+          "texto": "Ver depoimentos de alunos no YouTube ↗"
+        },
+        {
+          "id": "t33",
+          "onde": "Pergunta: Como são os encontros?",
+          "texto": "Como são os encontros?"
+        },
+        {
+          "id": "t34",
+          "onde": "Parágrafo: Marcados diretamente com o Pr. Sérgio, confo…",
+          "texto": "Marcados diretamente com o Pr. Sérgio, conforme sua agenda."
+        },
+        {
+          "id": "t35",
+          "onde": "Pergunta: Tem número limitado de vagas?",
+          "texto": "Tem número limitado de vagas?"
+        },
+        {
+          "id": "t36",
+          "onde": "Parágrafo: Sim, por ser individual as vagas são limitad…",
+          "texto": "Sim, por ser individual as vagas são limitadas por período."
+        }
+      ]
+    },
+    {
+      "secao": "Fale comigo e comece hoje",
+      "textos": [
+        {
+          "id": "t41",
+          "onde": "Texto: Seu chamado merece preparo",
+          "texto": "Seu chamado merece preparo"
+        },
+        {
+          "id": "t42",
+          "onde": "Título: Fale comigo e comece hoje",
+          "texto": "Fale comigo e comece hoje"
+        }
+      ]
+    },
+    {
+      "secao": "{{t42}}",
+      "textos": [
+        {
+          "id": "t43",
+          "onde": "Parágrafo: Enviamos o conteúdo completo, os valores e o…",
+          "texto": "Enviamos o conteúdo completo, os valores e o passo a passo da inscrição do Mentoria com Pr. Sérgio Soares."
+        },
+        {
+          "id": "t44",
+          "onde": "Link/botão: Pague via Pix",
+          "texto": "Pague via Pix"
+        },
+        {
+          "id": "t45",
+          "onde": "Texto pequeno: com desconto",
+          "texto": "com desconto"
+        },
+        {
+          "id": "t46",
+          "onde": "Link/botão: Quero informações",
+          "texto": "Quero informações"
+        },
+        {
+          "id": "t47",
+          "onde": "Texto pequeno: falar no WhatsApp",
+          "texto": "falar no WhatsApp"
+        }
+      ]
+    },
+    {
+      "secao": "Rodapé",
+      "textos": [
+        {
+          "id": "t48",
+          "onde": "Trecho: IBEC · Instituto Bíblico de Ensinamento Cris…",
+          "texto": "IBEC · Instituto Bíblico de Ensinamento Cristão · Rio de Janeiro — RJ"
+        },
+        {
+          "id": "t49",
+          "onde": "Trecho: WhatsApp (21) 97401-3287",
+          "texto": "WhatsApp (21) 97401-3287"
+        }
+      ]
+    }
+  ],
+  "imagens": [
+    {
+      "id": "i1",
+      "onde": "IBEC · Instituto Bíblico de Ensinamento Cristão",
+      "arquivo": "/img/ibec-mentoria/imagem-01.webp",
+      "alt": "IBEC · Instituto Bíblico de Ensinamento Cristão"
+    },
+    {
+      "id": "i2",
+      "onde": "Pr. Sérgio Soares ministrando aula",
+      "arquivo": "/img/ibec-mentoria/imagem-02.webp",
+      "alt": "Pr. Sérgio Soares ministrando aula"
+    },
+    {
+      "id": "i3",
+      "onde": "Pr. Sérgio Soares ministrando aula",
+      "arquivo": "/img/ibec-mentoria/imagem-03.webp",
+      "alt": "Pr. Sérgio Soares ministrando aula"
+    }
+  ],
+  "videos": [
+    {
+      "id": "v1",
+      "onde": "Link de vídeo: {{t32}}",
+      "url": "https://www.youtube.com/playlist?list=PLRSftwdD6GIuozB5oGSc_iNGsgsxqbvMq"
+    }
+  ],
+  "links": [
+    {
+      "id": "l1",
+      "onde": "← Todos os cursos",
+      "url": "/cursos"
+    },
+    {
+      "id": "l2",
+      "onde": "Pague via Pix com desconto",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Quero%20pagar%20o%20curso%20Mentoria%20com%20Pr.%20S%C3%A9rgio%20Soares%20VIA%20PIX%20COM%20DESCONTO.%20Pode%20me%20enviar%20a%20chave%20e%20os%20dados%3F"
+    },
+    {
+      "id": "l3",
+      "onde": "Quero informações falar no WhatsApp",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20do%20curso%20Mentoria%20com%20Pr.%20S%C3%A9rgio%20Soares%20no%20site%20do%20IBEC%20e%20quero%20informa%C3%A7%C3%B5es."
+    },
+    {
+      "id": "l4",
+      "onde": "Escola de Líderes",
+      "url": "/ibec/escola-lideres"
+    },
+    {
+      "id": "l5",
+      "onde": "Seminário de Teologia",
+      "url": "/ibec/seminario-teologia"
+    },
+    {
+      "id": "l6",
+      "onde": "Curso Avançado para Pregadores",
+      "url": "/ibec/curso-avancado"
+    },
+    {
+      "id": "l7",
+      "onde": "Pague via Pix com desconto",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Quero%20pagar%20o%20curso%20Mentoria%20com%20Pr.%20S%C3%A9rgio%20Soares%20VIA%20PIX%20COM%20DESCONTO.%20Pode%20me%20enviar%20a%20chave%20e%20os%20dados%3F"
+    },
+    {
+      "id": "l8",
+      "onde": "Quero informações falar no WhatsApp",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20do%20curso%20Mentoria%20com%20Pr.%20S%C3%A9rgio%20Soares%20no%20site%20do%20IBEC%20e%20quero%20informa%C3%A7%C3%B5es."
+    }
+  ]
+}

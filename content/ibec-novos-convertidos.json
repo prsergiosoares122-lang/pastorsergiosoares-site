@@ -1,0 +1,442 @@
+{
+  "pagina": "IBEC · Aula para Novos Convertidos",
+  "seo": {
+    "titulo": "Aula para Novos Convertidos | IBEC",
+    "descricao": "Sair da insegurança do recém-convertido para uma fé firmada: saber em quem creu, o que a Bíblia diz e como viver isso na prática da igreja."
+  },
+  "secoes": [
+    {
+      "secao": "Outros textos",
+      "textos": [
+        {
+          "id": "t1",
+          "onde": "Link/botão: ← Todos os cursos",
+          "texto": "← Todos os cursos"
+        },
+        {
+          "id": "t46",
+          "onde": "Texto: Continue por aqui",
+          "texto": "Continue por aqui"
+        },
+        {
+          "id": "t47",
+          "onde": "Link/botão: Pregador Iniciante",
+          "texto": "Pregador Iniciante"
+        },
+        {
+          "id": "t48",
+          "onde": "Link/botão: Curso Básico em Teologia",
+          "texto": "Curso Básico em Teologia"
+        },
+        {
+          "id": "t49",
+          "onde": "Link/botão: Oratória para Pregadores",
+          "texto": "Oratória para Pregadores"
+        }
+      ]
+    },
+    {
+      "secao": "Aula para Novos Convertidos",
+      "textos": [
+        {
+          "id": "t2",
+          "onde": "Texto: Curso 01 · Iniciante",
+          "texto": "Curso 01 · Iniciante"
+        },
+        {
+          "id": "t3",
+          "onde": "Título principal: Aula para Novos Convertidos",
+          "texto": "Aula para Novos Convertidos"
+        }
+      ]
+    },
+    {
+      "secao": "{{t3}}",
+      "textos": [
+        {
+          "id": "t4",
+          "onde": "Parágrafo: O alicerce dos primeiros meses — porque é el…",
+          "texto": "O alicerce dos primeiros meses — porque é ele que sustenta os próximos anos."
+        },
+        {
+          "id": "t5",
+          "onde": "Parágrafo: Sair da insegurança do recém-convertido para…",
+          "texto": "Sair da insegurança do recém-convertido para uma fé firmada: saber em quem creu, o que a Bíblia diz e como viver isso na prática da igreja."
+        },
+        {
+          "id": "t6",
+          "onde": "Link/botão: Parcele no cartão",
+          "texto": "Parcele no cartão"
+        },
+        {
+          "id": "t7",
+          "onde": "Texto pequeno: em várias vezes",
+          "texto": "em várias vezes"
+        },
+        {
+          "id": "t8",
+          "onde": "Link/botão: Pague via Pix",
+          "texto": "Pague via Pix"
+        },
+        {
+          "id": "t9",
+          "onde": "Texto pequeno: com desconto",
+          "texto": "com desconto"
+        },
+        {
+          "id": "t10",
+          "onde": "Link/botão: Quero informações",
+          "texto": "Quero informações"
+        },
+        {
+          "id": "t11",
+          "onde": "Texto pequeno: falar no WhatsApp",
+          "texto": "falar no WhatsApp"
+        }
+      ]
+    },
+    {
+      "secao": "Você se reconhece aqui?",
+      "textos": [
+        {
+          "id": "t12",
+          "onde": "Texto: Este curso é para você se",
+          "texto": "Este curso é para você se"
+        },
+        {
+          "id": "t13",
+          "onde": "Título: Você se reconhece aqui?",
+          "texto": "Você se reconhece aqui?"
+        }
+      ]
+    },
+    {
+      "secao": "{{t13}}",
+      "textos": [
+        {
+          "id": "t14",
+          "onde": "Destaque: 01",
+          "texto": "01"
+        },
+        {
+          "id": "t15",
+          "onde": "Parágrafo: Aceitou a Cristo recentemente e tem mais per…",
+          "texto": "Aceitou a Cristo recentemente e tem mais perguntas do que respostas"
+        },
+        {
+          "id": "t16",
+          "onde": "Destaque: 02",
+          "texto": "02"
+        },
+        {
+          "id": "t17",
+          "onde": "Parágrafo: Já frequenta a igreja, mas nunca estudou os…",
+          "texto": "Já frequenta a igreja, mas nunca estudou os fundamentos em ordem"
+        },
+        {
+          "id": "t18",
+          "onde": "Destaque: 03",
+          "texto": "03"
+        },
+        {
+          "id": "t19",
+          "onde": "Parágrafo: Discipulador que precisa de um material orga…",
+          "texto": "Discipulador que precisa de um material organizado para conduzir novos convertidos"
+        }
+      ]
+    },
+    {
+      "secao": "O conteúdo",
+      "textos": [
+        {
+          "id": "t20",
+          "onde": "Texto: O que você vai aprender",
+          "texto": "O que você vai aprender"
+        },
+        {
+          "id": "t21",
+          "onde": "Título: O conteúdo",
+          "texto": "O conteúdo"
+        }
+      ]
+    },
+    {
+      "secao": "{{t21}}",
+      "textos": [
+        {
+          "id": "t22",
+          "onde": "Item de lista: Quem é Deus, quem é Jesus e a obra do Espíri…",
+          "texto": "Quem é Deus, quem é Jesus e a obra do Espírito Santo"
+        },
+        {
+          "id": "t23",
+          "onde": "Item de lista: O que aconteceu na sua conversão: arrependim…",
+          "texto": "O que aconteceu na sua conversão: arrependimento, fé e nova vida"
+        },
+        {
+          "id": "t24",
+          "onde": "Item de lista: Batismo nas águas e ceia: significado e resp…",
+          "texto": "Batismo nas águas e ceia: significado e responsabilidade"
+        },
+        {
+          "id": "t25",
+          "onde": "Item de lista: Como ler a Bíblia todos os dias sem se perder",
+          "texto": "Como ler a Bíblia todos os dias sem se perder"
+        },
+        {
+          "id": "t26",
+          "onde": "Item de lista: Vida de oração, jejum e comunhão",
+          "texto": "Vida de oração, jejum e comunhão"
+        },
+        {
+          "id": "t27",
+          "onde": "Item de lista: Como enfrentar tentação, dúvida e a opinião…",
+          "texto": "Como enfrentar tentação, dúvida e a opinião de quem não entende sua decisão"
+        },
+        {
+          "id": "t28",
+          "onde": "Texto: Estrutura",
+          "texto": "Estrutura"
+        },
+        {
+          "id": "t29",
+          "onde": "Título: Os módulos",
+          "texto": "Os módulos"
+        },
+        {
+          "id": "t30",
+          "onde": "Trecho: Módulo 01",
+          "texto": "Módulo 01"
+        },
+        {
+          "id": "t31",
+          "onde": "Parágrafo: A salvação explicada do começo",
+          "texto": "A salvação explicada do começo"
+        },
+        {
+          "id": "t32",
+          "onde": "Trecho: Módulo 02",
+          "texto": "Módulo 02"
+        },
+        {
+          "id": "t33",
+          "onde": "Parágrafo: A Bíblia: como ela chegou até você",
+          "texto": "A Bíblia: como ela chegou até você"
+        },
+        {
+          "id": "t34",
+          "onde": "Trecho: Módulo 03",
+          "texto": "Módulo 03"
+        },
+        {
+          "id": "t35",
+          "onde": "Parágrafo: As primeiras práticas da fé",
+          "texto": "As primeiras práticas da fé"
+        },
+        {
+          "id": "t36",
+          "onde": "Trecho: Módulo 04",
+          "texto": "Módulo 04"
+        },
+        {
+          "id": "t37",
+          "onde": "Parágrafo: A igreja e o seu lugar nela",
+          "texto": "A igreja e o seu lugar nela"
+        }
+      ]
+    },
+    {
+      "secao": "Pr. Sérgio Soares",
+      "textos": [
+        {
+          "id": "t38",
+          "onde": "Texto: Quem ensina",
+          "texto": "Quem ensina"
+        },
+        {
+          "id": "t39",
+          "onde": "Título: Pr. Sérgio Soares",
+          "texto": "Pr. Sérgio Soares"
+        }
+      ]
+    },
+    {
+      "secao": "{{t39}}",
+      "textos": [
+        {
+          "id": "t40",
+          "onde": "Parágrafo: Pastor, professor e mentor de pregadores. Há…",
+          "texto": "Pastor, professor e mentor de pregadores. Há mais de nove anos ensina teologia e pregação pelo YouTube e, à frente do IBEC, forma obreiros que ensinam com fidelidade ao texto."
+        },
+        {
+          "id": "t41",
+          "onde": "Link/botão: Ver depoimentos de alunos no YouTube ↗",
+          "texto": "Ver depoimentos de alunos no YouTube ↗"
+        },
+        {
+          "id": "t42",
+          "onde": "Pergunta: Preciso saber alguma coisa antes de começar?",
+          "texto": "Preciso saber alguma coisa antes de começar?"
+        },
+        {
+          "id": "t43",
+          "onde": "Parágrafo: Nada. Este curso começa do zero, em linguage…",
+          "texto": "Nada. Este curso começa do zero, em linguagem simples, sem termos técnicos."
+        },
+        {
+          "id": "t44",
+          "onde": "Pergunta: Serve para quem já é crente há anos?",
+          "texto": "Serve para quem já é crente há anos?"
+        },
+        {
+          "id": "t45",
+          "onde": "Parágrafo: Serve. Muitos alunos veteranos descobrem lac…",
+          "texto": "Serve. Muitos alunos veteranos descobrem lacunas de fundamento aqui e voltam a crescer."
+        }
+      ]
+    },
+    {
+      "secao": "Fale comigo e comece hoje",
+      "textos": [
+        {
+          "id": "t50",
+          "onde": "Texto: Seu chamado merece preparo",
+          "texto": "Seu chamado merece preparo"
+        },
+        {
+          "id": "t51",
+          "onde": "Título: Fale comigo e comece hoje",
+          "texto": "Fale comigo e comece hoje"
+        }
+      ]
+    },
+    {
+      "secao": "{{t51}}",
+      "textos": [
+        {
+          "id": "t52",
+          "onde": "Parágrafo: Enviamos o conteúdo completo, os valores e o…",
+          "texto": "Enviamos o conteúdo completo, os valores e o passo a passo da inscrição do Aula para Novos Convertidos."
+        },
+        {
+          "id": "t53",
+          "onde": "Link/botão: Parcele no cartão",
+          "texto": "Parcele no cartão"
+        },
+        {
+          "id": "t54",
+          "onde": "Texto pequeno: em várias vezes",
+          "texto": "em várias vezes"
+        },
+        {
+          "id": "t55",
+          "onde": "Link/botão: Pague via Pix",
+          "texto": "Pague via Pix"
+        },
+        {
+          "id": "t56",
+          "onde": "Texto pequeno: com desconto",
+          "texto": "com desconto"
+        },
+        {
+          "id": "t57",
+          "onde": "Link/botão: Quero informações",
+          "texto": "Quero informações"
+        },
+        {
+          "id": "t58",
+          "onde": "Texto pequeno: falar no WhatsApp",
+          "texto": "falar no WhatsApp"
+        }
+      ]
+    },
+    {
+      "secao": "Rodapé",
+      "textos": [
+        {
+          "id": "t59",
+          "onde": "Trecho: IBEC · Instituto Bíblico de Ensinamento Cris…",
+          "texto": "IBEC · Instituto Bíblico de Ensinamento Cristão · Rio de Janeiro — RJ"
+        },
+        {
+          "id": "t60",
+          "onde": "Trecho: WhatsApp (21) 97401-3287",
+          "texto": "WhatsApp (21) 97401-3287"
+        }
+      ]
+    }
+  ],
+  "imagens": [
+    {
+      "id": "i1",
+      "onde": "IBEC · Instituto Bíblico de Ensinamento Cristão",
+      "arquivo": "/img/ibec-novos-convertidos/imagem-01.webp",
+      "alt": "IBEC · Instituto Bíblico de Ensinamento Cristão"
+    },
+    {
+      "id": "i2",
+      "onde": "Pr. Sérgio Soares ministrando aula",
+      "arquivo": "/img/ibec-novos-convertidos/imagem-02.webp",
+      "alt": "Pr. Sérgio Soares ministrando aula"
+    }
+  ],
+  "videos": [
+    {
+      "id": "v1",
+      "onde": "Link de vídeo: {{t41}}",
+      "url": "https://www.youtube.com/playlist?list=PLRSftwdD6GIuozB5oGSc_iNGsgsxqbvMq"
+    }
+  ],
+  "links": [
+    {
+      "id": "l1",
+      "onde": "← Todos os cursos",
+      "url": "/cursos"
+    },
+    {
+      "id": "l2",
+      "onde": "Parcele no cartão em várias vezes",
+      "url": "https://pay.hotmart.com/B96176655M"
+    },
+    {
+      "id": "l3",
+      "onde": "Pague via Pix com desconto",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Quero%20pagar%20o%20curso%20Aula%20para%20Novos%20Convertidos%20VIA%20PIX%20COM%20DESCONTO.%20Pode%20me%20enviar%20a%20chave%20e%20os%20dados%3F"
+    },
+    {
+      "id": "l4",
+      "onde": "Quero informações falar no WhatsApp",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20do%20curso%20Aula%20para%20Novos%20Convertidos%20no%20site%20do%20IBEC%20e%20quero%20informa%C3%A7%C3%B5es."
+    },
+    {
+      "id": "l5",
+      "onde": "Pregador Iniciante",
+      "url": "/ibec/pregador-iniciante"
+    },
+    {
+      "id": "l6",
+      "onde": "Curso Básico em Teologia",
+      "url": "/ibec/basico-teologia"
+    },
+    {
+      "id": "l7",
+      "onde": "Oratória para Pregadores",
+      "url": "/ibec/oratoria"
+    },
+    {
+      "id": "l8",
+      "onde": "Parcele no cartão em várias vezes",
+      "url": "https://pay.hotmart.com/B96176655M"
+    },
+    {
+      "id": "l9",
+      "onde": "Pague via Pix com desconto",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Quero%20pagar%20o%20curso%20Aula%20para%20Novos%20Convertidos%20VIA%20PIX%20COM%20DESCONTO.%20Pode%20me%20enviar%20a%20chave%20e%20os%20dados%3F"
+    },
+    {
+      "id": "l10",
+      "onde": "Quero informações falar no WhatsApp",
+      "url": "https://wa.me/5521974013287?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20do%20curso%20Aula%20para%20Novos%20Convertidos%20no%20site%20do%20IBEC%20e%20quero%20informa%C3%A7%C3%B5es."
+    }
+  ]
+}
